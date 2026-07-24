@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env
+.env.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.npm-cache/
+.next-dev-*.log
+.dev.log
+*-dev.log
+
+# Materi sumber pribadi (berhak cipta) — jangan di-push
+Master/
