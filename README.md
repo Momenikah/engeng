@@ -1,4 +1,4 @@
-# 📚 EnglishLab
+# 📚 Podcast Bahasa
 
 Bank materi Bahasa Inggris (**PDF, dokumen, video**) + **latihan soal** berpenilaian otomatis.
 
@@ -138,3 +138,46 @@ docker-compose.yml  app + postgres
 - Setiap server action admin memverifikasi ulang peran pemanggilnya (`requireAdmin()`) — tidak bergantung pada UI yang menyembunyikan tombol. Admin tidak bisa menurunkan/menonaktifkan/menghapus dirinya sendiri, dan admin aktif terakhir tidak bisa diturunkan.
 - Middleware hanya mengecek keberadaan cookie (Edge runtime tidak bisa membuka koneksi Postgres); validasi sesungguhnya ada di layout & server action yang berjalan di Node.
 - Browser **tidak pernah** bicara langsung ke Postgres, jadi tidak diperlukan Row Level Security seperti di Supabase.
+
+## Keamanan login dan bantuan akun
+
+- Jalankan `npm run db:migrate` sebelum memakai versi ini: tabel `login_limits` menyimpan batas percobaan lintas proses.
+- Maksimal 5 percobaan per akun dalam jendela 15 menit, termasuk percobaan berhasil. Setelah jendela habis, penghitung direset.
+- Untuk pembatasan tambahan 30 percobaan/IP/15 menit, atur `TRUST_PROXY_IP=true` hanya di belakang proxy yang menimpa `X-Real-IP` dan mencegah akses langsung ke aplikasi. Default tidak mempercayai header IP.
+- Isi `SUPPORT_EMAIL` dengan email admin agar bantuan login menampilkan tautan email. Tanpa konfigurasi, petunjuk meminta reset kepada admin tetap tersedia.
+- Menu Keamanan Akun menyediakan ganti password (12–128 karakter), memverifikasi password lama, dan mencabut semua sesi secara atomik.
+- Ingat saya menyimpan sesi selama 30 hari. Tanpa centang, cookie sesi browser berlaku dengan batas server 24 jam; fitur pemulihan browser bisa mempertahankan cookie tersebut.
+- Bersihkan penghitung lama secara berkala: `delete from login_limits where expires_at < now() - interval '1 day';`.
+- Jalankan `node --test scripts/auth-security.test.cjs` untuk pemeriksaan regresi autentikasi.
+
+## TTS / Latihan Pengucapan
+
+Menu **Latihan Pengucapan** (`/speaking`) menyediakan Web Speech API tanpa kunci API. Daftar suara mengikuti browser/OS; beberapa suara memerlukan internet. Tidak ada ekspor MP3 untuk suara browser.
+
+Kokoro opsional menghasilkan MP3 melalui API server. Jalankan layanan CPU pada komputer yang memiliki Docker:
+
+```bash
+docker run --name podcast-kokoro -p 127.0.0.1:8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest
+```
+
+Unduhan model/image pertama membutuhkan internet dan ruang penyimpanan. Untuk deployment tetap, pin image ke tag rilis/digest yang sudah diuji. Isi `.env.local` lalu restart Next.js:
+
+```dotenv
+KOKORO_BASE_URL=http://127.0.0.1:8880/v1
+KOKORO_API_KEY=
+```
+
+Untuk aplikasi dalam Docker, gunakan alamat layanan yang bisa dicapai container; `127.0.0.1` menunjuk container aplikasi itu sendiri. API key opsional tetap berada di server. Jangan membuka port Kokoro langsung ke internet.
+
+Pemeriksaan layanan:
+
+```bash
+curl http://127.0.0.1:8880/v1/audio/voices
+curl http://127.0.0.1:8880/v1/audio/speech -H 'Content-Type: application/json' -d '{"model":"kokoro","input":"Welcome to Podcast Bahasa.","voice":"af_heart","response_format":"mp3"}' --output /tmp/podcast-bahasa.mp3
+```
+
+Endpoint aplikasi `/api/tts` mensyaratkan login, origin yang sama, maksimal 1.000 karakter, suara yang diizinkan, kecepatan 0,5–1,5, serta batas 5 permintaan per pengguna per menit. Jalankan migrasi database untuk tabel penghitung. Batas ini per pengguna, bukan antrean global; deployment besar memerlukan pembatasan konkurensi pada layanan inferensi. Request ke layanan dibatasi 90 detik. Teks/audio tidak disimpan aplikasi; audio hasil hanya tersedia selama halaman terbuka kecuali diunduh.
+
+Kokoro v1 mendukung Inggris, Jepang, Mandarin, Spanyol, Prancis, Hindi, Italia, dan Portugis Brasil; Indonesia, Arab, Korea belum tercantum pada model ini. UI menyediakan subset suara Inggris/Jepang/Mandarin. Untuk bahasa lain gunakan suara perangkat jika tersedia.
+
+Sumber: [Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M), [daftar suara](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md), [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI), [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Window/speechSynthesis).

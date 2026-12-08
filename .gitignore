@@ -13,3 +13,5 @@ next-env.d.ts
 
 # Materi sumber pribadi (berhak cipta) — jangan di-push
 Master/
+
+.DS_Store

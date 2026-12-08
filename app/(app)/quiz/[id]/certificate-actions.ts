@@ -41,7 +41,7 @@ export async function emailCertificate(
         "",
         `Nomor sertifikat: ${data.serial}`,
         "",
-        "Catatan: ini hasil simulasi latihan mandiri yang diterbitkan BelajarBahasa,",
+        "Catatan: ini hasil simulasi latihan mandiri yang diterbitkan Podcast Bahasa,",
         "bukan skor resmi TOEFL ITP dari ETS.",
       ].join("\n"),
       attachments: [

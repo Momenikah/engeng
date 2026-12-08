@@ -1,5 +1,5 @@
 -- =============================================================
--- EnglishLab — skema Postgres (VPS, tanpa Supabase)
+-- Podcast Bahasa — skema Postgres (VPS, tanpa Supabase)
 -- Dijalankan otomatis oleh: npm run db:migrate
 --
 -- Database hanya menyimpan USER, SESI, dan NILAI.
@@ -69,3 +69,10 @@ create index if not exists material_views_user_material_idx
 -- Catatan: tidak ada Row Level Security seperti di Supabase.
 -- Di arsitektur ini SEMUA query berjalan di server Next.js yang sudah
 -- memverifikasi sesi lebih dulu; browser tidak pernah bicara ke Postgres.
+
+-- Shared login throttling; expired counters reset on the next attempt.
+create table if not exists login_limits (
+  key_hash text primary key,
+  attempts integer not null,
+  expires_at timestamptz not null
+);

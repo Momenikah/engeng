@@ -4,7 +4,8 @@ import { cookies } from "next/headers";
 import { query, queryOne } from "@/lib/db";
 
 export const SESSION_COOKIE = "englishlab_session";
-const SESSION_DAYS = 7;
+const SESSION_DAYS = 1;
+const REMEMBERED_SESSION_DAYS = 30;
 
 /**
  * Token acak dikirim ke browser; yang disimpan di database hanya hash-nya.
@@ -13,9 +14,10 @@ const SESSION_DAYS = 7;
 const hashToken = (token: string) =>
   createHash("sha256").update(token).digest("hex");
 
-export async function createSession(userId: string): Promise<void> {
+export async function createSession(userId: string, rememberMe = false): Promise<void> {
   const token = randomBytes(32).toString("base64url");
-  const expiresAt = new Date(Date.now() + SESSION_DAYS * 86_400_000);
+  const days = rememberMe ? REMEMBERED_SESSION_DAYS : SESSION_DAYS;
+  const expiresAt = new Date(Date.now() + days * 86_400_000);
 
   await query(
     `insert into sessions (token_hash, user_id, expires_at)
@@ -29,7 +31,7 @@ export async function createSession(userId: string): Promise<void> {
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production",
     path: "/",
-    expires: expiresAt,
+    ...(rememberMe ? { expires: expiresAt } : {}),
   });
 }
 
@@ -58,7 +60,8 @@ export async function getSessionUser(): Promise<SessionUser | null> {
        from sessions s
        join users u on u.id = s.user_id
       where s.token_hash = $1
-        and s.expires_at > now()`,
+        and s.expires_at > now()
+        and u.status = 'active'`,
     [hashToken(token)]
   );
 

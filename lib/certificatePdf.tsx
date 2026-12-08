@@ -24,7 +24,7 @@ import type { ConvertedScoreResult } from "@/lib/quiz";
  * EB Garamond (serif klasik untuk teks), Great Vibes (skrip untuk nama).
  * Ketiganya lisensi OFL, berkasnya di public/fonts.
  *
- * Sengaja diterbitkan atas nama EnglishLab dan berlabel simulasi — bukan
+ * Sengaja diterbitkan atas nama Podcast Bahasa dan berlabel simulasi — bukan
  * tiruan sertifikat resmi ETS. Lihat catatan di components/Certificate.tsx.
  */
 
@@ -289,7 +289,7 @@ function CertificateDoc({
   issuedAt,
   score,
   testLabel = "TOEFL ITP® Practice Test 1",
-  issuer = "BelajarBahasa",
+  issuer = "Podcast Bahasa",
   place = "Online",
 }: CertificateInput) {
   const tanggal = new Date(issuedAt).toLocaleDateString("en-GB", {

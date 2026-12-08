@@ -10,7 +10,7 @@ import type { ConvertedScoreResult } from "@/lib/quiz";
  * Font: Cinzel (judul), EB Garamond (teks), Great Vibes (nama) — lisensi OFL,
  * didaftarkan lewat @font-face di app/globals.css.
  *
- * PENTING — diterbitkan atas nama EnglishLab dan berlabel simulasi, BUKAN
+ * PENTING — diterbitkan atas nama Podcast Bahasa dan berlabel simulasi, BUKAN
  * tiruan sertifikat resmi ETS. Skornya dari latihan mandiri tanpa pengawas.
  */
 export default function Certificate({
@@ -19,7 +19,7 @@ export default function Certificate({
   issuedAt,
   score,
   testLabel = "TOEFL ITP® Practice Test 1",
-  issuer = "BelajarBahasa",
+  issuer = "Podcast Bahasa",
   place = "Online",
 }: {
   name: string;

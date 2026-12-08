@@ -27,6 +27,8 @@ services:
     environment:
       DATABASE_URL: postgres://${POSTGRES_USER:-englishlab}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-englishlab}
       NODE_ENV: production
+      KOKORO_BASE_URL: ${KOKORO_BASE_URL:-}
+      KOKORO_API_KEY: ${KOKORO_API_KEY:-}
     # Hanya dengarkan localhost VPS; internet masuk lewat reverse proxy
     # (Caddy/Nginx) yang memegang sertifikat HTTPS.
     ports:

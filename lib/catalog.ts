@@ -1,5 +1,5 @@
 /**
- * Katalog bawaan (built-in) EnglishLab.
+ * Katalog bawaan (built-in) Podcast Bahasa.
  *
  * Materi dan paket soal TIDAK dikelola lewat aplikasi — semuanya didefinisikan
  * di berkas ini dan ikut ter-deploy. Untuk menambah konten: edit berkas ini,

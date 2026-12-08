@@ -7,6 +7,8 @@ import ThemeToggle from "@/components/ThemeToggle";
 import { LANGUAGES } from "@/lib/catalog";
 
 const LINKS = [
+  { href: "/speaking", label: "Latihan Pengucapan", icon: "🎧", adminOnly: false, languages: false },
+  { href: "/account", label: "Keamanan Akun", icon: "🔐", adminOnly: false, languages: false },
   { href: "/", label: "Dashboard", icon: "🏠", adminOnly: false, languages: false },
   { href: "/materials", label: "Video Pelajaran", icon: "🎬", adminOnly: false, languages: true },
   { href: "/quiz", label: "Latihan Soal", icon: "✍️", adminOnly: false, languages: true },
@@ -213,7 +215,7 @@ export default function Sidebar({
           <span className="text-xl" aria-hidden>
             🌐
           </span>
-          <span className="font-bold">BelajarBahasa</span>
+          <span className="font-bold">Podcast Bahasa</span>
         </Link>
         <ThemeToggle />
       </header>
@@ -230,7 +232,7 @@ export default function Sidebar({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-1">
-              <span className="text-lg font-bold">🌐 BelajarBahasa</span>
+              <span className="text-lg font-bold">🌐 Podcast Bahasa</span>
               <button
                 onClick={() => setOpen(false)}
                 className="btn btn-ghost btn-icon btn-sm"
@@ -257,7 +259,7 @@ export default function Sidebar({
               🌐
             </span>
             <span className="text-lg font-bold tracking-tight">
-              BelajarBahasa
+              Podcast Bahasa
             </span>
           </Link>
           <ThemeToggle />
