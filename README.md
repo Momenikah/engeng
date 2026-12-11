@@ -150,34 +150,134 @@ docker-compose.yml  app + postgres
 - Bersihkan penghitung lama secara berkala: `delete from login_limits where expires_at < now() - interval '1 day';`.
 - Jalankan `node --test scripts/auth-security.test.cjs` untuk pemeriksaan regresi autentikasi.
 
-## TTS / Latihan Pengucapan
+## VoiceStudio (bahan audio listening)
 
-Menu **Latihan Pengucapan** (`/speaking`) menyediakan Web Speech API tanpa kunci API. Daftar suara mengikuti browser/OS; beberapa suara memerlukan internet. Tidak ada ekspor MP3 untuk suara browser.
+Fitur **Latihan Pengucapan** (`/speaking`) sudah dihapus. Integrasi VoiceStudio
+dipertahankan sebagai fondasi untuk **membuat audio listening pada ujian online**
+(tahap berikutnya). Yang masih ada:
 
-Kokoro opsional menghasilkan MP3 melalui API server. Jalankan layanan CPU pada komputer yang memiliki Docker:
+- `lib/voicestudio.ts` — adapter API VoiceStudio (sintesis suara, daftar suara).
+- `lib/audio-storage.ts` + tabel `learning_audio` — penyimpanan MP3 beserta metadata.
+- `POST /api/speech` dan `GET /api/speech/voices` — **khusus admin**; membuat dan
+  menyimpan MP3 (bahasa: Inggris, Mandarin, Jepang, Arab, Korea).
+- `GET /api/speech/[id]` — memutar/mengunduh audio tersimpan (cek sesi & izin,
+  mendukung Range untuk pemutar audio). `DELETE` hanya untuk pemiliknya.
 
-```bash
-docker run --name podcast-kokoro -p 127.0.0.1:8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest
-```
+Audio pribadi hanya dapat diakses pemiliknya; audio yang dibuat admin dengan
+`shared: true` dapat diputar semua pengguna yang login — cocok untuk soal listening.
 
-Unduhan model/image pertama membutuhkan internet dan ruang penyimpanan. Untuk deployment tetap, pin image ke tag rilis/digest yang sudah diuji. Isi `.env.local` lalu restart Next.js:
+1. Jalankan VoiceStudio dan selesaikan setup runtime. Pasang model yang mendukung
+   bahasa target melalui Model Manager. Konfigurasi awal memakai `omnivoice-gguf`;
+   pilihan bahasa di engeng tidak memasang model dan tidak menerjemahkan teks.
+2. Konfigurasikan `.env.local`:
+   ```dotenv
+   VOICESTUDIO_BASE_URL=http://127.0.0.1:3900/v1
+   VOICESTUDIO_API_KEY=
+   VOICESTUDIO_MODEL=omnivoice-gguf
+   AUDIO_STORAGE_DIR=/opt/voicestudio/engeng-audio
+   ```
+   Isi API key bila autentikasi VoiceStudio diaktifkan. Kunci hanya dibaca server.
+3. Jalankan `npm run db:migrate`, lalu restart engeng.
+4. Belum ada UI pembuatan audio. Sampai generator ujian listening dibuat, admin
+   dapat memanggil `POST /api/speech` (JSON: `title`, `text`, `language`, `voice`,
+   `speed`, `shared`, `context`) dari sesi yang login.
 
-```dotenv
-KOKORO_BASE_URL=http://127.0.0.1:8880/v1
-KOKORO_API_KEY=
-```
+MP3 disalin ke penyimpanan engeng sehingga dapat diputar tanpa VoiceStudio aktif.
+Ini menyimpan audio yang dibuat dari engeng; tidak mengimpor otomatis seluruh
+riwayat audio VoiceStudio. Metadata dan izin ada di tabel `learning_audio`.
+Backup database **dan** `AUDIO_STORAGE_DIR` bersama-sama. Berkas tidak ada di
+`public/` dan pemutaran/unduhan selalu memeriksa sesi serta kepemilikan.
+Pada komputer ini folder audio menggunakan partisi sistem, bukan `/home`.
 
-Untuk aplikasi dalam Docker, gunakan alamat layanan yang bisa dicapai container; `127.0.0.1` menunjuk container aplikasi itu sendiri. API key opsional tetap berada di server. Jangan membuka port Kokoro langsung ke internet.
+Docker memakai volume `audio-data`. Alamat VoiceStudio harus dapat dijangkau dari
+container (localhost mengarah ke container itu sendiri); set URL host yang sesuai.
+Untuk komputer tanpa GPU khusus, proses CPU bisa lambat. API membatasi teks ke
+1.000 karakter, hasil ke 20 MiB, 100 audio per pemilik, 5 permintaan/menit, dan satu
+pembuatan audio pada satu waktu. Batas waktu penyedia 5 menit. Model multibahasa
+harus dipasang dan kualitas kelima bahasa perlu diuji pada model/suara terpilih.
+Periksa lisensi model sebelum memakai hasil untuk materi komersial.
 
-Pemeriksaan layanan:
+Validasi: `node --test scripts/speech.test.cjs scripts/auth-security.test.cjs` dan
+`npx tsc --noEmit`. Pengujian adapter memakai respons audio tiruan; itu tidak
+membuktikan kualitas sintesis atau kesiapan model lokal.
 
-```bash
-curl http://127.0.0.1:8880/v1/audio/voices
-curl http://127.0.0.1:8880/v1/audio/speech -H 'Content-Type: application/json' -d '{"model":"kokoro","input":"Welcome to Podcast Bahasa.","voice":"af_heart","response_format":"mp3"}' --output /tmp/podcast-bahasa.mp3
-```
+## Latihan HSK 1
 
-Endpoint aplikasi `/api/tts` mensyaratkan login, origin yang sama, maksimal 1.000 karakter, suara yang diizinkan, kecepatan 0,5–1,5, serta batas 5 permintaan per pengguna per menit. Jalankan migrasi database untuk tabel penghitung. Batas ini per pengguna, bukan antrean global; deployment besar memerlukan pembatasan konkurensi pada layanan inferensi. Request ke layanan dibatasi 90 detik. Teks/audio tidak disimpan aplikasi; audio hasil hanya tersedia selama halaman terbuka kecuali diunduh.
+`/quiz/hsk-1-practice-a` berisi 40 soal orisinal: 20 listening dan 20 reading,
+petunjuk Indonesia, bantuan pinyin pada reading, serta kunci/pembahasan setelah
+pengumpulan. Ini latihan adaptasi pemula, bukan naskah resmi atau klaim format
+HSK terbaru. Nilai menggunakan persentase lokal, bukan konversi nilai resmi HSK.
+Sumber soal: `lib/hsk1.ts`. Listening memakai audio sintetis Mandarin; setiap
+nomor dibaca dua kali dengan jeda 8 detik. Tinjau pengucapan sebelum ujian kelas.
 
-Kokoro v1 mendukung Inggris, Jepang, Mandarin, Spanyol, Prancis, Hindi, Italia, dan Portugis Brasil; Indonesia, Arab, Korea belum tercantum pada model ini. UI menyediakan subset suara Inggris/Jepang/Mandarin. Untuk bahasa lain gunakan suara perangkat jika tersedia.
+Untuk membuat ulang audio: jalankan `python3 scripts/generate-hsk1-audio.py`
+dengan VoiceStudio aktif dan OmniVoice terpasang. Script memerlukan FFmpeg dan
+mendukung `VOICESTUDIO_BASE_URL`, `VOICESTUDIO_API_KEY`, serta `HSK_AUDIO_WORK_DIR`.
+Script melanjutkan dari MP3 yang sudah ada di folder kerja; gunakan folder kerja
+baru bila teks soal diubah agar tidak memakai rekaman lama. File final:
+`public/materials/hsk1/listening-a.mp3`. Script memakai environment shell;
+`.env.local` tidak dimuat otomatis oleh Python.
 
-Sumber: [Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M), [daftar suara](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md), [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI), [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Window/speechSynthesis).
+## HSK 2 · format terbaru (latihan adaptasi)
+
+`/quiz/hsk-2-practice-a`: 60 soal orisinal dengan 25 listening, 25 reading,
+10 writing, mengacu jumlah soal dan durasi pada
+https://www.chinesetest.cn/HSK/2 (diperiksa 10 Desember 2026).
+Listening diberi 20 menit termasuk 3 menit pemeriksaan jawaban, reading 25 menit,
+writing 10 menit. Audio latihan sintetis dapat lebih singkat daripada waktu bagian.
+Petunjuk Indonesia dan bantuan pinyin adalah adaptasi belajar; ini bukan naskah
+atau jaminan kesetaraan kesulitan ujian resmi.
+
+Writing: lima susun kalimat dan lima isian hanzi dari pinyin. Ketik menggunakan
+IME Mandarin. Server mencocokkan varian jawaban terdaftar setelah normalisasi
+Unicode NFKC, spasi, dan tanda baca. Tidak ada penilaian AI/esai bebas. Varian
+lain yang gramatikal mungkin belum tercakup; kunci dan alasan tersedia setelah
+pengumpulan. Nilai yang ditampilkan adalah nilai latihan 0–100, bukan skor resmi
+HSK 0–300. Tiga bagian memiliki ringkasan benar/total tersendiri.
+
+Sumber: `lib/hsk2.ts`. Generator: `scripts/generate-hsk2-audio.py`, dengan opsi
+environment yang sama seperti generator HSK 1. Audio lengkap dan 25 klip ulasan
+tersimpan di `public/materials/hsk2/`. Pengujian: `node --test scripts/hsk2.test.cjs`.
+
+## HSK 3 · format terbaru (latihan adaptasi)
+
+Paket `/quiz/hsk-3-practice-a` berisi 70 soal orisinal: 30 listening, 30 reading,
+10 writing. Jumlah soal dan waktu mengacu https://www.chinesetest.cn/HSK/3
+(diperiksa 10 Desember 2026): listening 23 menit + pemeriksaan 5 menit dalam satu
+timer 28 menit, reading 30 menit, writing 20 menit. Total 78 menit.
+Audio sintetis latihan berdurasi sekitar 10 menit 19 detik, lebih singkat dari
+alokasi waktu bagian. Setiap nomor dibaca dua kali, diselingi jeda menjawab.
+
+Kunci, pembahasan Indonesia, naskah, pinyin, terjemahan, dan klip audio per nomor
+tersedia setelah pengumpulan. Writing mencocokkan hanzi sederhana dengan varian
+kunci yang terdaftar, mengabaikan spasi/tanda baca; bukan penilaian esai bebas.
+Nilai yang ditampilkan adalah persentase latihan, bukan skor resmi 0–300.
+Paket ini tidak mengklaim kesetaraan jenis soal atau kesulitan dengan ujian resmi.
+
+Sumber: `lib/hsk3.ts`. Generator: `scripts/generate-hsk3-audio.py`, memakai opsi
+environment yang sama seperti HSK 2. Audio berada di `public/materials/hsk3/`.
+Uji: `node --test scripts/hsk3.test.cjs`. Tinjau pelafalan TTS sebelum ujian kelas.
+
+## Bahasa Arab Level 1 · Latihan Lengkap A
+
+`/quiz/arabic-1-practice-a` berisi 50 soal orisinal bahasa Arab baku untuk pemula:
+20 listening (20 menit), 20 reading/tata bahasa dasar (25 menit), dan 10 writing
+(15 menit). Total 60 menit. Level 1 adalah jenjang internal engeng, bukan klaim
+kesetaraan CEFR atau sertifikasi resmi. Teks Arab memakai harakat; input writing
+berarah kanan ke kiri. Nilai adalah persentase latihan, dengan ringkasan per bagian.
+
+Setelah pengumpulan, tersedia kunci dan pembahasan Indonesia, serta naskah audio,
+transliterasi bantu, terjemahan, dan klip ulang tiap nomor listening. Audio sintetis
+membaca setiap nomor dua kali dengan jeda menjawab. Tinjau pelafalan TTS sebelum
+penggunaan ujian kelas. Transliterasi hanya bantuan, bukan pengganti tulisan Arab.
+
+Writing dibandingkan dengan varian kunci terdaftar. Harakat, tatweel, tanda baca,
+dan spasi berlebih diabaikan; hamzah, ة/ه, ي/ى, serta batas kata tetap dibedakan.
+Ini bukan penilaian esai bebas atau penilaian ketepatan harakat.
+
+Sumber: `lib/arabic1.ts`. Audio: `public/materials/arabic1/`. Generator:
+`scripts/generate-arabic1-audio.py`, menggunakan OmniVoice bahasa `ar` dan opsi
+`ARABIC_AUDIO_WORK_DIR`, `VOICESTUDIO_BASE_URL`, `VOICESTUDIO_API_KEY`.
+Python tidak otomatis memuat `.env.local`. Gunakan folder kerja baru jika naskah
+berubah agar tidak memakai klip lama. Uji dengan
+`node --test scripts/arabic1.test.cjs scripts/arabic-grading.test.cjs`.

@@ -15,3 +15,5 @@ next-env.d.ts
 Master/
 
 .DS_Store
+
+data/audio/

@@ -1,0 +1,6 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const vm=require('node:vm');const ts=require('typescript');
+const quiz={id:'arabic-test',language:'ar',questions:[{id:'w1',answerType:'text',acceptedAnswers:['أين البيت'],correctIndex:-1,options:[],prompt:'Where is the house?',explanation:'Test fixture'}]};
+const context={exports:{},require:()=>({getQuiz:()=>quiz})};vm.runInNewContext(ts.transpileModule(fs.readFileSync('lib/quiz.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,context);const api=context.exports;
+test('Arabic writing accepts harakat, kashida and punctuation',()=>{for(const answer of ['أَيْنَ الْبَيْتُ؟',' أين   البيت ','أيـن البيت'])assert.equal(api.grade('arabic-test',{w1:answer}).score,1);});
+test('Arabic grading preserves hamza, word boundaries and letter distinctions',()=>{for(const answer of ['اين البيت','أينالبيت','أين البنت',''])assert.equal(api.grade('arabic-test',{w1:answer}).score,0);});
+test('public Arabic questions include language but no answer key',()=>{const item=api.publicQuestions(quiz)[0];assert.equal(item.language,'ar');assert.equal(item.acceptedAnswers,undefined);});

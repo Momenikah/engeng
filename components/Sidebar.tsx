@@ -3,12 +3,9 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import ThemeToggle from "@/components/ThemeToggle";
-import { LANGUAGES } from "@/lib/catalog";
+import { LANGUAGES } from "@/lib/catalog-public";
 
 const LINKS = [
-  { href: "/speaking", label: "Latihan Pengucapan", icon: "🎧", adminOnly: false, languages: false },
-  { href: "/account", label: "Keamanan Akun", icon: "🔐", adminOnly: false, languages: false },
   { href: "/", label: "Dashboard", icon: "🏠", adminOnly: false, languages: false },
   { href: "/materials", label: "Video Pelajaran", icon: "🎬", adminOnly: false, languages: true },
   { href: "/quiz", label: "Latihan Soal", icon: "✍️", adminOnly: false, languages: true },
@@ -21,13 +18,10 @@ export default function Sidebar({
   isAdmin,
   name,
   email,
-  signOutButton,
 }: {
   isAdmin: boolean;
   name: string;
   email: string;
-  /** Form sign-out dirender di server agar server action tetap dipakai. */
-  signOutButton: React.ReactNode;
 }) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -191,7 +185,7 @@ export default function Sidebar({
       >
         {isAdmin ? "👑 Admin" : "🎓 Siswa"}
       </span>
-      <div className="mt-3">{signOutButton}</div>
+      <Link href="/settings" onClick={() => setOpen(false)} aria-current={pathname === '/settings' ? 'page' : undefined} className="btn btn-ghost mt-3 w-full" style={pathname === '/settings' ? { background: 'var(--brand-soft)', color: 'var(--brand-text)' } : undefined}><span aria-hidden>⚙️</span> Pengaturan</Link>
     </div>
   );
 
@@ -217,7 +211,7 @@ export default function Sidebar({
           </span>
           <span className="font-bold">Podcast Bahasa</span>
         </Link>
-        <ThemeToggle />
+
       </header>
 
       {/* Drawer mobile */}
@@ -227,7 +221,7 @@ export default function Sidebar({
           onClick={() => setOpen(false)}
         >
           <aside
-            className="animate-pop-in flex h-full w-72 max-w-[85%] flex-col gap-4 p-4"
+            className="animate-pop-in flex h-full w-72 max-w-[85%] overflow-y-auto flex-col gap-4 p-4"
             style={{ background: "var(--card)" }}
             onClick={(e) => e.stopPropagation()}
           >
@@ -249,7 +243,7 @@ export default function Sidebar({
 
       {/* Sidebar desktop */}
       <aside
-        className="card sticky top-6 hidden h-[calc(100vh-3rem)] w-64 shrink-0 flex-col p-4 md:flex"
+        className="card sticky top-6 hidden h-[calc(100vh-3rem)] w-64 shrink-0 flex-col overflow-y-auto p-4 md:flex"
         hidden={testFocusHidden}
         style={{ display: testFocusHidden ? "none" : undefined }}
       >
@@ -262,7 +256,7 @@ export default function Sidebar({
               Podcast Bahasa
             </span>
           </Link>
-          <ThemeToggle />
+
         </div>
         {nav}
         <div className="mt-auto">{account}</div>

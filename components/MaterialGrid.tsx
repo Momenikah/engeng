@@ -9,7 +9,7 @@ import {
   KIND_ICON,
   KIND_LABEL,
   type Material,
-} from "@/lib/catalog";
+} from "@/lib/catalog-public";
 
 /** Ubah tautan YouTube biasa menjadi URL embed. */
 function toEmbed(url: string): string {

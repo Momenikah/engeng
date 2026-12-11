@@ -23,7 +23,7 @@ export default function LoginForm({ supportEmail }: { supportEmail?: string }) {
         Masuk untuk mengakses materi dan latihan soal.
       </p>
 
-      {params.get("passwordChanged") === "1" && <p role="status" className="mb-4 text-sm">Password berhasil diganti. Silakan masuk kembali.</p>}
+      {params.get("passwordChanged") === "1" && <p role="status" className="alert alert-ok mb-4"><span aria-hidden>✓</span>Password berhasil diganti. Silakan masuk kembali dengan password baru.</p>}
       <form action={action} className="space-y-4">
         <input type="hidden" name="next" value={next} />
 

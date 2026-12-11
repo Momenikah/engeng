@@ -11,7 +11,7 @@ import Certificate from "@/components/Certificate";
 import ListeningAudio from "@/components/ListeningAudio";
 import ConfirmDialog from "@/components/ui/ConfirmDialog";
 import { useToast } from "@/components/ui/Toast";
-import { sectionGroups, type QuizSectionMeta } from "@/lib/catalog";
+import { sectionGroups, type QuizSectionMeta } from "@/lib/catalog-public";
 import type { AnswerValue, GradeResult, PublicQuestion } from "@/lib/quiz";
 
 const LETTERS = ["A", "B", "C", "D", "E"];
@@ -38,11 +38,11 @@ function formatTime(seconds: number) {
 }
 
 function hasAnswer(value: AnswerValue | undefined) {
-  return Array.isArray(value) ? value.length > 0 : value !== undefined;
+  return typeof value === "string" ? value.trim().length > 0 : Array.isArray(value) ? value.length > 0 : value !== undefined;
 }
 
 function selectedIndexes(value: AnswerValue | undefined): number[] {
-  if (value === undefined) return [];
+  if (value === undefined || typeof value === "string") return [];
   return Array.isArray(value) ? value : [value];
 }
 
@@ -60,6 +60,7 @@ export default function QuizRunner({
   questions: PublicQuestion[];
   sections?: QuizSectionMeta[];
 }) {
+  const [reviewOnlyWrong, setReviewOnlyWrong] = useState(false);
   const [answers, setAnswers] = useState<Record<string, AnswerValue>>({});
   const [result, setResult] = useState<GradeResult | null>(null);
   const [certificate, setCertificate] = useState<CertificateData | null>(null);
@@ -75,6 +76,21 @@ export default function QuizRunner({
   const [timeLeft, setTimeLeft] = useState<number | null>(null);
   const [storageReady, setStorageReady] = useState(false);
   const toast = useToast();
+  const hskAudioFolders: Record<string, string> = { "hsk-1-practice-a": "hsk1", "hsk-2-practice-a": "hsk2", "hsk-3-practice-a": "hsk3" };
+  const isHsk = quizId in hskAudioFolders;
+  const hskAudioFolder = hskAudioFolders[quizId];
+  const isArabic = quizId === "arabic-1-practice-a";
+  const hasLanguageReview = isHsk || isArabic;
+  const reviewAudioFolder = isArabic ? "arabic1" : hskAudioFolder;
+  const reviewSections = isArabic ? [
+    { id: "ar-listening", label: "Listening · الاستماع", tip: "Putar ulang audio, tirukan pengucapan, lalu periksa arti dan transliterasi bantu." },
+    { id: "ar-reading", label: "Reading · القراءة", tip: "Baca dari kanan ke kiri dan perhatikan kata ganti, kata tunjuk, serta kata depan." },
+    { id: "ar-writing", label: "Writing · الكتابة", tip: "Periksa bentuk huruf dan batas kata. Harakat boleh dihilangkan, tetapi hamzah serta ة/ه tetap dibedakan." },
+  ] : [
+    { id: "hsk-listening", label: "Listening · 听力", tip: "Dengarkan ulang nomor yang salah, tirukan kalimatnya, lalu periksa pinyin." },
+    { id: "hsk-reading", label: "Reading · 阅读", tip: "Baca kalimat tanpa pinyin dahulu, lalu cocokkan arti dan pola kalimatnya." },
+    { id: "hsk-writing", label: "Writing · 书写", tip: "Tulis ulang jawaban dengan hanzi dan perhatikan urutan kata." },
+  ];
   const storageKey = `englishlab:quiz:${quizId}:toefl-state`;
 
   const testSections = useMemo(
@@ -144,7 +160,7 @@ export default function QuizRunner({
           : saved.timeLeft
       );
       setStorageReady(true);
-      toast.ok("Progres TOEFL dipulihkan.");
+      toast.ok("Progres ujian dipulihkan.");
     } catch {
       window.localStorage.removeItem(storageKey);
       setStorageReady(true);
@@ -384,7 +400,7 @@ export default function QuizRunner({
           </p>
           <p className="muted mt-1 text-sm">
             {result.score} dari {result.total} soal benar
-            {!passed && ` - KKM ${KKM}%`}
+            {!passed && ` - Target latihan ${KKM}%`}
           </p>
 
           {result.convertedScore && (
@@ -500,16 +516,28 @@ export default function QuizRunner({
           </>
         )}
 
+        {hasLanguageReview && <section className="card space-y-4 p-5" aria-label="Ringkasan kemampuan bahasa">
+          <h2 className="text-lg font-bold">Peta kemampuanmu</h2>
+          <div className="grid gap-4 sm:grid-cols-2">{reviewSections.filter(section => result.review.some(q => q.sectionId === section.id)).map(section => {
+            const items = result.review.filter(q => q.sectionId === section.id);
+            const right = items.filter(q => q.correct).length;
+            return <div key={section.id} className="rounded-xl border p-4" style={{ borderColor: "var(--line)" }}><h3 className="font-semibold">{section.label}</h3><p className="my-2 text-2xl font-bold">{right}/{items.length}</p><progress className="w-full" value={right} max={items.length} aria-label={section.label} /><p className="muted mt-2 text-sm">{section.tip}</p></div>;
+          })}</div>
+          <p className="muted text-sm">Nilai latihan internal, bukan skor sertifikasi resmi. Jawaban kosong ikut masuk ke daftar perlu diulang.</p>
+          <label className="flex items-center gap-2"><input type="checkbox" checked={reviewOnlyWrong} onChange={e => setReviewOnlyWrong(e.target.checked)} />Tampilkan hanya soal salah atau kosong</label>
+          {reviewOnlyWrong && result.score === result.total && <p role="status">Semua jawaban benar. Kamu bisa meninjau kembali seluruh soal dengan mematikan filter.</p>}
+        </section>}
         <h2 className="pt-2 font-semibold">Pembahasan</h2>
 
         {result.review.map((q, i) => {
           const correctKeys = q.correctIndexes ?? [q.correctIndex];
           const chosenKeys = selectedIndexes(q.chosen ?? undefined);
-          const correct =
+          const correct = q.answerType === "text" ? q.correct :
             correctKeys.length === chosenKeys.length &&
             [...correctKeys]
               .sort((a, b) => a - b)
               .every((value, index) => value === [...chosenKeys].sort((a, b) => a - b)[index]);
+          if (hasLanguageReview && reviewOnlyWrong && correct) return null;
           return (
             <div
               key={q.id}
@@ -527,10 +555,13 @@ export default function QuizRunner({
                   {correct ? "OK" : "X"}
                 </span>
                 <p className="flex-1 font-medium">
-                  {i + 1}. {q.prompt}
+                  {i + 1}. {q.language === "ar" ? q.prompt.split("\n").map((line, index) => <span dir="auto" className="block leading-loose" key={index}>{line}</span>) : q.prompt}
                 </p>
               </div>
 
+              {hasLanguageReview && (q.sectionId === "hsk-listening" || q.sectionId === "ar-listening") && (<div className="mt-3 space-y-2"><p className="text-sm font-semibold">Dengarkan & tirukan · nomor {i + 1}</p><audio controls preload="none" className="w-full" aria-label={`Ulangi listening nomor ${i + 1}`} src={`/materials/${reviewAudioFolder}/clips/${String(i + 1).padStart(2, '0')}.mp3`} /></div>)}
+
+              {q.answerType === "text" && <div className="mt-3 space-y-2 pl-9"><p>Jawabanmu: <span lang={q.language} dir="auto" className="font-medium">{typeof q.chosen === "string" && q.chosen.trim() ? q.chosen : "Belum dijawab"}</span></p><p>Kunci yang diterima: <span lang={q.language} dir="auto" className="font-medium">{q.acceptedAnswers?.join(" / ")}</span></p></div>}
               <ul className="mt-3 space-y-1.5 pl-9">
                 {q.options.map((opt, idx) => {
                   const isKey = correctKeys.includes(idx);
@@ -554,7 +585,7 @@ export default function QuizRunner({
                       }}
                     >
                       <span className="w-4 shrink-0">{LETTERS[idx]}.</span>
-                      <span className="flex-1">{opt}</span>
+                      <span dir="auto" className={q.language === "ar" ? "flex-1 text-base leading-loose" : "flex-1"}>{opt}</span>
                       {isKey && <span className="badge">kunci</span>}
                       {isChosen && !isKey && (
                         <span className="badge">jawabanmu</span>
@@ -565,10 +596,10 @@ export default function QuizRunner({
               </ul>
 
               <p
-                className="muted mt-3 ml-9 rounded-lg px-3 py-2 text-sm leading-relaxed"
+                className="muted mt-3 ml-9 whitespace-pre-line rounded-lg px-3 py-2 text-sm leading-relaxed"
                 style={{ background: "var(--bg-soft)" }}
               >
-                {q.explanation}
+                {q.language === "ar" ? q.explanation.split("\n").map((line, index) => <span dir="auto" className="block leading-loose" key={index}>{line || "\u00a0"}</span>) : q.explanation}
               </p>
             </div>
           );
@@ -838,7 +869,7 @@ export default function QuizRunner({
 
             <p className="whitespace-pre-line font-medium">
               <span className="muted mr-1.5 font-bold">{i + 1}.</span>
-              {q.prompt}
+              {q.language === "ar" ? q.prompt.split("\n").map((line, index) => <span dir="auto" className="block leading-loose" key={index}>{line}</span>) : q.prompt}
             </p>
             {q.maxSelections && q.maxSelections > 1 && (
               <p className="muted mt-1 text-xs">
@@ -847,6 +878,7 @@ export default function QuizRunner({
               </p>
             )}
 
+            {q.answerType === "text" && <div className="mt-4"><label htmlFor={`writing-${q.id}`} className="label">{q.language === "ar" ? "Jawaban dalam bahasa Arab" : "Jawaban dalam hanzi sederhana"}</label><input id={`writing-${q.id}`} lang={q.language ?? "zh"} dir={q.language === "ar" ? "rtl" : "auto"} type="text" autoComplete="off" spellCheck={false} maxLength={200} className="input mt-1 text-lg" value={typeof answers[q.id] === "string" ? String(answers[q.id]) : ""} onChange={e => { const value = e.target.value; setAnswers(previous => ({ ...previous, [q.id]: value })); }} /><p className="muted mt-2 text-xs">{q.language === "ar" ? "Gunakan huruf Arab, dengan atau tanpa harakat. Maksimal 200 karakter." : "Gunakan IME Mandarin. Maksimal 200 karakter. Jangan tulis pinyin sebagai jawaban."}</p></div>}
             <div className="mt-3.5 space-y-2">
               {q.options.map((opt, idx) => {
                 const selected = answerIncludes(answers[q.id], idx);
@@ -892,7 +924,7 @@ export default function QuizRunner({
                     >
                       {LETTERS[idx]}
                     </span>
-                    <span className="flex-1">{opt}</span>
+                    <span dir="auto" className={q.language === "ar" ? "flex-1 text-base leading-loose" : "flex-1"}>{opt}</span>
                   </label>
                 );
               })}

@@ -93,16 +93,3 @@ for (const valid of [false, true]) test(`password change ${valid ? 'commits pass
   }
   assert.equal(released, true);
 });
-test('TTS rejects oversized text, unlisted voices, and invalid speeds', () => {
-  const { parseSpeechInput: parse } = load('lib/tts.ts', {});
-  const valid = { text: 'Hello world', voice: 'af_heart', speed: 1 };
-  assert.equal(parse(valid).model, 'kokoro');
-  for (const value of [null, {}, { ...valid, text: '' }, { ...valid, text: 'a'.repeat(1001) }, { ...valid, voice: 'unknown' }, { ...valid, speed: NaN }, { ...valid, speed: 2 }]) assert.equal(parse(value), null);
-});
-test('TTS endpoint requires a valid session before contacting a provider', async () => {
-  const api = load('app/api/tts/route.ts', {
-    '@/lib/auth': { getCurrentUser: async () => null }, '@/lib/db': {}, '@/lib/tts': {},
-  });
-  const response = await api.POST(new Request("http://localhost/api/tts", { method: "POST" }));
-  assert.equal(response.status, 401);
-});

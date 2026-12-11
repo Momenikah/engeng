@@ -35,6 +35,8 @@ COPY --from=builder --chown=nextjs:nodejs /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/scripts ./scripts
 COPY --from=builder --chown=nextjs:nodejs /app/db ./db
 
+RUN mkdir -p /app/data/audio && chown -R nextjs:nodejs /app/data
+
 USER nextjs
 EXPOSE 3000
 

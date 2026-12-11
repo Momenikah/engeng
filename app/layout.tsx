@@ -32,11 +32,18 @@ export const viewport: Viewport = {
 const themeInit = `
 (function () {
   try {
-    var saved = localStorage.getItem("englishlab-theme");
-    var dark = saved
-      ? saved === "dark"
-      : window.matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    var key = "englishlab-theme";
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    var apply = function () {
+      var saved = localStorage.getItem(key);
+      var dark = saved === "dark" || saved === "light" ? saved === "dark" : mq.matches;
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    };
+    apply();
+    // Mode "Sistem": ikuti perubahan tema OS secara langsung.
+    mq.addEventListener("change", function () {
+      if (!localStorage.getItem(key)) apply();
+    });
   } catch (e) {
     document.documentElement.dataset.theme = "light";
   }

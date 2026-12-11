@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LANGUAGES, type LanguageCode } from "@/lib/catalog";
+import { LANGUAGES, type LanguageCode } from "@/lib/catalog-public";
 
 /**
  * Kartu pemilihan bahasa — level pertama dari "menu tree" (Bahasa → item).

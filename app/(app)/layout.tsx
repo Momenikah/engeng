@@ -42,7 +42,6 @@ export default async function AppLayout({
         isAdmin={me.role === "admin"}
         name={me.fullName}
         email={me.email}
-        signOutButton={signOutButton}
       />
       <main className="animate-fade-up min-w-0 flex-1 pb-10">{children}</main>
     </div>

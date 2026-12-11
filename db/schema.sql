@@ -76,3 +76,19 @@ create table if not exists login_limits (
   attempts integer not null,
   expires_at timestamptz not null
 );
+
+-- Audio belajar: metadata/izin di Postgres, MP3 di AUDIO_STORAGE_DIR.
+create table if not exists learning_audio (
+  id uuid primary key,
+  owner_id uuid not null references users(id) on delete cascade,
+  title text not null,
+  text text not null,
+  language text not null check (language in ('en','zh','ja','ar','ko')),
+  voice text not null,
+  model text not null,
+  speed double precision not null,
+  shared boolean not null default false,
+  context text not null default '',
+  created_at timestamptz not null default now()
+);
+create index if not exists learning_audio_owner_idx on learning_audio(owner_id, created_at desc);
