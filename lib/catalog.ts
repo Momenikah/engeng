@@ -1,3 +1,37 @@
+import arabicLevel3 from "./arabic-level3.json";
+import arabicLevel2 from "./arabic-level2.json";
+import arabicLevel1 from "./arabic-level1.json";
+import mandarinAdvanced from "./mandarin-hsk7-9.json";
+import mandarinHSK6 from "./mandarin-hsk6.json";
+import mandarinHSK5 from "./mandarin-hsk5.json";
+import mandarinHSK4 from "./mandarin-hsk4.json";
+import mandarinHSK3 from "./mandarin-hsk3.json";
+import mandarinHSK2 from "./mandarin-hsk2.json";
+import mandarinHSK1 from "./mandarin-hsk1.json";
+import englishC2 from "./english-c2.json";
+import englishC1 from "./english-c1.json";
+import englishB2 from "./english-b2.json";
+import englishB1 from "./english-b1.json";
+import englishA2 from "./english-a2.json";
+import englishA1 from "./english-a1.json";
+import { turkish2Practice } from "./turkish2";
+import { turkish1Practice } from "./turkish1";
+import { dutch2Practice } from "./dutch2";
+import { dutch1Practice } from "./dutch1";
+import { german2Practice } from "./german2";
+import { german1Practice } from "./german1";
+import { korean3Practice } from "./korean3";
+import { korean2Practice } from "./korean2";
+import { korean1Practice } from "./korean1";
+import { japanese4Practice } from "./japanese4";
+import { japanese3Practice } from "./japanese3";
+import { japanese2Practice } from "./japanese2";
+import { japanese1Practice } from "./japanese1";
+import { arabic4Practice } from "./arabic4";
+import { arabic5Practice } from "./arabic5";
+import { arabic2Practice } from "./arabic2";
+import { arabic3PracticeB } from "./arabic3b";
+import { arabic3Practice } from "./arabic3";
 import { arabic1Practice } from "./arabic1";
 import { hsk3Practice } from "./hsk3";
 import "server-only";
@@ -114,26 +148,52 @@ export type Quiz = {
 
 // ---------------------------------------------------------------- MATERI
 
-/**
- * Bank Materi sengaja kosong: yang tersisa hanya TOEFL Practice Test 1
- * (lihat QUIZZES). Tambahkan entri di sini bila ada materi sungguhan yang
- * mau ditampilkan — berkasnya taruh di public/materials/.
- */
-/**
- * Video Pelajaran (dulu "Bank Materi"). Diisi tautan video YouTube per bahasa.
- * Contoh entri:
- *   {
- *     id: "vid-zh-1",
- *     title: "Pinyin Dasar untuk Pemula",
- *     description: "Pengenalan pinyin dan nada Mandarin.",
- *     kind: "video",
- *     language: "zh",
- *     folder: "Mandarin",
- *     url: "https://www.youtube.com/watch?v=XXXXXXXXXXX",
- *     external: true,
- *   },
- */
-export const MATERIALS: Material[] = [];
+function englishMaterials(level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2", units: typeof englishA1): Material[] {
+  return units.map(({ id, title, goal }, index) => ({
+  id, title, description: goal, language: "en", kind: "lesson",
+  folder: `Inggris ${level}`, external: false,
+  url: `/materials?lang=en&level=${level}&lesson=${index + 1}`,
+  }));
+}
+
+function mandarinMaterials(level: "HSK1" | "HSK2" | "HSK3" | "HSK4" | "HSK5" | "HSK6" | "HSK7-9", units: typeof mandarinHSK1): Material[] {
+  return units.map(({ id, title, goal }, index) => ({
+    id, title, description: goal, language: "zh", kind: "lesson",
+    folder: `Mandarin ${level}`, external: false,
+    url: `/materials?lang=zh&level=${level}&lesson=${index + 1}`,
+  }));
+}
+
+export const MATERIALS: Material[] = [
+  ...arabicLevel1.map(({ id, title, goal }, index): Material => ({
+    id, title, description: goal, language: "ar", kind: "lesson",
+    folder: "Arabic Level1", external: false,
+    url: `/materials?lang=ar&level=Level1&lesson=${index + 1}`,
+  })),
+  ...arabicLevel2.map(({ id, title, goal }, index): Material => ({
+    id, title, description: goal, language: "ar", kind: "lesson",
+    folder: "Arabic Level2", external: false,
+    url: `/materials?lang=ar&level=Level2&lesson=${index + 1}`,
+  })),
+  ...arabicLevel3.map(({ id, title, goal }, index): Material => ({
+    id, title, description: goal, language: "ar", kind: "lesson",
+    folder: "Arabic Level3", external: false,
+    url: `/materials?lang=ar&level=Level3&lesson=${index + 1}`,
+  })),
+  ...englishMaterials("A1", englishA1),
+  ...englishMaterials("A2", englishA2),
+  ...englishMaterials("B1", englishB1),
+  ...englishMaterials("B2", englishB2),
+  ...englishMaterials("C1", englishC1),
+  ...englishMaterials("C2", englishC2),
+  ...mandarinMaterials("HSK1", mandarinHSK1),
+  ...mandarinMaterials("HSK2", mandarinHSK2),
+  ...mandarinMaterials("HSK3", mandarinHSK3),
+  ...mandarinMaterials("HSK4", mandarinHSK4),
+  ...mandarinMaterials("HSK5", mandarinHSK5),
+  ...mandarinMaterials("HSK6", mandarinHSK6),
+  ...mandarinMaterials("HSK7-9", mandarinAdvanced),
+];
 
 // ------------------------------------------------------------ LATIHAN SOAL
 
@@ -234,6 +294,24 @@ export const QUIZZES: Quiz[] = [
   hsk2Practice,
   hsk3Practice,
   arabic1Practice,
+  arabic2Practice,
+  arabic3Practice,
+  arabic3PracticeB,
+  arabic4Practice,
+  arabic5Practice,
+  japanese1Practice,
+  japanese2Practice,
+  japanese3Practice,
+  japanese4Practice,
+  korean1Practice,
+  korean2Practice,
+  korean3Practice,
+  german1Practice,
+  german2Practice,
+  dutch1Practice,
+  dutch2Practice,
+  turkish1Practice,
+  turkish2Practice,
   {
     id: "toefl-practice-1",
     title: "Paket TOEFL Test A",
@@ -557,7 +635,7 @@ export function quizzesByLanguage(lang: LanguageCode): Quiz[] {
   return QUIZZES.filter((q) => q.language === lang);
 }
 
-/** Video pelajaran untuk satu bahasa. */
+/** Materi untuk satu bahasa. */
 export function materialsByLanguage(lang: LanguageCode): Material[] {
   return MATERIALS.filter((m) => m.language === lang);
 }
@@ -574,7 +652,7 @@ export function toeflTestLabel(quizId: string): string {
 }
 
 export function countByKind(): Record<MaterialKind, number> {
-  const counts: Record<MaterialKind, number> = { pdf: 0, doc: 0, video: 0 };
+  const counts: Record<MaterialKind, number> = { pdf: 0, doc: 0, video: 0, lesson: 0 };
   for (const m of MATERIALS) counts[m.kind]++;
   return counts;
 }

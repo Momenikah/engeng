@@ -33,7 +33,7 @@ export type Summary = {
   perFolder: { folder: string; studied: number; total: number }[];
   perQuiz: { id: string; title: string; attempts: number; best: number }[];
   buckets: Bucket[];
-  notStudied: { id: string; title: string; folder: string }[];
+  notStudied: { url: string; id: string; title: string; folder: string }[];
 };
 
 type ViewRow = { material_id: string; action: string; created_at: Date };
@@ -162,7 +162,7 @@ export async function getSummary(
     ),
   ]);
 
-  const studiedIds = new Set(views.map((v) => v.material_id));
+  const studiedIds = new Set(views.map((v) => v.material_id).filter(id => MATERIALS.some(m => m.id === id)));
   const downloads = views.filter((v) => v.action === "download").length;
 
   const dayKeys = new Set<string>([
@@ -209,6 +209,6 @@ export async function getSummary(
     buckets: buildBuckets(days, views, attempts),
     notStudied: MATERIALS.filter((m) => !studiedIds.has(m.id))
       .slice(0, 6)
-      .map((m) => ({ id: m.id, title: m.title, folder: m.folder })),
+      .map((m) => ({ url: m.url, id: m.id, title: m.title, folder: m.folder })),
   };
 }

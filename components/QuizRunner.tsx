@@ -79,12 +79,44 @@ export default function QuizRunner({
   const hskAudioFolders: Record<string, string> = { "hsk-1-practice-a": "hsk1", "hsk-2-practice-a": "hsk2", "hsk-3-practice-a": "hsk3" };
   const isHsk = quizId in hskAudioFolders;
   const hskAudioFolder = hskAudioFolders[quizId];
-  const isArabic = quizId === "arabic-1-practice-a";
-  const hasLanguageReview = isHsk || isArabic;
-  const reviewAudioFolder = isArabic ? "arabic1" : hskAudioFolder;
-  const reviewSections = isArabic ? [
-    { id: "ar-listening", label: "Listening · الاستماع", tip: "Putar ulang audio, tirukan pengucapan, lalu periksa arti dan transliterasi bantu." },
-    { id: "ar-reading", label: "Reading · القراءة", tip: "Baca dari kanan ke kiri dan perhatikan kata ganti, kata tunjuk, serta kata depan." },
+  const arabicFolder = quizId === "arabic-3-practice-b" ? "3b" : /^arabic-([1-5])-practice-a$/.exec(quizId)?.[1];
+  const isArabic = Boolean(arabicFolder);
+  const japaneseLevel = /^japanese-([1234])-practice-a$/.exec(quizId)?.[1];
+  const isJapanese = Boolean(japaneseLevel);
+  const koreanLevel = /^korean-([123])-practice-a$/.exec(quizId)?.[1];
+  const isKorean = Boolean(koreanLevel);
+  const germanLevel = /^german-([12])-practice-a$/.exec(quizId)?.[1];
+  const isGerman = Boolean(germanLevel);
+  const turkishLevel = /^turkish-([12])-practice-a$/.exec(quizId)?.[1];
+  const isTurkish = Boolean(turkishLevel);
+  const dutchLevel = /^dutch-([12])-practice-a$/.exec(quizId)?.[1];
+  const isDutch = Boolean(dutchLevel);
+  const groupedListening = isTurkish || isDutch || isGerman || isKorean || isJapanese || (isArabic && arabicFolder !== "1");
+  const hasLanguageReview = isHsk || isArabic || isJapanese || isKorean || isGerman || isDutch || isTurkish;
+  const reviewAudioFolder = isTurkish ? `turkish${turkishLevel}` : isDutch ? `dutch${dutchLevel}` : isGerman ? `german${germanLevel}` : isKorean ? `korean${koreanLevel}` : isJapanese ? `japanese${japaneseLevel}` : isArabic ? `arabic${arabicFolder}` : hskAudioFolder;
+  const reviewSections = isTurkish ? [
+    { id: "tr-listening", label: "Menyimak · Dinleme", tip: "Cocokkan angka dan waktu dengan naskah." },
+    { id: "tr-reading", label: "Membaca · Okuma", tip: "Periksa vokal terakhir untuk memilih akhiran." },
+    { id: "tr-writing", label: "Menulis · Yazma", tip: "Perhatikan perbedaan ı dan i serta urutan kata." },
+  ] : isDutch ? [
+    { id: "nl-listening", label: "Menyimak · Luisteren", tip: "Putar ulang dan cocokkan kata kunci, harga, serta jam dengan naskah." },
+    { id: "nl-reading", label: "Membaca · Lezen", tip: "Periksa artikel de dan het, bentuk jamak, dan posisi verba." },
+    { id: "nl-writing", label: "Menulis · Schrijven", tip: "Periksa ejaan, huruf kapital, dan urutan subjek serta kata kerja." },
+  ] : isGerman ? [
+    { id: "de-listening", label: "Menyimak · Hören", tip: "Putar ulang dan cocokkan kata kunci, bilangan, serta waktu dengan naskah." },
+    { id: "de-reading", label: "Membaca · Lesen", tip: "Perhatikan artikel, subjek, dan posisi kata kerja dalam kalimat." },
+    { id: "de-writing", label: "Menulis · Schreiben", tip: "Periksa huruf kapital pada kata benda dan akhiran kata kerja." },
+  ] : isKorean ? [
+    { id: "ko-listening", label: "Menyimak · 듣기", tip: "Putar kembali rekaman dan cocokkan angka serta kata kunci dengan naskah Hangul." },
+    { id: "ko-reading", label: "Membaca · 읽기", tip: "Perhatikan konsonan akhir dan fungsi partikel pada setiap kata." },
+    { id: "ko-writing", label: "Menulis · 쓰기", tip: "Periksa blok suku kata, batas kata, dan akhiran kata kerja." },
+  ] : isJapanese ? [
+    { id: "ja-listening", label: "Menyimak · 聴解", tip: "Dengarkan kembali tanpa melihat romaji, lalu cocokkan dengan naskah." },
+    { id: "ja-reading", label: "Membaca · 読解", tip: "Periksa bunyi panjang, kana kecil, dan fungsi partikel dalam kalimat." },
+    { id: "ja-writing", label: "Menulis · 書く", tip: "Bandingkan hiragana, katakana, kanji, dan susunan kata dengan kunci." },
+  ] : isArabic ? [
+    { id: "ar-listening", label: "Listening · الاستماع", tip: "Putar ulang audio, tirukan pengucapan, lalu cocokkan naskah dengan artinya." },
+    { id: "ar-reading", label: "Reading · القراءة", tip: "Baca dari kanan ke kiri dan perhatikan rujukan kata ganti dan hubungan antarfrasa." },
     { id: "ar-writing", label: "Writing · الكتابة", tip: "Periksa bentuk huruf dan batas kata. Harakat boleh dihilangkan, tetapi hamzah serta ة/ه tetap dibedakan." },
   ] : [
     { id: "hsk-listening", label: "Listening · 听力", tip: "Dengarkan ulang nomor yang salah, tirukan kalimatnya, lalu periksa pinyin." },
@@ -559,7 +591,7 @@ export default function QuizRunner({
                 </p>
               </div>
 
-              {hasLanguageReview && (q.sectionId === "hsk-listening" || q.sectionId === "ar-listening") && (<div className="mt-3 space-y-2"><p className="text-sm font-semibold">Dengarkan & tirukan · nomor {i + 1}</p><audio controls preload="none" className="w-full" aria-label={`Ulangi listening nomor ${i + 1}`} src={`/materials/${reviewAudioFolder}/clips/${String(i + 1).padStart(2, '0')}.mp3`} /></div>)}
+              {hasLanguageReview && (q.sectionId === "hsk-listening" || q.sectionId === "ar-listening" || q.sectionId === "ja-listening" || q.sectionId === "ko-listening" || q.sectionId === "de-listening" || q.sectionId === "nl-listening" || q.sectionId === "tr-listening") && (<div className="mt-3 space-y-2"><p className="text-sm font-semibold">Dengarkan & tirukan · nomor {i + 1}</p><audio controls preload="none" className="w-full" aria-label={`Ulangi listening nomor ${i + 1}`} src={`/materials/${reviewAudioFolder}/clips/${String(groupedListening ? Math.floor(i / 4) + 1 : i + 1).padStart(2, '0')}.mp3`} /></div>)}
 
               {q.answerType === "text" && <div className="mt-3 space-y-2 pl-9"><p>Jawabanmu: <span lang={q.language} dir="auto" className="font-medium">{typeof q.chosen === "string" && q.chosen.trim() ? q.chosen : "Belum dijawab"}</span></p><p>Kunci yang diterima: <span lang={q.language} dir="auto" className="font-medium">{q.acceptedAnswers?.join(" / ")}</span></p></div>}
               <ul className="mt-3 space-y-1.5 pl-9">
@@ -878,7 +910,7 @@ export default function QuizRunner({
               </p>
             )}
 
-            {q.answerType === "text" && <div className="mt-4"><label htmlFor={`writing-${q.id}`} className="label">{q.language === "ar" ? "Jawaban dalam bahasa Arab" : "Jawaban dalam hanzi sederhana"}</label><input id={`writing-${q.id}`} lang={q.language ?? "zh"} dir={q.language === "ar" ? "rtl" : "auto"} type="text" autoComplete="off" spellCheck={false} maxLength={200} className="input mt-1 text-lg" value={typeof answers[q.id] === "string" ? String(answers[q.id]) : ""} onChange={e => { const value = e.target.value; setAnswers(previous => ({ ...previous, [q.id]: value })); }} /><p className="muted mt-2 text-xs">{q.language === "ar" ? "Gunakan huruf Arab, dengan atau tanpa harakat. Maksimal 200 karakter." : "Gunakan IME Mandarin. Maksimal 200 karakter. Jangan tulis pinyin sebagai jawaban."}</p></div>}
+            {q.answerType === "text" && <div className="mt-4"><label htmlFor={`writing-${q.id}`} className="label">{q.language === "ar" ? "Jawaban dalam bahasa Arab" : isTurkish ? "Jawaban dalam bahasa Turki" : isDutch ? "Jawaban dalam bahasa Belanda" : isGerman ? "Jawaban dalam bahasa Jerman" : isKorean ? "Jawaban dalam Hangul" : isJapanese ? "Jawaban dalam bahasa Jepang" : "Jawaban dalam hanzi sederhana"}</label><input id={`writing-${q.id}`} lang={q.language ?? "zh"} dir={q.language === "ar" ? "rtl" : "auto"} type="text" autoComplete="off" spellCheck={false} maxLength={200} className="input mt-1 text-lg" value={typeof answers[q.id] === "string" ? String(answers[q.id]) : ""} onChange={e => { const value = e.target.value; setAnswers(previous => ({ ...previous, [q.id]: value })); }} /><p className="muted mt-2 text-xs">{q.language === "ar" ? "Gunakan huruf Arab, dengan atau tanpa harakat. Maksimal 200 karakter." : isTurkish ? "Perhatikan huruf kapital dan ejaan ç, ğ, ı, İ, ö, ş, ü." : isDutch ? "Perhatikan huruf kapital dan spasi antarkata." : isGerman ? "Perhatikan huruf kapital. Untuk ä, ö, ü, ß boleh gunakan ae, oe, ue, ss." : isKorean ? "Ketik Hangul dengan spasi antarkata. Tulis partikel menyatu dengan kata sebelumnya." : isJapanese ? "Gunakan papan ketik Jepang dan ikuti aksara yang diminta. Maksimal 200 karakter." : "Gunakan IME Mandarin. Maksimal 200 karakter. Jangan tulis pinyin sebagai jawaban."}</p></div>}
             <div className="mt-3.5 space-y-2">
               {q.options.map((opt, idx) => {
                 const selected = answerIncludes(answers[q.id], idx);

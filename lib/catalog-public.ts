@@ -1,8 +1,8 @@
 // Browser-safe catalog labels, types and section grouping. No exam data or keys.
-export type MaterialKind = "pdf" | "doc" | "video";
+export type MaterialKind = "pdf" | "doc" | "video" | "lesson";
 
-/** Bahasa yang dipelajari di aplikasi (kategori utama Video & Latihan Soal). */
-export type LanguageCode = "en" | "zh" | "ar" | "ja" | "ko";
+/** Bahasa yang dipelajari di aplikasi (kategori utama Materi & Latihan Soal). */
+export type LanguageCode = "en" | "zh" | "ar" | "ja" | "ko" | "de" | "nl" | "tr";
 
 export const LANGUAGES: { code: LanguageCode; label: string; emoji: string }[] =
   [
@@ -10,6 +10,9 @@ export const LANGUAGES: { code: LanguageCode; label: string; emoji: string }[] =
     { code: "zh", label: "Mandarin", emoji: "🇨🇳" },
     { code: "ar", label: "Arabic", emoji: "🇸🇦" },
     { code: "ja", label: "Japanese", emoji: "🇯🇵" },
+    { code: "de", label: "Jerman", emoji: "🇩🇪" },
+    { code: "nl", label: "Belanda", emoji: "🇳🇱" },
+    { code: "tr", label: "Turki", emoji: "🇹🇷" },
     { code: "ko", label: "Korea", emoji: "🇰🇷" },
   ];
 
@@ -66,12 +69,14 @@ export const KIND_LABEL: Record<MaterialKind, string> = {
   pdf: "PDF",
   doc: "Dokumen",
   video: "Video",
+  lesson: "Pelajaran",
 };
 
 export const KIND_ICON: Record<MaterialKind, string> = {
   pdf: "📕",
   doc: "📘",
   video: "🎬",
+  lesson: "📚",
 };
 
 /** Warna aksen per tipe materi (dipakai di kartu Bank Materi). */
@@ -79,6 +84,7 @@ export const KIND_COLOR: Record<MaterialKind, string> = {
   pdf: "#e11d48",
   doc: "#2563eb",
   video: "#9333ea",
+  lesson: "#0d9488",
 };
 
 export const LEVEL_LABEL: Record<"beginner" | "intermediate" | "advanced", string> = {

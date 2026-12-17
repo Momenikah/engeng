@@ -7,7 +7,7 @@ import { LANGUAGES } from "@/lib/catalog-public";
 
 const LINKS = [
   { href: "/", label: "Dashboard", icon: "🏠", adminOnly: false, languages: false },
-  { href: "/materials", label: "Video Pelajaran", icon: "🎬", adminOnly: false, languages: true },
+  { href: "/materials", label: "Materi", icon: "📚", adminOnly: false, languages: true },
   { href: "/quiz", label: "Latihan Soal", icon: "✍️", adminOnly: false, languages: true },
   { href: "/ringkasan", label: "Ringkasan", icon: "📊", adminOnly: false, languages: false },
   { href: "/riwayat", label: "Riwayat Nilai", icon: "📈", adminOnly: false, languages: false },
@@ -84,7 +84,7 @@ export default function Sidebar({
           );
         }
 
-        // Menu dengan submenu bahasa (Video Pelajaran, Latihan Soal).
+        // Menu dengan submenu bahasa (Materi, Latihan Soal).
         const expanded = isSubOpen(link.href);
         // "Aktif" untuk induk hanya bila di landing (tanpa ?lang).
         const parentActive = active && !currentLang;

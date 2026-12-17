@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "en-a1-1",
+    "title": "Salam dan perkenalan",
+    "goal": "Menyapa dan menyebutkan nama serta asal.",
+    "vocab": [
+      [
+        "hello",
+        "halo"
+      ],
+      [
+        "from",
+        "dari"
+      ],
+      [
+        "nice to meet you",
+        "senang berkenalan"
+      ],
+      [
+        "too",
+        "juga"
+      ],
+      [
+        "good morning",
+        "selamat pagi"
+      ],
+      [
+        "first",
+        "pertama"
+      ],
+      [
+        "teacher",
+        "guru"
+      ],
+      [
+        "same",
+        "sama"
+      ],
+      [
+        "good afternoon",
+        "selamat siang atau sore"
+      ],
+      [
+        "good evening",
+        "selamat malam (sapaan)"
+      ],
+      [
+        "goodbye",
+        "selamat tinggal"
+      ],
+      [
+        "welcome",
+        "selamat datang"
+      ],
+      [
+        "name",
+        "nama"
+      ],
+      [
+        "friend",
+        "teman"
+      ],
+      [
+        "new",
+        "baru"
+      ]
+    ],
+    "rule": "I am, you are",
+    "note": "Gunakan am setelah I dan are setelah you. Dalam percakapan, I am menjadi I’m dan you are menjadi you’re. Untuk bertanya, pindahkan are ke depan you.",
+    "text": "Hi, I’m Mia. Are you from Bali? Yes, I am. My name is Rio. Nice to meet you, Rio!",
+    "meaning": "Hai, saya Mia. Kamu dari Bali? Ya. Nama saya Rio. Senang berkenalan denganmu, Rio!",
+    "task": "Sapa teman baru dan perkenalkan diri dalam tiga kalimat.",
+    "model": "Hello! I’m Lina. I’m from Jakarta.",
+    "questions": [
+      {
+        "prompt": "Siapa yang bertanya tentang Bali?",
+        "options": [
+          "Mia",
+          "Ben",
+          "Rio"
+        ],
+        "key": "Mia",
+        "why": "Mia memperkenalkan diri sebelum bertanya."
+      },
+      {
+        "prompt": "I ___ from Bandung.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "key": "am",
+        "why": "I berpasangan dengan am."
+      },
+      {
+        "prompt": "___ you Rio?",
+        "options": [
+          "Am",
+          "Is",
+          "Are"
+        ],
+        "key": "Are",
+        "why": "Letakkan are sebelum you untuk pertanyaan."
+      },
+      {
+        "prompt": "Siapa guru Leo?",
+        "options": [
+          "Emma",
+          "Jack",
+          "Miss Green"
+        ],
+        "key": "Miss Green",
+        "why": "My teacher memperkenalkan nama guru."
+      },
+      {
+        "prompt": "Apa hubungan Jack dan Leo?",
+        "options": [
+          "Tetangga",
+          "Teman sekelas",
+          "Saudara"
+        ],
+        "key": "Teman sekelas",
+        "why": "The same class berarti kelas yang sama."
+      }
+    ],
+    "dictation": "My name is Emma.",
+    "reading": "Good morning! I am Leo. Today is my first day at a new school. My teacher is Miss Green. The boy next to me is Jack. He is from Canada. We are in the same class.",
+    "translation": "Selamat pagi! Saya Leo. Hari ini hari pertama saya di sekolah baru. Guru saya Bu Green. Anak laki-laki di sebelah saya bernama Jack. Dia dari Kanada. Kami sekelas.",
+    "wrong": "I are from Java.",
+    "fixed": "I am from Java.",
+    "tip": "Pasangan I adalah am. Untuk menyangkal, tambahkan not setelah am.",
+    "example": "Am I in your class?",
+    "exampleMeaning": "Apakah saya sekelas denganmu?",
+    "review": {
+      "prompt": "Lily says, “I’m from Sydney.” Pilih pertanyaan yang cocok.",
+      "key": "Where are you from?",
+      "options": [
+        "What is your name?",
+        "How are you?",
+        "Where are you from?"
+      ],
+      "why": "Where menanyakan asal tempat. How are you menanyakan kabar."
+    },
+    "finalCheck": {
+      "prompt": "“Hi, I’m Omar.” Pilih sapaan saat pertama berkenalan.",
+      "key": "Nice to meet you, Omar.",
+      "options": [
+        "See you next year, Mum.",
+        "Nice to meet you, Omar.",
+        "Good night, Dad."
+      ],
+      "why": "Nice to meet you digunakan saat pertama berkenalan."
+    }
+  },
+  {
+    "id": "en-a1-2",
+    "title": "Mengeja dan bertukar kontak",
+    "goal": "Mengeja nama dan memahami nomor telepon.",
+    "vocab": [
+      [
+        "spell",
+        "mengeja"
+      ],
+      [
+        "last name",
+        "nama keluarga"
+      ],
+      [
+        "phone number",
+        "nomor telepon"
+      ],
+      [
+        "again",
+        "lagi"
+      ],
+      [
+        "form",
+        "formulir"
+      ],
+      [
+        "email address",
+        "alamat surel"
+      ],
+      [
+        "empty",
+        "kosong"
+      ],
+      [
+        "front desk",
+        "meja penerima tamu"
+      ],
+      [
+        "first name",
+        "nama depan"
+      ],
+      [
+        "letter",
+        "huruf"
+      ],
+      [
+        "number",
+        "angka"
+      ],
+      [
+        "write",
+        "menulis"
+      ],
+      [
+        "repeat",
+        "mengulangi"
+      ],
+      [
+        "last",
+        "terakhir"
+      ],
+      [
+        "zero",
+        "nol"
+      ]
+    ],
+    "rule": "What dan how",
+    "note": "What menanyakan informasi, seperti What is your name? How menanyakan cara, seperti How do you spell it? Ucapkan nomor telepon satu digit per satu. Huruf A berbunyi ei, E berbunyi i, dan I berbunyi ai.",
+    "text": "My last name is Lane. That’s L, A, N, E. My phone number is five, five, five, zero, one, two, three.",
+    "meaning": "Nama keluarga saya Lane. Ejaannya L-A-N-E. Nomor saya 5550123.",
+    "task": "Eja nama dan sebutkan nomor rekaan untuk latihan.",
+    "model": "My name is Ana. A, N, A. My number is five, five, five, zero, one, four, two.",
+    "questions": [
+      {
+        "prompt": "Apa nama keluarga dalam rekaman?",
+        "options": [
+          "Line",
+          "Lane",
+          "Lean"
+        ],
+        "key": "Lane",
+        "why": "Urutan hurufnya L-A-N-E."
+      },
+      {
+        "prompt": "___ do you spell your name?",
+        "options": [
+          "Who",
+          "Where",
+          "How"
+        ],
+        "key": "How",
+        "why": "How menanyakan cara mengeja."
+      },
+      {
+        "prompt": "Apa tiga digit terakhir nomor itu?",
+        "options": [
+          "213",
+          "123",
+          "132"
+        ],
+        "key": "123",
+        "why": "One, two, three berarti 123."
+      },
+      {
+        "prompt": "Kolom mana yang boleh kosong?",
+        "options": [
+          "Nomor telepon",
+          "Alamat surel",
+          "Nama depan"
+        ],
+        "key": "Nomor telepon",
+        "why": "Leave ... empty berarti membiarkan kosong."
+      },
+      {
+        "prompt": "Siapa yang menerima formulir?",
+        "options": [
+          "Guru musik",
+          "Kim",
+          "Leo"
+        ],
+        "key": "Kim",
+        "why": "Give the form to Kim menyebut penerima."
+      }
+    ],
+    "dictation": "Please spell your name.",
+    "reading": "Welcome to the music club. Please write your first name and last name on this form. We need your email address, too. You can leave the phone number box empty. Give the form to Kim at the front desk.",
+    "translation": "Selamat datang di klub musik. Tulis nama depan dan nama keluarga di formulir ini. Kami juga perlu alamat surelmu. Kolom nomor telepon boleh dikosongkan. Serahkan formulir kepada Kim di meja penerima tamu.",
+    "wrong": "How you spell it?",
+    "fixed": "How do you spell it?",
+    "tip": "Letakkan do sebelum you untuk pertanyaan dengan kata kerja spell.",
+    "example": "What is your email address?",
+    "exampleMeaning": "Apa alamat surelmu?",
+    "review": {
+      "prompt": "A student says, “B, E, L, L.” Apa yang ia lakukan?",
+      "key": "Mengeja nama",
+      "options": [
+        "Memberi alamat",
+        "Mengeja nama",
+        "Menyebut usia"
+      ],
+      "why": "Nama huruf yang dibaca berurutan membentuk Bell."
+    },
+    "finalCheck": {
+      "prompt": "Nomor loker saya four, zero, nine. Loker mana yang harus dicari?",
+      "key": "409",
+      "options": [
+        "409",
+        "490",
+        "904"
+      ],
+      "why": "Nomor dibaca berurutan. Zero adalah nol di tengah."
+    }
+  },
+  {
+    "id": "en-a1-3",
+    "title": "Usia dan pekerjaan",
+    "goal": "Menyatakan usia, pekerjaan, dan identitas orang lain.",
+    "vocab": [
+      [
+        "years old",
+        "berusia"
+      ],
+      [
+        "student",
+        "pelajar"
+      ],
+      [
+        "nurse",
+        "perawat"
+      ],
+      [
+        "office",
+        "kantor"
+      ],
+      [
+        "older",
+        "lebih tua"
+      ],
+      [
+        "cook",
+        "juru masak"
+      ],
+      [
+        "clean",
+        "membersihkan"
+      ],
+      [
+        "room",
+        "kamar"
+      ],
+      [
+        "age",
+        "usia"
+      ],
+      [
+        "job",
+        "pekerjaan"
+      ],
+      [
+        "artist",
+        "seniman"
+      ],
+      [
+        "doctor",
+        "dokter"
+      ],
+      [
+        "farmer",
+        "petani"
+      ],
+      [
+        "work",
+        "bekerja"
+      ],
+      [
+        "young",
+        "muda"
+      ]
+    ],
+    "rule": "He, she dan is",
+    "note": "He dan she memakai is. Untuk usia gunakan be, misalnya I am twenty, bukan I have twenty. Sebelum pekerjaan tunggal gunakan a atau an sesuai bunyi awal, seperti a nurse dan an artist.",
+    "text": "This is Ben. He is nineteen years old. He is a student. His sister is an artist.",
+    "meaning": "Ini Ben. Usianya 19 tahun. Ia seorang pelajar. Kakak atau adik perempuannya seorang seniman.",
+    "task": "Perkenalkan seseorang dengan nama, usia, dan pekerjaan.",
+    "model": "This is Ayu. She is thirty. She is a nurse.",
+    "questions": [
+      {
+        "prompt": "Berapa usia Ben?",
+        "options": [
+          "90",
+          "9",
+          "19"
+        ],
+        "key": "19",
+        "why": "Nineteen berarti 19, sedangkan ninety berarti 90."
+      },
+      {
+        "prompt": "She is ___ artist.",
+        "options": [
+          "an",
+          "a",
+          "are"
+        ],
+        "key": "an",
+        "why": "Artist dimulai dengan bunyi vokal."
+      },
+      {
+        "prompt": "Pilih kalimat untuk usia 20 tahun.",
+        "options": [
+          "I is twenty.",
+          "I am twenty.",
+          "I have twenty years."
+        ],
+        "key": "I am twenty.",
+        "why": "Usia dalam bahasa Inggris memakai be."
+      },
+      {
+        "prompt": "Berapa usia Eva?",
+        "options": [
+          "20 tahun",
+          "22 tahun",
+          "18 tahun"
+        ],
+        "key": "22 tahun",
+        "why": "Dua tahun lebih tua dari 20 berarti 22."
+      },
+      {
+        "prompt": "Apa tugas narator di hotel?",
+        "options": [
+          "Membersihkan kamar",
+          "Memasak",
+          "Menerima tamu"
+        ],
+        "key": "Membersihkan kamar",
+        "why": "I clean the rooms menjelaskan tugas narator."
+      }
+    ],
+    "dictation": "She is a teacher.",
+    "reading": "I am twenty years old. My friend Eva is two years older than me. She is a cook at a small hotel. I work there too, but I am not a cook. I clean the rooms in the morning.",
+    "translation": "Saya berusia 20 tahun. Teman saya Eva dua tahun lebih tua. Ia juru masak di hotel kecil. Saya juga bekerja di sana, tetapi saya bukan juru masak. Saya membersihkan kamar pada pagi hari.",
+    "wrong": "He is an cook.",
+    "fixed": "He is a cook.",
+    "tip": "Cook diawali bunyi konsonan. Sebaliknya, hour dimulai dengan bunyi vokal sehingga memakai an.",
+    "example": "Is she a student?",
+    "exampleMeaning": "Apakah dia pelajar?",
+    "review": {
+      "prompt": "My uncle works in a hospital. He is ___ nurse.",
+      "key": "a",
+      "options": [
+        "an",
+        "two",
+        "a"
+      ],
+      "why": "Nurse diawali bunyi konsonan dan merujuk pada satu orang."
+    },
+    "finalCheck": {
+      "prompt": "A: How old is your sister? B: ___.",
+      "key": "She’s eleven.",
+      "options": [
+        "She’s at school.",
+        "She’s eleven.",
+        "She’s a student."
+      ],
+      "why": "How old menanyakan usia, bukan tempat atau pekerjaan."
+    }
+  },
+  {
+    "id": "en-a1-4",
+    "title": "Keluarga dan kepemilikan",
+    "goal": "Menjelaskan hubungan keluarga dan pemilik benda.",
+    "vocab": [
+      [
+        "parents",
+        "orang tua"
+      ],
+      [
+        "brother",
+        "saudara laki-laki"
+      ],
+      [
+        "daughter",
+        "anak perempuan"
+      ],
+      [
+        "their",
+        "milik mereka"
+      ],
+      [
+        "aunt",
+        "bibi"
+      ],
+      [
+        "son",
+        "anak laki-laki"
+      ],
+      [
+        "cousin",
+        "sepupu"
+      ],
+      [
+        "uncle",
+        "paman"
+      ],
+      [
+        "mother",
+        "ibu"
+      ],
+      [
+        "father",
+        "ayah"
+      ],
+      [
+        "sister",
+        "saudara perempuan"
+      ],
+      [
+        "husband",
+        "suami"
+      ],
+      [
+        "wife",
+        "istri"
+      ],
+      [
+        "children",
+        "anak-anak"
+      ],
+      [
+        "family",
+        "keluarga"
+      ]
+    ],
+    "rule": "My, his, her dan ’s",
+    "note": "Letakkan my, his, her atau their sebelum benda. Pilih his atau her berdasarkan pemilik. Tambahkan ’s pada nama untuk menunjukkan hubungan, misalnya Nina’s father berarti ayah Nina.",
+    "text": "My parents live in Solo. Their house is small. My brother has a daughter. Her name is Nina.",
+    "meaning": "Orang tua saya tinggal di Solo. Rumah mereka kecil. Saudara laki-laki saya punya anak perempuan. Namanya Nina.",
+    "task": "Gambarkan dua anggota keluarga dan sebutkan satu benda milik mereka.",
+    "model": "My aunt is Ina. Her son is Tom. Tom’s bike is blue.",
+    "questions": [
+      {
+        "prompt": "Siapa Nina bagi pembicara?",
+        "options": [
+          "Saudara perempuan",
+          "Keponakan perempuan",
+          "Ibu"
+        ],
+        "key": "Keponakan perempuan",
+        "why": "Nina adalah anak perempuan saudara laki-laki pembicara."
+      },
+      {
+        "prompt": "It is ___ bag. (milik Tom)",
+        "options": [
+          "Toms",
+          "Tom’s",
+          "Tom is"
+        ],
+        "key": "Tom’s",
+        "why": "Tambahkan ’s pada nama pemilik."
+      },
+      {
+        "prompt": "My parents have a car. ___ car is red.",
+        "options": [
+          "His",
+          "Her",
+          "Their"
+        ],
+        "key": "Their",
+        "why": "Parents merujuk dua orang."
+      },
+      {
+        "prompt": "Siapa Max bagi narator?",
+        "options": [
+          "Paman",
+          "Sepupu",
+          "Saudara laki-laki"
+        ],
+        "key": "Sepupu",
+        "why": "Anak dari bibi disebut cousin."
+      },
+      {
+        "prompt": "Apa yang dibawa paman?",
+        "options": [
+          "Anak anjing",
+          "Tas",
+          "Kamera"
+        ],
+        "key": "Kamera",
+        "why": "With a camera menjelaskan benda yang dibawa paman."
+      }
+    ],
+    "dictation": "Her brother has a bike.",
+    "reading": "Here is a photo of my family. The woman in the green dress is my aunt Rose. Her son Max is my cousin. He has a puppy. Its name is Spot. My uncle is behind them with a camera.",
+    "translation": "Ini foto keluarga saya. Perempuan berbaju hijau itu bibi saya, Rose. Putranya, Max, adalah sepupu saya. Ia punya anak anjing bernama Spot. Paman saya ada di belakang mereka sambil membawa kamera.",
+    "wrong": "Rose son is Max.",
+    "fixed": "Rose’s son is Max.",
+    "tip": "Tambahkan ’s untuk menunjukkan hubungan keluarga. Bedakan its untuk kepemilikan dan it’s untuk it is.",
+    "example": "Is this your family photo?",
+    "exampleMeaning": "Apakah ini foto keluargamu?",
+    "review": {
+      "prompt": "I am Anna. Paul is my father. I am ___ daughter.",
+      "key": "his",
+      "options": [
+        "their",
+        "his",
+        "her"
+      ],
+      "why": "Pemilik hubungan dalam kalimat ini adalah Paul, sehingga pilih his."
+    },
+    "finalCheck": {
+      "prompt": "My mother has a sister. Her son is my ___.",
+      "key": "cousin",
+      "options": [
+        "cousin",
+        "father",
+        "uncle"
+      ],
+      "why": "Anak dari saudara ibu adalah sepupu."
+    }
+  },
+  {
+    "id": "en-a1-5",
+    "title": "Benda di sekitar",
+    "goal": "Menunjuk dan menghitung benda dekat maupun jauh.",
+    "vocab": [
+      [
+        "this",
+        "ini"
+      ],
+      [
+        "those",
+        "itu (jamak)"
+      ],
+      [
+        "shelf",
+        "rak"
+      ],
+      [
+        "keys",
+        "kunci-kunci"
+      ],
+      [
+        "mine",
+        "milik saya"
+      ],
+      [
+        "yours",
+        "milikmu"
+      ],
+      [
+        "notebook",
+        "buku catatan"
+      ],
+      [
+        "belong to",
+        "milik"
+      ],
+      [
+        "that",
+        "itu (tunggal)"
+      ],
+      [
+        "these",
+        "ini (jamak)"
+      ],
+      [
+        "pencil",
+        "pensil"
+      ],
+      [
+        "eraser",
+        "penghapus"
+      ],
+      [
+        "desk",
+        "meja belajar atau kerja"
+      ],
+      [
+        "bag",
+        "tas"
+      ],
+      [
+        "box",
+        "kotak"
+      ]
+    ],
+    "rule": "This, that, these, those",
+    "note": "Untuk satu benda gunakan this jika dekat dan that jika jauh. Untuk banyak benda gunakan these jika dekat dan those jika jauh. Pasangkan bentuk tunggal dengan is dan jamak dengan are. Tambahkan -es pada box menjadi boxes.",
+    "text": "This is my bag. These are my keys. That is your desk. Those are your boxes.",
+    "meaning": "Ini tas saya. Ini kunci-kunci saya. Itu mejamu. Itu kotak-kotakmu.",
+    "task": "Tunjuk dua benda dekat dan dua benda jauh. Gunakan bentuk tunggal serta jamak.",
+    "model": "This is a pen. These are cups. That is a chair. Those are bags.",
+    "questions": [
+      {
+        "prompt": "Benda apa yang dekat dan jamak dalam rekaman?",
+        "options": [
+          "Meja",
+          "Kotak",
+          "Kunci"
+        ],
+        "key": "Kunci",
+        "why": "These are my keys memakai penunjuk dekat jamak."
+      },
+      {
+        "prompt": "___ are my boxes over there.",
+        "options": [
+          "This",
+          "Those",
+          "That"
+        ],
+        "key": "Those",
+        "why": "Over there berarti jauh dan boxes jamak."
+      },
+      {
+        "prompt": "Bentuk jamak box adalah …",
+        "options": [
+          "boxes",
+          "boxies",
+          "boxs"
+        ],
+        "key": "boxes",
+        "why": "Kata berakhiran x biasanya mendapat -es."
+      },
+      {
+        "prompt": "Apa warna buku catatan milik pembaca?",
+        "options": [
+          "Biru",
+          "Merah",
+          "Kuning"
+        ],
+        "key": "Biru",
+        "why": "Yours merujuk pada blue notebook."
+      },
+      {
+        "prompt": "Ke mana pensil harus dimasukkan?",
+        "options": [
+          "Kotak kuning",
+          "Rak",
+          "Tas guru"
+        ],
+        "key": "Kotak kuning",
+        "why": "Put ... in meminta pembaca memasukkan pensil ke kotak."
+      }
+    ],
+    "dictation": "These are my books.",
+    "reading": "This is our classroom. These three red pencils are mine. That blue notebook on the shelf is yours. Those two bags near the door belong to our teacher. Please put the pencils in this yellow box.",
+    "translation": "Ini kelas kita. Tiga pensil merah ini milik saya. Buku catatan biru di rak itu milikmu. Dua tas dekat pintu itu milik guru kita. Tolong masukkan pensil ke kotak kuning ini.",
+    "wrong": "These is my pencils.",
+    "fixed": "These are my pencils.",
+    "tip": "These digunakan untuk benda jamak. Mine bisa menggantikan my pencils jika bendanya sudah jelas.",
+    "example": "Are those bags yours?",
+    "exampleMeaning": "Apakah tas-tas itu milikmu?",
+    "review": {
+      "prompt": "Look at the birds over there. ___ birds are white.",
+      "key": "Those",
+      "options": [
+        "Those",
+        "This",
+        "That"
+      ],
+      "why": "Birds jamak dan over there menunjukkan jarak jauh."
+    },
+    "finalCheck": {
+      "prompt": "___ is my umbrella here in my hand.",
+      "key": "This",
+      "options": [
+        "Those",
+        "This",
+        "These"
+      ],
+      "why": "Umbrella tunggal dan ada dekat pembicara."
+    }
+  },
+  {
+    "id": "en-a1-6",
+    "title": "Rumah dan posisi benda",
+    "goal": "Mendeskripsikan ruangan dan mencari barang.",
+    "vocab": [
+      [
+        "kitchen",
+        "dapur"
+      ],
+      [
+        "under",
+        "di bawah"
+      ],
+      [
+        "next to",
+        "di sebelah"
+      ],
+      [
+        "between",
+        "di antara"
+      ],
+      [
+        "flat",
+        "apartemen"
+      ],
+      [
+        "living room",
+        "ruang tamu"
+      ],
+      [
+        "rug",
+        "karpet kecil"
+      ],
+      [
+        "behind",
+        "di belakang"
+      ],
+      [
+        "bedroom",
+        "kamar tidur"
+      ],
+      [
+        "bathroom",
+        "kamar mandi"
+      ],
+      [
+        "in front of",
+        "di depan"
+      ],
+      [
+        "window",
+        "jendela"
+      ],
+      [
+        "door",
+        "pintu"
+      ],
+      [
+        "chair",
+        "kursi"
+      ],
+      [
+        "lamp",
+        "lampu"
+      ]
+    ],
+    "rule": "There is dan there are",
+    "note": "Gunakan there is untuk satu benda dan there are untuk lebih dari satu. In berarti di dalam, on di permukaan, under di bawah. Untuk bertanya balik urutannya menjadi Is there atau Are there.",
+    "text": "There is a table in the kitchen. There are two chairs next to it. The cat is under the table.",
+    "meaning": "Ada meja di dapur. Ada dua kursi di sampingnya. Kucing ada di bawah meja.",
+    "task": "Deskripsikan kamar dengan tiga benda dan letaknya.",
+    "model": "There is a bed in my room. There are two bags on it. My shoes are under the bed.",
+    "questions": [
+      {
+        "prompt": "Di mana kucing berada?",
+        "options": [
+          "Di luar dapur",
+          "Di bawah meja",
+          "Di atas kursi"
+        ],
+        "key": "Di bawah meja",
+        "why": "Under the table berarti di bawah meja."
+      },
+      {
+        "prompt": "There ___ two chairs.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "key": "are",
+        "why": "Two chairs adalah subjek jamak."
+      },
+      {
+        "prompt": "The book is ___ the bag. (di dalam)",
+        "options": [
+          "in",
+          "on",
+          "under"
+        ],
+        "key": "in",
+        "why": "In menunjukkan posisi di dalam."
+      },
+      {
+        "prompt": "Apa yang berada di antara lampu?",
+        "options": [
+          "Karpet",
+          "Sofa",
+          "Ponsel"
+        ],
+        "key": "Sofa",
+        "why": "Between two lamps menyatakan posisi sofa."
+      },
+      {
+        "prompt": "Di mana kacamata narator?",
+        "options": [
+          "Di atas karpet",
+          "Di belakang lampu",
+          "Di kamar tidur"
+        ],
+        "key": "Di atas karpet",
+        "why": "Glasses berarti kacamata dan on menunjukkan permukaan."
+      }
+    ],
+    "dictation": "There are two windows.",
+    "reading": "Our flat has a living room and one bedroom. There is a sofa between two lamps. A small rug is in front of the sofa. My glasses are on the rug, but my phone is behind a lamp.",
+    "translation": "Apartemen kami memiliki ruang tamu dan satu kamar tidur. Ada sofa di antara dua lampu. Karpet kecil ada di depan sofa. Kacamata saya ada di atas karpet, tetapi ponsel saya di belakang lampu.",
+    "wrong": "There is two lamps.",
+    "fixed": "There are two lamps.",
+    "tip": "Jumlah lampu menentukan bentuk are. Untuk negatif gunakan There aren’t two lamps.",
+    "example": "Is there a rug in the bedroom?",
+    "exampleMeaning": "Apakah ada karpet kecil di kamar tidur?",
+    "review": {
+      "prompt": "The key is between two cups. Pilih susunan yang tepat.",
+      "key": "Cangkir – kunci – cangkir",
+      "options": [
+        "Cangkir – kunci – cangkir",
+        "Kunci – cangkir – cangkir",
+        "Cangkir – cangkir – kunci"
+      ],
+      "why": "Between menempatkan kunci di tengah kedua cangkir."
+    },
+    "finalCheck": {
+      "prompt": "The café is next to the library. Di mana letak kafe?",
+      "key": "Di sebelah perpustakaan",
+      "options": [
+        "Di sebelah perpustakaan",
+        "Jauh dari perpustakaan",
+        "Di dalam perpustakaan"
+      ],
+      "why": "Next to menyatakan dua tempat berdampingan."
+    }
+  },
+  {
+    "id": "en-a1-7",
+    "title": "Hari, tanggal, dan jam",
+    "goal": "Memahami kalender dan menyepakati waktu.",
+    "vocab": [
+      [
+        "Monday",
+        "Senin"
+      ],
+      [
+        "noon",
+        "tengah hari"
+      ],
+      [
+        "half past",
+        "setengah jam lewat"
+      ],
+      [
+        "quarter",
+        "seperempat"
+      ],
+      [
+        "weekdays",
+        "hari kerja"
+      ],
+      [
+        "later",
+        "lebih lambat"
+      ],
+      [
+        "pool",
+        "kolam renang"
+      ],
+      [
+        "closes",
+        "tutup"
+      ],
+      [
+        "today",
+        "hari ini"
+      ],
+      [
+        "midnight",
+        "tengah malam"
+      ],
+      [
+        "morning",
+        "pagi"
+      ],
+      [
+        "afternoon",
+        "siang hingga sore"
+      ],
+      [
+        "hour",
+        "jam (durasi)"
+      ],
+      [
+        "minute",
+        "menit"
+      ],
+      [
+        "month",
+        "bulan (kalender)"
+      ]
+    ],
+    "rule": "At, on dan in",
+    "note": "Gunakan at untuk jam, on untuk hari atau tanggal, dan in untuk bulan atau tahun. Half past six berarti 06.30. A quarter to seven berarti 06.45. Untuk tanggal, baca May 3rd sebagai May third.",
+    "text": "Our class starts on Monday at half past eight. We have lunch at noon. Our first test is in May.",
+    "meaning": "Kelas kami dimulai Senin pukul 08.30. Kami makan siang pukul 12.00. Tes pertama kami pada bulan Mei.",
+    "task": "Buat jadwal dua kegiatan dengan hari dan jam.",
+    "model": "I study on Tuesday at nine. I play tennis on Friday at four.",
+    "questions": [
+      {
+        "prompt": "Kapan kelas dimulai?",
+        "options": [
+          "Selasa 08.30",
+          "Senin 08.30",
+          "Senin 07.30"
+        ],
+        "key": "Senin 08.30",
+        "why": "Monday berarti Senin dan half past eight berarti 08.30."
+      },
+      {
+        "prompt": "The test is ___ May.",
+        "options": [
+          "at",
+          "in",
+          "on"
+        ],
+        "key": "in",
+        "why": "Nama bulan tanpa tanggal memakai in."
+      },
+      {
+        "prompt": "A quarter to seven menunjukkan pukul …",
+        "options": [
+          "06.45",
+          "07.45",
+          "07.15"
+        ],
+        "key": "06.45",
+        "why": "Kurangi 15 menit dari pukul tujuh."
+      },
+      {
+        "prompt": "Pukul berapa klub buka hari Sabtu?",
+        "options": [
+          "08.00",
+          "10.00",
+          "09.00"
+        ],
+        "key": "10.00",
+        "why": "An hour later berarti satu jam setelah pukul sembilan."
+      },
+      {
+        "prompt": "Apa yang tersedia pada Minggu?",
+        "options": [
+          "Kolam dan kelas renang",
+          "Kolam tanpa kelas renang",
+          "Kelas renang saja"
+        ],
+        "key": "Kolam tanpa kelas renang",
+        "why": "But memperkenalkan informasi bahwa kolam tetap buka."
+      }
+    ],
+    "dictation": "The class starts at nine.",
+    "reading": "The sports club opens at nine on weekdays. On Saturday it opens an hour later. The pool closes at half past five every day. There are no swimming lessons on Sunday, but the pool is open.",
+    "translation": "Klub olahraga buka pukul sembilan pada hari kerja. Pada Sabtu klub buka satu jam lebih lambat. Kolam tutup pukul setengah enam setiap hari. Hari Minggu tidak ada kelas renang, tetapi kolam tetap buka.",
+    "wrong": "We swim in Monday.",
+    "fixed": "We swim on Monday.",
+    "tip": "Hari tertentu memakai on. Untuk kebiasaan umum, every Monday tidak memerlukan on.",
+    "example": "Do you swim at noon?",
+    "exampleMeaning": "Apakah kamu berenang tengah hari?",
+    "review": {
+      "prompt": "The shop opens at a quarter past ten. Kapan toko buka?",
+      "key": "10.15",
+      "options": [
+        "09.45",
+        "10.15",
+        "10.30"
+      ],
+      "why": "Past berarti lewat dan a quarter berarti 15 menit."
+    },
+    "finalCheck": {
+      "prompt": "My lesson begins ___ half past two ___ Friday.",
+      "key": "at • on",
+      "options": [
+        "in • at",
+        "at • on",
+        "on • in"
+      ],
+      "why": "At digunakan untuk jam dan on untuk hari."
+    }
+  },
+  {
+    "id": "en-a1-8",
+    "title": "Rutinitas sehari-hari",
+    "goal": "Menceritakan kebiasaan diri sendiri dan orang lain.",
+    "vocab": [
+      [
+        "wake up",
+        "bangun"
+      ],
+      [
+        "usually",
+        "biasanya"
+      ],
+      [
+        "always",
+        "selalu"
+      ],
+      [
+        "walk",
+        "berjalan kaki"
+      ],
+      [
+        "early",
+        "lebih awal"
+      ],
+      [
+        "feed",
+        "memberi makan"
+      ],
+      [
+        "before",
+        "sebelum"
+      ],
+      [
+        "never",
+        "tidak pernah"
+      ],
+      [
+        "get up",
+        "bangun dari tempat tidur"
+      ],
+      [
+        "brush my teeth",
+        "menyikat gigi saya"
+      ],
+      [
+        "take a shower",
+        "mandi dengan pancuran"
+      ],
+      [
+        "have breakfast",
+        "sarapan"
+      ],
+      [
+        "go to school",
+        "pergi ke sekolah"
+      ],
+      [
+        "after",
+        "setelah"
+      ],
+      [
+        "go to bed",
+        "pergi tidur"
+      ]
+    ],
+    "rule": "Simple present",
+    "note": "Gunakan bentuk dasar setelah I, you, we, they. Untuk he, she, it tambahkan -s atau -es, misalnya works dan goes. Study menjadi studies. Letakkan usually sebelum kata kerja utama tetapi sesudah be, seperti She is usually early.",
+    "text": "I usually wake up at six. My dad makes breakfast. He goes to work at seven. I walk to school.",
+    "meaning": "Saya biasanya bangun pukul enam. Ayah menyiapkan sarapan. Ia pergi bekerja pukul tujuh. Saya berjalan kaki ke sekolah.",
+    "task": "Bandingkan rutinitasmu dengan rutinitas teman.",
+    "model": "I get up at six. Sara gets up at seven. We usually eat together.",
+    "questions": [
+      {
+        "prompt": "Siapa yang menyiapkan sarapan?",
+        "options": [
+          "Ibu",
+          "Ayah",
+          "Pembicara"
+        ],
+        "key": "Ayah",
+        "why": "My dad makes breakfast menyebut pelakunya."
+      },
+      {
+        "prompt": "She ___ English every day.",
+        "options": [
+          "studies",
+          "study",
+          "studys"
+        ],
+        "key": "studies",
+        "why": "Konsonan diikuti y berubah menjadi -ies untuk she."
+      },
+      {
+        "prompt": "Pilih urutan yang tepat.",
+        "options": [
+          "Usually he walking.",
+          "He usually walks.",
+          "He usually walk."
+        ],
+        "key": "He usually walks.",
+        "why": "He memerlukan walks dan usually mendahului kata kerja utama."
+      },
+      {
+        "prompt": "Apa kegiatan Mina sebelum sarapan?",
+        "options": [
+          "Memberi makan kucing",
+          "Mengerjakan PR",
+          "Menonton televisi"
+        ],
+        "key": "Memberi makan kucing",
+        "why": "Before breakfast menjelaskan waktu memberi makan."
+      },
+      {
+        "prompt": "Berapa lama perjalanan Mina ke sekolah?",
+        "options": [
+          "Setengah jam",
+          "Satu jam",
+          "Dua jam"
+        ],
+        "key": "Satu jam",
+        "why": "Bus berangkat pukul tujuh dan Mina tiba pukul delapan."
+      }
+    ],
+    "dictation": "He walks to work.",
+    "reading": "Mina gets up early on school days. She feeds her cat before breakfast. She takes the bus at seven and arrives at school at eight. After school, she does her homework. She never watches television before dinner.",
+    "translation": "Mina bangun pagi pada hari sekolah. Ia memberi makan kucingnya sebelum sarapan. Ia naik bus pukul tujuh dan tiba di sekolah pukul delapan. Sepulang sekolah ia mengerjakan PR. Ia tidak pernah menonton televisi sebelum makan malam.",
+    "wrong": "She go to school by bus.",
+    "fixed": "She goes to school by bus.",
+    "tip": "Kata kerja go menjadi goes setelah she. Jika ada does gunakan go kembali.",
+    "example": "Does Mina get up early?",
+    "exampleMeaning": "Apakah Mina bangun pagi?",
+    "review": {
+      "prompt": "My sister ___ her teeth every night.",
+      "key": "brushes",
+      "options": [
+        "brushing",
+        "brush",
+        "brushes"
+      ],
+      "why": "Sister merujuk satu orang. Kata yang berakhir dengan sh mendapat -es."
+    },
+    "finalCheck": {
+      "prompt": "Ella never drinks coffee. Pilih pernyataan yang sesuai.",
+      "key": "Ella tidak pernah minum kopi.",
+      "options": [
+        "Ella selalu minum kopi.",
+        "Ella tidak pernah minum kopi.",
+        "Ella sering minum kopi."
+      ],
+      "why": "Never berarti frekuensinya nol."
+    }
+  },
+  {
+    "id": "en-a1-9",
+    "title": "Hobi dan pertanyaan",
+    "goal": "Menanyakan kesukaan dan menyatakan ketidaksukaan.",
+    "vocab": [
+      [
+        "read",
+        "membaca"
+      ],
+      [
+        "swim",
+        "berenang"
+      ],
+      [
+        "often",
+        "sering"
+      ],
+      [
+        "weekend",
+        "akhir pekan"
+      ],
+      [
+        "sing",
+        "bernyanyi"
+      ],
+      [
+        "take photos",
+        "memotret"
+      ],
+      [
+        "sometimes",
+        "kadang-kadang"
+      ],
+      [
+        "sunny",
+        "cerah"
+      ],
+      [
+        "hobby",
+        "hobi"
+      ],
+      [
+        "play the guitar",
+        "bermain gitar"
+      ],
+      [
+        "listen to music",
+        "mendengarkan musik"
+      ],
+      [
+        "ride a bike",
+        "bersepeda"
+      ],
+      [
+        "paint",
+        "melukis"
+      ],
+      [
+        "rarely",
+        "jarang"
+      ],
+      [
+        "free time",
+        "waktu luang"
+      ]
+    ],
+    "rule": "Do, does, don’t dan doesn’t",
+    "note": "Tanyakan kebiasaan dengan Do you atau Does she diikuti kata kerja dasar. Untuk menyangkal gunakan don’t atau doesn’t. Setelah does atau doesn’t, likes kembali menjadi like. Setelah like, kegiatan dapat berbentuk reading.",
+    "text": "Do you like swimming? Yes, I do. Does Sam like swimming too? No, he doesn’t. He likes reading.",
+    "meaning": "Kamu suka berenang? Ya. Apakah Sam juga suka berenang? Tidak. Ia suka membaca.",
+    "task": "Tulis dua pertanyaan tentang hobi lalu jawab satu dengan bentuk negatif.",
+    "model": "Do you like music? Yes, I do. Does Ana play tennis? No, she doesn’t.",
+    "questions": [
+      {
+        "prompt": "Apa hobi Sam?",
+        "options": [
+          "Membaca",
+          "Berenang",
+          "Menari"
+        ],
+        "key": "Membaca",
+        "why": "He likes reading menyebut kesukaan Sam."
+      },
+      {
+        "prompt": "Does Sam ___ music?",
+        "options": [
+          "likes",
+          "liking",
+          "like"
+        ],
+        "key": "like",
+        "why": "Setelah does gunakan bentuk dasar."
+      },
+      {
+        "prompt": "We ___ play tennis. (negatif)",
+        "options": [
+          "doesn’t",
+          "don’t",
+          "aren’t"
+        ],
+        "key": "don’t",
+        "why": "We memakai do not sebelum play."
+      },
+      {
+        "prompt": "Kapan teman-teman itu rutin bertemu?",
+        "options": [
+          "Setiap Minggu",
+          "Setiap Jumat",
+          "Setiap hari"
+        ],
+        "key": "Setiap Jumat",
+        "why": "On Fridays dengan bentuk jamak menunjukkan kebiasaan."
+      },
+      {
+        "prompt": "Siapa yang memotret kelompok?",
+        "options": [
+          "Pemain gitar",
+          "Dan",
+          "Rosa"
+        ],
+        "key": "Dan",
+        "why": "He setelah nama Dan merujuk pada Dan."
+      }
+    ],
+    "dictation": "Do you like music?",
+    "reading": "My friends and I meet on Fridays. I play the guitar and Rosa sings. Dan likes music, but he does not sing. He takes photos of us. Sometimes we play in the park on sunny days.",
+    "translation": "Saya dan teman-teman bertemu setiap Jumat. Saya bermain gitar dan Rosa bernyanyi. Dan suka musik, tetapi ia tidak bernyanyi. Ia memotret kami. Kadang kami bermain di taman saat cerah.",
+    "wrong": "Does Rosa sings?",
+    "fixed": "Does Rosa sing?",
+    "tip": "Penanda orang ketiga sudah ada pada does. Gunakan sing tanpa s.",
+    "example": "No, I don’t play the guitar.",
+    "exampleMeaning": "Tidak, saya tidak bermain gitar.",
+    "review": {
+      "prompt": "Do your friends play chess? No, ___.",
+      "key": "they don’t",
+      "options": [
+        "he doesn’t",
+        "they don’t",
+        "they aren’t"
+      ],
+      "why": "Friends jamak diganti they. Jawaban singkat mengikuti do."
+    },
+    "finalCheck": {
+      "prompt": "What do you do in your free time?",
+      "key": "I paint pictures.",
+      "options": [
+        "I am twenty.",
+        "It is three o’clock.",
+        "I paint pictures."
+      ],
+      "why": "Free time berarti waktu luang. Jawab dengan kegiatan."
+    }
+  },
+  {
+    "id": "en-a1-10",
+    "title": "Makanan dan belanja dapur",
+    "goal": "Menyusun daftar belanja dan menanyakan jumlah.",
+    "vocab": [
+      [
+        "bread",
+        "roti"
+      ],
+      [
+        "rice",
+        "nasi atau beras"
+      ],
+      [
+        "egg",
+        "telur"
+      ],
+      [
+        "milk",
+        "susu"
+      ],
+      [
+        "flour",
+        "tepung"
+      ],
+      [
+        "butter",
+        "mentega"
+      ],
+      [
+        "enough",
+        "cukup"
+      ],
+      [
+        "money",
+        "uang"
+      ],
+      [
+        "apple",
+        "apel"
+      ],
+      [
+        "sugar",
+        "gula"
+      ],
+      [
+        "cheese",
+        "keju"
+      ],
+      [
+        "vegetables",
+        "sayuran"
+      ],
+      [
+        "fruit",
+        "buah"
+      ],
+      [
+        "buy",
+        "membeli"
+      ],
+      [
+        "a bottle of",
+        "sebotol"
+      ]
+    ],
+    "rule": "Some, any, much dan many",
+    "note": "Egg dapat dihitung langsung, sehingga gunakan how many eggs. Milk memerlukan satuan seperti a bottle of milk atau pertanyaan how much milk. Some lazim dalam pernyataan positif dan any dalam pertanyaan netral atau kalimat negatif.",
+    "text": "We have some rice and three eggs. We don’t have any milk. Can you buy a bottle of milk and two apples?",
+    "meaning": "Kita punya beras dan tiga telur. Kita tidak punya susu. Bisa beli sebotol susu dan dua apel?",
+    "task": "Buat daftar persediaan dan tanyakan jumlah satu bahan.",
+    "model": "We have some bread. We don’t have any eggs. How much rice do we have?",
+    "questions": [
+      {
+        "prompt": "Apa yang perlu dibeli selain susu?",
+        "options": [
+          "Beras",
+          "Dua apel",
+          "Tiga telur"
+        ],
+        "key": "Dua apel",
+        "why": "Two apples disebut setelah a bottle of milk."
+      },
+      {
+        "prompt": "How ___ eggs are there?",
+        "options": [
+          "many",
+          "any",
+          "much"
+        ],
+        "key": "many",
+        "why": "Eggs bisa dihitung satu per satu."
+      },
+      {
+        "prompt": "We don’t have ___ milk.",
+        "options": [
+          "many",
+          "a",
+          "any"
+        ],
+        "key": "any",
+        "why": "Untuk ketiadaan susu gunakan not any."
+      },
+      {
+        "prompt": "Bahan apa yang harus dibeli Tom?",
+        "options": [
+          "Mentega",
+          "Tepung",
+          "Gula"
+        ],
+        "key": "Mentega",
+        "why": "Buy a small pack merujuk pada butter."
+      },
+      {
+        "prompt": "Di mana uang untuk belanja?",
+        "options": [
+          "Di saku",
+          "Di tas",
+          "Di meja"
+        ],
+        "key": "Di meja",
+        "why": "On the table berarti di atas meja."
+      }
+    ],
+    "dictation": "We need some water.",
+    "reading": "Hi Tom, we have six eggs and a bag of flour. We need some butter for the cake. Please buy a small pack. We have enough sugar, so do not buy any. There is money on the table.",
+    "translation": "Hai Tom, kita punya enam telur dan sekantong tepung. Kita perlu mentega untuk kue. Tolong beli sebungkus kecil. Gula kita cukup, jadi jangan beli lagi. Ada uang di meja.",
+    "wrong": "How many flour do we need?",
+    "fixed": "How much flour do we need?",
+    "tip": "Flour tidak dihitung langsung. Jika menanyakan jumlah kantong, gunakan how many bags of flour.",
+    "example": "Do we have any butter?",
+    "exampleMeaning": "Apakah kita punya mentega?",
+    "review": {
+      "prompt": "Ada dua botol air. Pilih kalimat yang sesuai.",
+      "key": "There are two bottles of water.",
+      "options": [
+        "There are two bottle of water.",
+        "There are two bottles of water.",
+        "There is two bottles of water."
+      ],
+      "why": "Yang dihitung adalah bottles, jadi gunakan bentuk jamak dan are."
+    },
+    "finalCheck": {
+      "prompt": "We have four apples. We need seven. How many more do we need?",
+      "key": "Three",
+      "options": [
+        "Eleven",
+        "Three",
+        "Four"
+      ],
+      "why": "More menanyakan tambahan, jadi hitung tujuh dikurangi empat."
+    }
+  },
+  {
+    "id": "en-a1-11",
+    "title": "Memesan di kafe",
+    "goal": "Memesan makanan dan meminta tagihan dengan sopan.",
+    "vocab": [
+      [
+        "menu",
+        "daftar hidangan"
+      ],
+      [
+        "please",
+        "tolong"
+      ],
+      [
+        "bill",
+        "tagihan"
+      ],
+      [
+        "without",
+        "tanpa"
+      ],
+      [
+        "choose",
+        "memilih"
+      ],
+      [
+        "extra",
+        "tambahan"
+      ],
+      [
+        "until",
+        "sampai"
+      ],
+      [
+        "counter",
+        "meja kasir"
+      ],
+      [
+        "order",
+        "memesan"
+      ],
+      [
+        "water",
+        "air"
+      ],
+      [
+        "tea",
+        "teh"
+      ],
+      [
+        "coffee",
+        "kopi"
+      ],
+      [
+        "sandwich",
+        "roti lapis"
+      ],
+      [
+        "soup",
+        "sup"
+      ],
+      [
+        "pay",
+        "membayar"
+      ]
+    ],
+    "rule": "I’d like dan can I have",
+    "note": "I’d like adalah bentuk singkat I would like untuk meminta sesuatu. Ikuti dengan benda atau to dan kata kerja. Can I have the bill, please? dipakai ketika siap membayar. I like tea menyatakan kesukaan umum.",
+    "text": "I’d like a cheese sandwich and a cup of tea, please. With milk? No, thank you. Just tea without sugar.",
+    "meaning": "Saya ingin roti lapis keju dan secangkir teh. Dengan susu? Tidak, terima kasih. Teh saja tanpa gula.",
+    "task": "Pesan satu minuman, satu makanan, lalu minta tagihan.",
+    "model": "I’d like some water and a salad, please. Can I have the bill?",
+    "questions": [
+      {
+        "prompt": "Apa yang dipilih untuk teh?",
+        "options": [
+          "Dengan susu",
+          "Tanpa susu dan gula",
+          "Dengan gula"
+        ],
+        "key": "Tanpa susu dan gula",
+        "why": "Pembeli menolak susu dan meminta without sugar."
+      },
+      {
+        "prompt": "I’d ___ a sandwich, please.",
+        "options": [
+          "likes",
+          "liking",
+          "like"
+        ],
+        "key": "like",
+        "why": "I’d berarti I would. Setelah would gunakan like."
+      },
+      {
+        "prompt": "Ungkapan untuk meminta tagihan adalah …",
+        "options": [
+          "Do you like tea?",
+          "Where is the menu?",
+          "Can I have the bill?"
+        ],
+        "key": "Can I have the bill?",
+        "why": "Bill berarti tagihan."
+      },
+      {
+        "prompt": "Berapa harga makan siang dengan kopi?",
+        "options": [
+          "6 paun",
+          "1 paun",
+          "7 paun"
+        ],
+        "key": "7 paun",
+        "why": "Harga dasar enam ditambah satu untuk kopi."
+      },
+      {
+        "prompt": "Di mana pelanggan membayar?",
+        "options": [
+          "Di taman",
+          "Di kasir",
+          "Di meja makan"
+        ],
+        "key": "Di kasir",
+        "why": "Pay at the counter adalah petunjuk pembayaran."
+      }
+    ],
+    "dictation": "Can I have the menu?",
+    "reading": "At the garden café, lunch is six pounds. You get soup, bread and a drink. You can choose tea or apple juice. Coffee costs one pound extra. Lunch is available from noon until two. You pay at the counter.",
+    "translation": "Di kafe taman, makan siang seharga enam paun. Kamu mendapat sup, roti, dan minuman. Kamu bisa memilih teh atau jus apel. Kopi dikenai tambahan satu paun. Makan siang tersedia pukul dua belas sampai dua. Bayar di kasir.",
+    "wrong": "I would like order soup.",
+    "fixed": "I would like to order soup.",
+    "tip": "Tambahkan to jika would like diikuti kata kerja. Jika diikuti benda cukup I would like soup.",
+    "example": "Would you like some tea?",
+    "exampleMeaning": "Apakah Anda mau teh?",
+    "review": {
+      "prompt": "A waiter asks, “Anything else?” Kamu sudah selesai memesan. Apa jawabanmu?",
+      "key": "That’s all, thank you.",
+      "options": [
+        "Yes, some bread.",
+        "Another coffee, please.",
+        "That’s all, thank you."
+      ],
+      "why": "That’s all menyatakan pesanan sudah lengkap."
+    },
+    "finalCheck": {
+      "prompt": "I’d like tea without milk. What should the waiter bring?",
+      "key": "Tea only",
+      "options": [
+        "Tea only",
+        "Milk only",
+        "Tea with milk"
+      ],
+      "why": "Without milk berarti tidak memakai susu."
+    }
+  },
+  {
+    "id": "en-a1-12",
+    "title": "Pakaian dan harga",
+    "goal": "Menanyakan ukuran, warna, dan harga.",
+    "vocab": [
+      [
+        "shirt",
+        "kemeja"
+      ],
+      [
+        "size",
+        "ukuran"
+      ],
+      [
+        "cheap",
+        "murah"
+      ],
+      [
+        "try on",
+        "mencoba pakaian"
+      ],
+      [
+        "coat",
+        "mantel"
+      ],
+      [
+        "sleeves",
+        "lengan baju"
+      ],
+      [
+        "short",
+        "pendek"
+      ],
+      [
+        "fit",
+        "pas"
+      ],
+      [
+        "shoes",
+        "sepatu"
+      ],
+      [
+        "trousers",
+        "celana panjang"
+      ],
+      [
+        "dress",
+        "gaun"
+      ],
+      [
+        "skirt",
+        "rok"
+      ],
+      [
+        "socks",
+        "kaus kaki"
+      ],
+      [
+        "expensive",
+        "mahal"
+      ],
+      [
+        "price",
+        "harga"
+      ]
+    ],
+    "rule": "How much is atau are",
+    "note": "Untuk satu barang gunakan How much is this shirt? Untuk bentuk jamak gunakan How much are these shoes? Kata sifat mendahului benda, misalnya a red shirt. Bedakan thirteen (13) dan thirty (30).",
+    "text": "The blue shirt is thirteen dollars. The black shoes are thirty dollars. I only need the shirt. Can I try it on?",
+    "meaning": "Kemeja biru harganya 13 dolar. Sepatu hitam 30 dolar. Saya hanya perlu kemeja. Boleh saya coba?",
+    "task": "Tanyakan harga sepatu dan minta ukuran lain.",
+    "model": "How much are these shoes? Do you have them in size eight?",
+    "questions": [
+      {
+        "prompt": "Berapa harga sepatu hitam?",
+        "options": [
+          "30 dolar",
+          "3 dolar",
+          "13 dolar"
+        ],
+        "key": "30 dolar",
+        "why": "Thirty berarti tiga puluh."
+      },
+      {
+        "prompt": "How much ___ these shoes?",
+        "options": [
+          "am",
+          "are",
+          "is"
+        ],
+        "key": "are",
+        "why": "Shoes berbentuk jamak."
+      },
+      {
+        "prompt": "Pilih frasa untuk kemeja biru.",
+        "options": [
+          "a shirt blue",
+          "a blue shirt",
+          "an blue shirt"
+        ],
+        "key": "a blue shirt",
+        "why": "Blue mendahului shirt dan dimulai dengan bunyi konsonan."
+      },
+      {
+        "prompt": "Mengapa mantel merah tidak dipilih?",
+        "options": [
+          "Lengannya terlalu pendek",
+          "Terlalu tebal",
+          "Terlalu mahal"
+        ],
+        "key": "Lengannya terlalu pendek",
+        "why": "Too short berarti lebih pendek daripada yang dibutuhkan."
+      },
+      {
+        "prompt": "Berapa sisa uang setelah membeli mantel hijau?",
+        "options": [
+          "10 dolar",
+          "40 dolar",
+          "50 dolar"
+        ],
+        "key": "10 dolar",
+        "why": "Harga 40 dikurangi dari uang awal 50."
+      }
+    ],
+    "dictation": "How much is this dress?",
+    "reading": "I need a warm coat for winter. The red coat is cheap, but the sleeves are too short. The green coat fits me well. It costs forty dollars. I have fifty dollars, so I can buy it.",
+    "translation": "Saya perlu mantel hangat untuk musim dingin. Mantel merah murah, tetapi lengannya terlalu pendek. Mantel hijau pas untuk saya. Harganya 40 dolar. Saya punya 50 dolar, jadi saya bisa membelinya.",
+    "wrong": "How much are this coat?",
+    "fixed": "How much is this coat?",
+    "tip": "This coat tunggal. Untuk dua mantel, gunakan How much are these coats?",
+    "example": "Can I try it on?",
+    "exampleMeaning": "Bolehkah saya mencobanya?",
+    "review": {
+      "prompt": "These socks cost four dollars a pair. Berapa harga tiga pasang?",
+      "key": "12 dolar",
+      "options": [
+        "12 dolar",
+        "4 dolar",
+        "7 dolar"
+      ],
+      "why": "A pair berarti sepasang. Tiga pasang berharga tiga kali empat dolar."
+    },
+    "finalCheck": {
+      "prompt": "The shoes are too small. What do you ask for?",
+      "key": "A larger size",
+      "options": [
+        "A larger size",
+        "A smaller size",
+        "A lower price"
+      ],
+      "why": "Too small menunjukkan ukuran yang lebih besar diperlukan."
+    }
+  },
+  {
+    "id": "en-a1-13",
+    "title": "Kota dan petunjuk arah",
+    "goal": "Meminta dan mengikuti petunjuk jalan.",
+    "vocab": [
+      [
+        "turn left",
+        "belok kiri"
+      ],
+      [
+        "go straight",
+        "jalan lurus"
+      ],
+      [
+        "opposite",
+        "di seberang"
+      ],
+      [
+        "corner",
+        "sudut"
+      ],
+      [
+        "bakery",
+        "toko roti"
+      ],
+      [
+        "bridge",
+        "jembatan"
+      ],
+      [
+        "traffic lights",
+        "lampu lalu lintas"
+      ],
+      [
+        "post office",
+        "kantor pos"
+      ],
+      [
+        "turn right",
+        "belok kanan"
+      ],
+      [
+        "cross the road",
+        "menyeberang jalan"
+      ],
+      [
+        "go past",
+        "melewati"
+      ],
+      [
+        "pharmacy",
+        "apotek"
+      ],
+      [
+        "bookshop",
+        "toko buku"
+      ],
+      [
+        "bank",
+        "bank"
+      ],
+      [
+        "street",
+        "jalan"
+      ]
+    ],
+    "rule": "Kalimat perintah",
+    "note": "Mulai petunjuk dengan kata kerja dasar tanpa you, misalnya Turn right. Tambahkan don’t untuk larangan, misalnya Don’t cross the road. Awali pertanyaan dengan Excuse me untuk menarik perhatian dengan sopan.",
+    "text": "Excuse me, where is the bank? Go straight and turn left at the park. The bank is opposite the hotel.",
+    "meaning": "Permisi, di mana bank? Jalan lurus lalu belok kiri di taman. Bank ada di seberang hotel.",
+    "task": "Beri dua petunjuk dari sekolah menuju toko dan sebutkan penanda lokasinya.",
+    "model": "Go straight. Turn right at the café. The shop is next to the station.",
+    "questions": [
+      {
+        "prompt": "Di mana harus belok kiri?",
+        "options": [
+          "Di taman",
+          "Di bank",
+          "Di hotel"
+        ],
+        "key": "Di taman",
+        "why": "At the park menyebut titik untuk berbelok."
+      },
+      {
+        "prompt": "___ straight for two minutes.",
+        "options": [
+          "Going",
+          "Go",
+          "Goes"
+        ],
+        "key": "Go",
+        "why": "Perintah diawali kata kerja dasar."
+      },
+      {
+        "prompt": "Don’t cross the road artinya …",
+        "options": [
+          "Jangan menyeberang",
+          "Seberangi jalan",
+          "Belok kiri"
+        ],
+        "key": "Jangan menyeberang",
+        "why": "Don’t di awal menyatakan larangan."
+      },
+      {
+        "prompt": "Apa yang dilewati sebelum jembatan?",
+        "options": [
+          "Toko roti",
+          "Museum",
+          "Kantor pos"
+        ],
+        "key": "Toko roti",
+        "why": "Walk past the bakery muncul sebelum cross the bridge."
+      },
+      {
+        "prompt": "Di sisi mana kantor pos setelah berbelok?",
+        "options": [
+          "Kanan",
+          "Kiri",
+          "Di belakang"
+        ],
+        "key": "Kiri",
+        "why": "On your left adalah posisi kantor pos, sedangkan turn right adalah perintah sebelumnya."
+      }
+    ],
+    "dictation": "Turn right at the bank.",
+    "reading": "Start at the station. Walk past the bakery and cross the bridge. Turn right at the traffic lights. The post office is on your left, between the pharmacy and a bookshop. The museum is across the street.",
+    "translation": "Mulai dari stasiun. Lewati toko roti dan seberangi jembatan. Belok kanan di lampu lalu lintas. Kantor pos ada di kiri, di antara apotek dan toko buku. Museum ada di seberang jalan.",
+    "wrong": "Turns right at the lights.",
+    "fixed": "Turn right at the lights.",
+    "tip": "Mulai perintah dengan bentuk dasar. You tidak perlu disebutkan.",
+    "example": "Is the museum near here?",
+    "exampleMeaning": "Apakah museum dekat dari sini?",
+    "review": {
+      "prompt": "The park is opposite the school. Where is the park?",
+      "key": "Across the street from the school",
+      "options": [
+        "Behind the school",
+        "Inside the school",
+        "Across the street from the school"
+      ],
+      "why": "Opposite berarti berhadapan atau di seberang."
+    },
+    "finalCheck": {
+      "prompt": "Go straight. Take the second left. Apa yang harus dilakukan di belokan kiri pertama?",
+      "key": "Terus lurus",
+      "options": [
+        "Terus lurus",
+        "Putar balik",
+        "Belok kiri"
+      ],
+      "why": "Second berarti kedua sehingga lewati belokan pertama."
+    }
+  },
+  {
+    "id": "en-a1-14",
+    "title": "Transportasi dan tiket",
+    "goal": "Membaca jadwal dan menanyakan perjalanan.",
+    "vocab": [
+      [
+        "station",
+        "stasiun"
+      ],
+      [
+        "ticket",
+        "tiket"
+      ],
+      [
+        "leave",
+        "berangkat"
+      ],
+      [
+        "arrive",
+        "tiba"
+      ],
+      [
+        "airport",
+        "bandara"
+      ],
+      [
+        "trip",
+        "perjalanan"
+      ],
+      [
+        "driver",
+        "pengemudi"
+      ],
+      [
+        "free",
+        "gratis"
+      ],
+      [
+        "bus stop",
+        "halte bus"
+      ],
+      [
+        "train",
+        "kereta api"
+      ],
+      [
+        "platform",
+        "peron"
+      ],
+      [
+        "single ticket",
+        "tiket sekali jalan"
+      ],
+      [
+        "return ticket",
+        "tiket pulang-pergi"
+      ],
+      [
+        "on foot",
+        "dengan berjalan kaki"
+      ],
+      [
+        "journey",
+        "perjalanan"
+      ]
+    ],
+    "rule": "Where, when dan what time",
+    "note": "Where menanyakan tempat, when waktu secara umum, dan what time jam tertentu. Untuk jadwal gunakan simple present, misalnya When does the train leave? Sebut moda dengan by bus atau by train, tetapi gunakan on foot untuk berjalan.",
+    "text": "The train to York leaves at ten fifteen from platform four. It arrives at eleven. A single ticket costs nine pounds.",
+    "meaning": "Kereta ke York berangkat pukul 10.15 dari peron empat dan tiba pukul 11.00. Tiket sekali jalan seharga sembilan paun.",
+    "task": "Tanyakan jam keberangkatan dan harga tiket sekali jalan.",
+    "model": "What time does the bus leave? How much is a single ticket?",
+    "questions": [
+      {
+        "prompt": "Berapa lama perjalanan ke York?",
+        "options": [
+          "60 menit",
+          "15 menit",
+          "45 menit"
+        ],
+        "key": "45 menit",
+        "why": "Dari 10.15 sampai 11.00 ada 45 menit."
+      },
+      {
+        "prompt": "What time does the train ___?",
+        "options": [
+          "leaves",
+          "leaving",
+          "leave"
+        ],
+        "key": "leave",
+        "why": "Does sudah membawa penanda orang ketiga."
+      },
+      {
+        "prompt": "I go to school ___ foot.",
+        "options": [
+          "by",
+          "in",
+          "on"
+        ],
+        "key": "on",
+        "why": "Berjalan kaki memakai ungkapan on foot."
+      },
+      {
+        "prompt": "Kapan bus pertama tiba di bandara?",
+        "options": [
+          "06.30",
+          "06.40",
+          "07.00"
+        ],
+        "key": "06.40",
+        "why": "Perjalanan berlangsung 40 menit dari pukul enam."
+      },
+      {
+        "prompt": "Siapa yang bisa naik gratis?",
+        "options": [
+          "Anak usia lima tahun",
+          "Semua pelajar",
+          "Anak usia empat tahun"
+        ],
+        "key": "Anak usia empat tahun",
+        "why": "Under five berarti belum mencapai usia lima tahun."
+      }
+    ],
+    "dictation": "The bus leaves at ten.",
+    "reading": "Bus twelve goes to the airport. It stops outside the library every thirty minutes. The first bus leaves at six in the morning. The trip takes forty minutes. Buy a ticket from the driver. Children under five travel free.",
+    "translation": "Bus nomor 12 menuju bandara. Bus berhenti di luar perpustakaan setiap 30 menit. Bus pertama berangkat pukul enam pagi. Perjalanan memakan waktu 40 menit. Beli tiket dari pengemudi. Anak di bawah lima tahun naik gratis.",
+    "wrong": "Where does the bus stops?",
+    "fixed": "Where does the bus stop?",
+    "tip": "Setelah does, bentuk dasar stop sudah cukup.",
+    "example": "When is the next bus?",
+    "exampleMeaning": "Kapan bus berikutnya?",
+    "review": {
+      "prompt": "A bus leaves every twenty minutes from eight. You miss the first bus. Kapan bus kedua berangkat?",
+      "key": "08.20",
+      "options": [
+        "08.20",
+        "08.40",
+        "08.10"
+      ],
+      "why": "Tambahkan satu interval 20 menit ke jam keberangkatan pertama."
+    },
+    "finalCheck": {
+      "prompt": "Your train leaves at 7.30. You arrive at 7.35. What happens?",
+      "key": "You are five minutes late.",
+      "options": [
+        "You are on time.",
+        "You are early.",
+        "You are five minutes late."
+      ],
+      "why": "Waktu tiba lima menit setelah waktu keberangkatan."
+    }
+  },
+  {
+    "id": "en-a1-15",
+    "title": "Kemampuan dan permintaan",
+    "goal": "Mengungkapkan kemampuan dan meminta bantuan.",
+    "vocab": [
+      [
+        "drive",
+        "mengemudi"
+      ],
+      [
+        "help",
+        "membantu"
+      ],
+      [
+        "carry",
+        "membawa"
+      ],
+      [
+        "slowly",
+        "perlahan"
+      ],
+      [
+        "show",
+        "pertunjukan"
+      ],
+      [
+        "draw",
+        "menggambar"
+      ],
+      [
+        "dance",
+        "menari"
+      ],
+      [
+        "move",
+        "memindahkan"
+      ],
+      [
+        "can",
+        "bisa atau mampu"
+      ],
+      [
+        "can’t",
+        "tidak bisa"
+      ],
+      [
+        "open",
+        "membuka"
+      ],
+      [
+        "close",
+        "menutup"
+      ],
+      [
+        "speak",
+        "berbicara"
+      ],
+      [
+        "lift",
+        "mengangkat"
+      ],
+      [
+        "together",
+        "bersama-sama"
+      ]
+    ],
+    "rule": "Can dan can’t",
+    "note": "Setelah can atau can’t gunakan bentuk dasar tanpa to dan tanpa -s, termasuk untuk he atau she. Untuk pertanyaan pindahkan can ke awal. Can you speak slowly, please? adalah permintaan sopan.",
+    "text": "I can drive, but I can’t lift this box. Can you help me, please? Of course. Let’s carry it together.",
+    "meaning": "Saya bisa mengemudi tetapi tidak bisa mengangkat kotak ini. Bisa bantu saya? Tentu. Mari kita bawa bersama.",
+    "task": "Sebutkan kemampuan, satu hal yang belum bisa dilakukan, dan minta bantuan.",
+    "model": "I can read English, but I can’t speak fast. Can you speak slowly, please?",
+    "questions": [
+      {
+        "prompt": "Apa yang sulit dilakukan pembicara?",
+        "options": [
+          "Mengemudi",
+          "Membaca",
+          "Mengangkat kotak"
+        ],
+        "key": "Mengangkat kotak",
+        "why": "Can’t lift berarti tidak bisa mengangkat."
+      },
+      {
+        "prompt": "She can ___ a car.",
+        "options": [
+          "drive",
+          "to drive",
+          "drives"
+        ],
+        "key": "drive",
+        "why": "Can harus diikuti kata kerja dasar."
+      },
+      {
+        "prompt": "Mana permintaan bantuan yang sopan?",
+        "options": [
+          "You help yesterday.",
+          "You can helping.",
+          "Can you help me, please?"
+        ],
+        "key": "Can you help me, please?",
+        "why": "Can you dan please menyatakan permintaan."
+      },
+      {
+        "prompt": "Apa tugas orang yang bisa menggambar?",
+        "options": [
+          "Membuat poster",
+          "Menata lampu",
+          "Memindahkan kursi"
+        ],
+        "key": "Membuat poster",
+        "why": "Make a poster mengikuti pertanyaan tentang menggambar."
+      },
+      {
+        "prompt": "Kapan penari diminta bergabung?",
+        "options": [
+          "Kamis",
+          "Rabu",
+          "Sabtu"
+        ],
+        "key": "Rabu",
+        "why": "Wednesday berarti Rabu."
+      }
+    ],
+    "dictation": "Can you open the door?",
+    "reading": "Our school needs help for the summer show. Can you draw? Please make a poster. Can you dance? Join our group on Wednesday. We also need two people to move the chairs. Ask Pat for more information.",
+    "translation": "Sekolah kami perlu bantuan untuk pertunjukan musim panas. Bisa menggambar? Buatlah poster. Bisa menari? Bergabunglah dengan kelompok kami hari Rabu. Kami juga perlu dua orang untuk memindahkan kursi. Tanyakan informasi lebih lanjut kepada Pat.",
+    "wrong": "Pat can to dance.",
+    "fixed": "Pat can dance.",
+    "tip": "Can langsung diikuti bentuk dasar. Untuk negatif tulis cannot atau can’t.",
+    "example": "Can I help with the show?",
+    "exampleMeaning": "Bolehkah saya membantu pertunjukan?",
+    "review": {
+      "prompt": "Nora can sing, but she can’t dance. What can Nora do?",
+      "key": "Sing",
+      "options": [
+        "Sing and dance",
+        "Sing",
+        "Dance"
+      ],
+      "why": "Can menunjukkan kemampuan dan can’t menunjukkan hal yang belum bisa dilakukan."
+    },
+    "finalCheck": {
+      "prompt": "Can you speak more slowly, please? Apa yang diminta?",
+      "key": "Berbicara lebih pelan",
+      "options": [
+        "Menambah volume",
+        "Berbicara lebih pelan",
+        "Menulis nama"
+      ],
+      "why": "More slowly mengacu pada kecepatan berbicara."
+    }
+  },
+  {
+    "id": "en-a1-16",
+    "title": "Kegiatan yang sedang berlangsung",
+    "goal": "Menggambarkan apa yang sedang terjadi.",
+    "vocab": [
+      [
+        "now",
+        "sekarang"
+      ],
+      [
+        "wait",
+        "menunggu"
+      ],
+      [
+        "cook",
+        "memasak"
+      ],
+      [
+        "outside",
+        "di luar"
+      ],
+      [
+        "market",
+        "pasar"
+      ],
+      [
+        "sell",
+        "menjual"
+      ],
+      [
+        "gate",
+        "gerbang"
+      ],
+      [
+        "alone",
+        "sendirian"
+      ],
+      [
+        "at the moment",
+        "saat ini"
+      ],
+      [
+        "inside",
+        "di dalam"
+      ],
+      [
+        "run",
+        "berlari"
+      ],
+      [
+        "call",
+        "memanggil atau menelepon"
+      ],
+      [
+        "eat",
+        "makan"
+      ],
+      [
+        "drink",
+        "minum"
+      ],
+      [
+        "shop",
+        "berbelanja"
+      ]
+    ],
+    "rule": "Present continuous",
+    "note": "Gabungkan am, is atau are dengan kata kerja berakhiran -ing. Make menjadi making, run menjadi running. Bandingkan I work every day untuk kebiasaan dan I am working now untuk kegiatan saat ini.",
+    "text": "It’s raining now. I’m waiting inside the shop. Two children are running outside. Their mother is calling them.",
+    "meaning": "Sekarang sedang hujan. Saya menunggu di dalam toko. Dua anak berlari di luar. Ibu mereka sedang memanggil mereka.",
+    "task": "Gambarkan tiga orang yang sedang melakukan kegiatan berbeda.",
+    "model": "I’m studying. My brother is cooking. My friends are playing outside.",
+    "questions": [
+      {
+        "prompt": "Di mana pembicara menunggu?",
+        "options": [
+          "Di sekolah",
+          "Di dalam toko",
+          "Di jalan"
+        ],
+        "key": "Di dalam toko",
+        "why": "Inside the shop berarti di dalam toko."
+      },
+      {
+        "prompt": "The children ___ running.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "key": "are",
+        "why": "Children adalah bentuk jamak child."
+      },
+      {
+        "prompt": "She is ___ dinner now.",
+        "options": [
+          "making",
+          "makes",
+          "makeing"
+        ],
+        "key": "making",
+        "why": "Hilangkan e terakhir dari make sebelum menambah -ing."
+      },
+      {
+        "prompt": "Apa yang dibeli pengunjung perempuan?",
+        "options": [
+          "Es krim",
+          "Jeruk",
+          "Bunga"
+        ],
+        "key": "Jeruk",
+        "why": "Buying berarti membeli, sedangkan selling berarti menjual."
+      },
+      {
+        "prompt": "Apa yang berbeda hari ini?",
+        "options": [
+          "Ayah berjualan",
+          "Narator belanja sendiri",
+          "Pasar tutup"
+        ],
+        "key": "Narator belanja sendiri",
+        "why": "But today menunjukkan perubahan dari kebiasaan bersama ayah."
+      }
+    ],
+    "dictation": "They are playing football.",
+    "reading": "It is a busy morning at the market. A man is selling flowers. A woman is buying oranges. Two boys are eating ice cream near the gate. I usually shop here with my dad, but today I am shopping alone.",
+    "translation": "Pagi yang sibuk di pasar. Seorang pria menjual bunga. Seorang wanita membeli jeruk. Dua anak laki-laki makan es krim dekat gerbang. Biasanya saya berbelanja di sini bersama ayah, tetapi hari ini saya berbelanja sendiri.",
+    "wrong": "The boys eating ice cream.",
+    "fixed": "The boys are eating ice cream.",
+    "tip": "Bentuk -ing untuk aksi saat ini memerlukan be. Boys jamak sehingga gunakan are.",
+    "example": "Is he selling flowers?",
+    "exampleMeaning": "Apakah ia sedang menjual bunga?",
+    "review": {
+      "prompt": "Look! The dog ___ in the river.",
+      "key": "is swimming",
+      "options": [
+        "is swimming",
+        "swim",
+        "are swimming"
+      ],
+      "why": "Dog tunggal dan Look menunjukkan aksi saat ini. Swim menjadi swimming."
+    },
+    "finalCheck": {
+      "prompt": "Tom usually reads at night. Right now he ___ a letter.",
+      "key": "is writing",
+      "options": [
+        "write",
+        "is writing",
+        "are writing"
+      ],
+      "why": "Right now menunjukkan kegiatan saat ini dan Tom memakai is."
+    }
+  },
+  {
+    "id": "en-a1-17",
+    "title": "Cuaca dan kesehatan",
+    "goal": "Menjelaskan kondisi tubuh dan cuaca.",
+    "vocab": [
+      [
+        "cold",
+        "dingin"
+      ],
+      [
+        "headache",
+        "sakit kepala"
+      ],
+      [
+        "tired",
+        "lelah"
+      ],
+      [
+        "rest",
+        "beristirahat"
+      ],
+      [
+        "thirsty",
+        "haus"
+      ],
+      [
+        "hurt",
+        "terasa sakit"
+      ],
+      [
+        "shade",
+        "tempat teduh"
+      ],
+      [
+        "instead of",
+        "sebagai ganti"
+      ],
+      [
+        "hot",
+        "panas"
+      ],
+      [
+        "windy",
+        "berangin"
+      ],
+      [
+        "rain",
+        "hujan"
+      ],
+      [
+        "feel",
+        "merasa"
+      ],
+      [
+        "sick",
+        "sakit"
+      ],
+      [
+        "fever",
+        "demam"
+      ],
+      [
+        "hungry",
+        "lapar"
+      ]
+    ],
+    "rule": "Be atau have",
+    "note": "Gunakan be dengan sifat, misalnya I am tired. Gunakan have dengan nama keluhan, misalnya I have a headache. I am cold berarti saya merasa dingin, sedangkan I have a cold berarti saya pilek. Untuk cuaca gunakan it.",
+    "text": "It’s cold and windy today. I have a cold and I feel tired. I’m at home. My sister is at school.",
+    "meaning": "Hari ini dingin dan berangin. Saya pilek dan merasa lelah. Saya di rumah. Saudara perempuan saya di sekolah.",
+    "task": "Tulis pesan singkat tentang cuaca, keadaanmu, dan lokasimu.",
+    "model": "It’s hot today. I’m tired. I’m at home.",
+    "questions": [
+      {
+        "prompt": "Di mana saudara perempuan pembicara?",
+        "options": [
+          "Kantor",
+          "Rumah",
+          "Sekolah"
+        ],
+        "key": "Sekolah",
+        "why": "My sister is at school berarti ia di sekolah."
+      },
+      {
+        "prompt": "Pilih kalimat untuk “Saya pilek”.",
+        "options": [
+          "It is cold.",
+          "I have a cold.",
+          "I am cold."
+        ],
+        "key": "I have a cold.",
+        "why": "Have a cold menyatakan pilek. Am cold menyatakan rasa dingin."
+      },
+      {
+        "prompt": "I ___ tired today.",
+        "options": [
+          "do",
+          "have",
+          "am"
+        ],
+        "key": "am",
+        "why": "Tired adalah kata sifat sehingga gunakan am."
+      },
+      {
+        "prompt": "Di mana pengirim sedang duduk?",
+        "options": [
+          "Di rumah",
+          "Di dalam kafe",
+          "Di tempat teduh"
+        ],
+        "key": "Di tempat teduh",
+        "why": "In the shade menyatakan lokasi saat ini."
+      },
+      {
+        "prompt": "Di mana pengirim ingin bertemu Lucy?",
+        "options": [
+          "Di dalam kafe",
+          "Di taman",
+          "Di sekolah"
+        ],
+        "key": "Di dalam kafe",
+        "why": "Instead of menunjukkan taman diganti dengan kafe."
+      }
+    ],
+    "dictation": "I have a headache.",
+    "reading": "Hi Lucy, it is very hot here today. I am thirsty and my feet hurt after our long walk. I am sitting in the shade with a bottle of water. Can we meet inside the café instead of in the park?",
+    "translation": "Hai Lucy, hari ini sangat panas di sini. Saya haus dan kaki saya sakit setelah perjalanan jauh dengan berjalan kaki. Saya duduk di tempat teduh membawa sebotol air. Bisakah kita bertemu di dalam kafe saja, bukan di taman?",
+    "wrong": "I have thirsty.",
+    "fixed": "I am thirsty.",
+    "tip": "Thirsty adalah sifat. Untuk menyebut benda gunakan have, misalnya I have water.",
+    "example": "Are your feet sore?",
+    "exampleMeaning": "Apakah kakimu terasa sakit?",
+    "review": {
+      "prompt": "Sam says, “I’m cold.” Apa yang Sam rasakan?",
+      "key": "Kedinginan",
+      "options": [
+        "Kedinginan",
+        "Haus",
+        "Pilek"
+      ],
+      "why": "I’m cold menyatakan rasa dingin. Untuk pilek gunakan I have a cold."
+    },
+    "finalCheck": {
+      "prompt": "It is wet and windy outside. Which item can keep you dry?",
+      "key": "A raincoat",
+      "options": [
+        "A raincoat",
+        "A cup",
+        "A pencil"
+      ],
+      "why": "Raincoat adalah jas hujan yang melindungi dari air."
+    }
+  },
+  {
+    "id": "en-a1-18",
+    "title": "Cerita tentang kemarin",
+    "goal": "Menceritakan tempat dan kegiatan di masa lalu.",
+    "vocab": [
+      [
+        "yesterday",
+        "kemarin"
+      ],
+      [
+        "last night",
+        "tadi malam"
+      ],
+      [
+        "went",
+        "pergi (lampau)"
+      ],
+      [
+        "saw",
+        "melihat (lampau)"
+      ],
+      [
+        "grandparents",
+        "kakek dan nenek"
+      ],
+      [
+        "made",
+        "membuat (lampau)"
+      ],
+      [
+        "showed",
+        "memperlihatkan"
+      ],
+      [
+        "came back",
+        "kembali"
+      ],
+      [
+        "last week",
+        "minggu lalu"
+      ],
+      [
+        "ago",
+        "yang lalu"
+      ],
+      [
+        "visited",
+        "mengunjungi (lampau)"
+      ],
+      [
+        "played",
+        "bermain (lampau)"
+      ],
+      [
+        "ate",
+        "makan (lampau)"
+      ],
+      [
+        "bought",
+        "membeli (lampau)"
+      ],
+      [
+        "had",
+        "memiliki (lampau)"
+      ]
+    ],
+    "rule": "Was, were dan simple past",
+    "note": "Untuk keadaan lampau, gunakan was bersama I, he, she, it dan were bersama you, we, they. Untuk kegiatan selesai tambahkan -ed seperti visited. Go berubah menjadi went. Sesudah did atau didn’t gunakan bentuk dasar, misalnya didn’t go.",
+    "text": "Yesterday we were at the beach. We played football and saw a small boat. We didn’t swim because the water was cold.",
+    "meaning": "Kemarin kami di pantai. Kami bermain sepak bola dan melihat perahu kecil. Kami tidak berenang karena airnya dingin.",
+    "task": "Ceritakan lokasi kemarin, satu kegiatan yang dilakukan dan satu yang tidak dilakukan.",
+    "model": "I was at home. I watched a film. I didn’t go out.",
+    "questions": [
+      {
+        "prompt": "Mengapa mereka tidak berenang?",
+        "options": [
+          "Air dingin",
+          "Hujan",
+          "Tidak ada waktu"
+        ],
+        "key": "Air dingin",
+        "why": "Because the water was cold menjelaskan alasannya."
+      },
+      {
+        "prompt": "They ___ at the beach yesterday.",
+        "options": [
+          "was",
+          "are",
+          "were"
+        ],
+        "key": "were",
+        "why": "They memakai were untuk keadaan lampau."
+      },
+      {
+        "prompt": "We didn’t ___ to school.",
+        "options": [
+          "going",
+          "went",
+          "go"
+        ],
+        "key": "go",
+        "why": "Didn’t diikuti bentuk dasar go."
+      },
+      {
+        "prompt": "Siapa yang menunjukkan foto lama?",
+        "options": [
+          "Nenek",
+          "Narator",
+          "Kakek"
+        ],
+        "key": "Kakek",
+        "why": "Grandpa adalah panggilan akrab untuk kakek."
+      },
+      {
+        "prompt": "Apa yang membuat mereka pulang lebih awal?",
+        "options": [
+          "Sudah lapar",
+          "Sudah malam",
+          "Mulai hujan"
+        ],
+        "key": "Mulai hujan",
+        "why": "Because memperkenalkan alasan pulang."
+      }
+    ],
+    "dictation": "We were at home yesterday.",
+    "reading": "Last weekend I visited my grandparents. We made a big lunch together. After lunch, Grandpa showed me his old photos. Grandma and I went for a walk. We came back early because it started to rain.",
+    "translation": "Akhir pekan lalu saya mengunjungi kakek dan nenek. Kami membuat makan siang besar bersama. Setelah makan, kakek memperlihatkan foto lamanya. Saya dan nenek berjalan-jalan. Kami pulang lebih awal karena mulai hujan.",
+    "wrong": "We didn’t went out.",
+    "fixed": "We didn’t go out.",
+    "tip": "Did sudah menandai waktu lampau. Went hanya digunakan dalam bentuk positif tanpa did.",
+    "example": "Did you visit your grandparents?",
+    "exampleMeaning": "Apakah kamu mengunjungi kakek dan nenekmu?",
+    "review": {
+      "prompt": "Did you see the film last night? Yes, ___.",
+      "key": "I did",
+      "options": [
+        "I do",
+        "I did",
+        "I was"
+      ],
+      "why": "Jawaban singkat mengikuti kata bantu did."
+    },
+    "finalCheck": {
+      "prompt": "Last year we ___ in Bali. Now we live in Solo.",
+      "key": "lived",
+      "options": [
+        "living",
+        "lived",
+        "live"
+      ],
+      "why": "Last year menunjukkan masa lalu. Live mendapat tambahan d."
+    }
+  },
+  {
+    "id": "en-a1-19",
+    "title": "Rencana dan undangan",
+    "goal": "Menyampaikan rencana dan menjawab undangan.",
+    "vocab": [
+      [
+        "tomorrow",
+        "besok"
+      ],
+      [
+        "next week",
+        "minggu depan"
+      ],
+      [
+        "join",
+        "ikut"
+      ],
+      [
+        "busy",
+        "sibuk"
+      ],
+      [
+        "birthday",
+        "ulang tahun"
+      ],
+      [
+        "party",
+        "pesta"
+      ],
+      [
+        "evening",
+        "petang atau malam"
+      ],
+      [
+        "jacket",
+        "jaket"
+      ],
+      [
+        "invitation",
+        "undangan"
+      ],
+      [
+        "plan",
+        "rencana"
+      ],
+      [
+        "picnic",
+        "piknik"
+      ],
+      [
+        "come",
+        "datang"
+      ],
+      [
+        "watch a film",
+        "menonton film"
+      ],
+      [
+        "I’d love to",
+        "dengan senang hati"
+      ],
+      [
+        "maybe",
+        "mungkin"
+      ]
+    ],
+    "rule": "Be going to dan would you like",
+    "note": "Untuk niat, gunakan am, is atau are diikuti going to dan kata kerja dasar. Untuk mengajak seseorang gunakan Would you like to join us? Terima dengan I’d love to atau tolak dengan Sorry, I’m busy.",
+    "text": "We’re going to have a picnic on Saturday. Would you like to join us? I’d love to! I’m going to bring some fruit.",
+    "meaning": "Kami berencana piknik hari Sabtu. Mau ikut? Dengan senang hati! Saya akan membawa buah.",
+    "task": "Ajak teman melakukan kegiatan besok dan tulis satu balasan sopan.",
+    "model": "I’m going to visit the museum tomorrow. Would you like to come? Sorry, I’m busy.",
+    "questions": [
+      {
+        "prompt": "Apa yang akan dibawa tamu piknik?",
+        "options": [
+          "Roti",
+          "Buah",
+          "Minuman"
+        ],
+        "key": "Buah",
+        "why": "Bring some fruit berarti membawa buah."
+      },
+      {
+        "prompt": "We ___ going to visit Bali.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "key": "are",
+        "why": "We membutuhkan are sebelum going to."
+      },
+      {
+        "prompt": "Balasan yang menerima ajakan adalah …",
+        "options": [
+          "No, thanks.",
+          "Sorry, I’m busy.",
+          "I’d love to!"
+        ],
+        "key": "I’d love to!",
+        "why": "I’d love to menyatakan kesediaan dengan antusias."
+      },
+      {
+        "prompt": "Apa kegiatan setelah makan malam?",
+        "options": [
+          "Menonton komedi",
+          "Membuat piza",
+          "Membeli jaket"
+        ],
+        "key": "Menonton komedi",
+        "why": "After dinner menunjukkan kegiatan sesudah makan."
+      },
+      {
+        "prompt": "Mengapa Sara perlu jaket?",
+        "options": [
+          "Untuk hadiah ulang tahun",
+          "Untuk berada di taman",
+          "Untuk memasak"
+        ],
+        "key": "Untuk berada di taman",
+        "why": "For the garden menyatakan keperluan jaket."
+      }
+    ],
+    "dictation": "I am going to cook.",
+    "reading": "Dear Sara, my birthday party is on Friday evening. We are going to make pizza at my house at six. After dinner, we are going to watch a comedy. Please bring a jacket for the garden. Can you come?",
+    "translation": "Sara, pesta ulang tahun saya hari Jumat malam. Kami akan membuat piza di rumah saya pukul enam. Setelah makan malam, kami akan menonton film komedi. Bawalah jaket untuk dipakai di taman. Bisakah kamu datang?",
+    "wrong": "They going to make pizza.",
+    "fixed": "They are going to make pizza.",
+    "tip": "Going to untuk rencana membutuhkan be yang sesuai dengan subjek.",
+    "example": "Are you going to come?",
+    "exampleMeaning": "Apakah kamu berencana datang?",
+    "review": {
+      "prompt": "We have tickets for tomorrow. We are going to ___ a concert.",
+      "key": "see",
+      "options": [
+        "saw",
+        "see",
+        "seeing"
+      ],
+      "why": "Setelah be going to gunakan kata kerja dasar."
+    },
+    "finalCheck": {
+      "prompt": "Would you like to come to lunch? Pilih penolakan yang sopan.",
+      "key": "Sorry, I have to work.",
+      "options": [
+        "Yes, please.",
+        "I’d love to!",
+        "Sorry, I have to work."
+      ],
+      "why": "Sorry disertai alasan yang menjelaskan mengapa undangan tidak dapat diterima."
+    }
+  },
+  {
+    "id": "en-a1-20",
+    "title": "Proyek akhir • Bertemu teman baru",
+    "goal": "Menggabungkan perkenalan, jadwal, arah, dan rencana dalam pesan singkat.",
+    "vocab": [
+      [
+        "meet",
+        "bertemu"
+      ],
+      [
+        "near",
+        "dekat"
+      ],
+      [
+        "bring",
+        "membawa"
+      ],
+      [
+        "see you",
+        "sampai jumpa"
+      ],
+      [
+        "classmate",
+        "teman sekelas"
+      ],
+      [
+        "noisy",
+        "berisik"
+      ],
+      [
+        "entrance",
+        "pintu masuk"
+      ],
+      [
+        "notes",
+        "catatan"
+      ],
+      [
+        "library",
+        "perpustakaan"
+      ],
+      [
+        "message",
+        "pesan"
+      ],
+      [
+        "reply",
+        "membalas"
+      ],
+      [
+        "study",
+        "belajar"
+      ],
+      [
+        "because",
+        "karena"
+      ],
+      [
+        "but",
+        "tetapi"
+      ],
+      [
+        "and",
+        "dan"
+      ]
+    ],
+    "rule": "Menyusun pesan dengan and, but, because",
+    "note": "Mulai dengan sapaan, lalu nyatakan tujuan. Pakai and untuk menambah informasi, but untuk perbedaan, dan because untuk alasan. Tulis waktu serta tempat yang jelas. Akhiri dengan pertanyaan agar penerima tahu apa yang harus dijawab.",
+    "text": "Hi Alex, I’m Maya. I live near the library. I’m free on Sunday, but I work on Saturday. Let’s meet at ten on Sunday outside the library. Can you bring your English book?",
+    "meaning": "Hai Alex, saya Maya. Saya tinggal dekat perpustakaan. Saya senggang hari Minggu tetapi bekerja hari Sabtu. Mari bertemu hari Minggu pukul sepuluh di luar perpustakaan. Bisa bawa buku bahasa Inggrismu?",
+    "task": "Tulis pesan 30–50 kata untuk teman baru. Sertakan nama, kegiatan rutin, rencana, waktu, lokasi, dan satu permintaan. Bacakan tanpa melihat teks.",
+    "model": "Hi Jo, I’m Dita. I study English every day. I’m going to visit the park on Friday. Let’s meet at four near the gate. Can you bring a ball? See you there!",
+    "questions": [
+      {
+        "prompt": "Kapan Maya ingin bertemu?",
+        "options": [
+          "Minggu pukul 12",
+          "Minggu pukul 10",
+          "Sabtu pukul 10"
+        ],
+        "key": "Minggu pukul 10",
+        "why": "Maya bekerja pada Sabtu dan mengusulkan pukul sepuluh hari Minggu."
+      },
+      {
+        "prompt": "Apa yang harus dibawa Alex?",
+        "options": [
+          "Buku bahasa Inggris",
+          "Bola",
+          "Kartu perpustakaan"
+        ],
+        "key": "Buku bahasa Inggris",
+        "why": "Maya meminta your English book pada akhir pesan."
+      },
+      {
+        "prompt": "I can’t come ___ I work on Saturday. (alasan)",
+        "options": [
+          "because",
+          "or",
+          "but"
+        ],
+        "key": "because",
+        "why": "Because menghubungkan keadaan dengan penyebabnya."
+      },
+      {
+        "prompt": "Mengapa Luis ingin belajar di perpustakaan?",
+        "options": [
+          "Ia lupa buku",
+          "Rumahnya berisik",
+          "Rumahnya jauh"
+        ],
+        "key": "Rumahnya berisik",
+        "why": "But my house is noisy menjelaskan alasan mengubah lokasi belajar."
+      },
+      {
+        "prompt": "Di mana dan kapan mereka akan bertemu?",
+        "options": [
+          "Kelas pukul tiga",
+          "Pintu masuk pukul tiga",
+          "Rumah pukul dua"
+        ],
+        "key": "Pintu masuk pukul tiga",
+        "why": "At the entrance menunjukkan tempat dan at three menyebut waktu."
+      }
+    ],
+    "dictation": "Let us meet after school.",
+    "reading": "Hello, I am Luis, your new classmate. I usually study at home, but my house is noisy this week. I am going to study at the library on Tuesday afternoon. Can we meet at the entrance at three? Please bring your notes.",
+    "translation": "Halo, saya Luis, teman sekelas barumu. Biasanya saya belajar di rumah, tetapi rumah saya berisik minggu ini. Saya akan belajar di perpustakaan Selasa sore. Bisakah kita bertemu di pintu masuk pukul tiga? Tolong bawa catatanmu.",
+    "wrong": "I am free and I can’t come because.",
+    "fixed": "I am free, but I can’t come.",
+    "tip": "Gunakan but untuk pertentangan. Because harus diikuti alasan, seperti because I am ill.",
+    "example": "Can you bring your notes on Tuesday?",
+    "exampleMeaning": "Bisakah kamu membawa catatanmu hari Selasa?",
+    "review": {
+      "prompt": "Hi Ben, I can meet at four, but not at five. Please bring a pen. Pilih balasan yang memenuhi permintaan.",
+      "key": "See you at four with a pen.",
+      "options": [
+        "See you at five with a pen.",
+        "See you at four with a pen.",
+        "See you at four. I have no pen."
+      ],
+      "why": "Balasan harus sesuai dengan waktu pukul empat sekaligus permintaan membawa pena."
+    },
+    "finalCheck": {
+      "prompt": "Hi Kai, the club is closed today. Let’s meet tomorrow at the same time, six, outside the club. What changed?",
+      "key": "Hari pertemuan",
+      "options": [
+        "Nama klub",
+        "Jam pertemuan",
+        "Hari pertemuan"
+      ],
+      "why": "Tomorrow memindahkan hari pertemuan. At the same time berarti jamnya tetap."
+    }
+  }
+]

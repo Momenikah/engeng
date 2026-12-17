@@ -1,0 +1,3522 @@
+[
+  {
+    "title": "Salam, nada, dan nama",
+    "goal": "Menyapa, bertanya nama, serta mengenali arah empat nada Mandarin.",
+    "rule": "Pinyin dan pola 我叫…",
+    "note": "Pinyin menuliskan bunyi Hanzi. Bandingkan mā (tinggi datar), má (naik), mǎ (rendah lalu naik), mà (turun), dan ma (netral, pendek). Arti dapat berubah ketika nada berubah. Pada 你好, dua nada ketiga berurutan membuat nǐ terdengar seperti ní. Untuk memperkenalkan diri gunakan 我叫 diikuti nama. Ganti nama dengan 什么名字 untuk bertanya.",
+    "example": "你好，我叫小明。",
+    "exampleMeaning": "Halo, saya Xiaoming.",
+    "wrong": "我叫是小明。",
+    "fixed": "我叫小明。",
+    "tip": "叫 sudah berarti bernama. Tidak perlu menambah 是. Anda juga dapat mengatakan 我是小明 untuk menyatakan identitas.",
+    "task": "Sapa guru dengan sopan, sebutkan nama dan katakan senang berkenalan. Bacakan perlahan.",
+    "model": "老师好！我叫安娜。很高兴认识您。",
+    "text": "你好！我叫小明。你叫什么名字？我叫安娜。",
+    "meaning": "Halo! Nama saya Xiaoming. Siapa namamu? Nama saya Anna.",
+    "dictation": "你好吗？",
+    "reading": "老师好！我叫李月。我是学生。很高兴认识您。",
+    "translation": "Halo, Guru! Nama saya Li Yue. Saya pelajar. Senang berkenalan dengan Anda.",
+    "id": "zh-hsk1-1",
+    "vocab": [
+      [
+        "你好",
+        "halo",
+        "nǐ hǎo"
+      ],
+      [
+        "我",
+        "saya",
+        "wǒ"
+      ],
+      [
+        "你",
+        "kamu",
+        "nǐ"
+      ],
+      [
+        "您",
+        "Anda (sopan)",
+        "nín"
+      ],
+      [
+        "叫",
+        "bernama",
+        "jiào"
+      ],
+      [
+        "什么",
+        "apa",
+        "shénme"
+      ],
+      [
+        "名字",
+        "nama",
+        "míngzi"
+      ],
+      [
+        "老师",
+        "guru",
+        "lǎoshī"
+      ],
+      [
+        "学生",
+        "pelajar",
+        "xuésheng"
+      ],
+      [
+        "好",
+        "baik",
+        "hǎo"
+      ],
+      [
+        "很",
+        "sangat",
+        "hěn"
+      ],
+      [
+        "高兴",
+        "senang",
+        "gāoxìng"
+      ],
+      [
+        "认识",
+        "berkenalan dengan",
+        "rènshi"
+      ],
+      [
+        "谢谢",
+        "terima kasih",
+        "xièxie"
+      ],
+      [
+        "再见",
+        "sampai jumpa",
+        "zàijiàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Siapa yang pertama menyebutkan namanya dalam rekaman?",
+        "options": [
+          "小明",
+          "安娜",
+          "李月"
+        ],
+        "key": "小明",
+        "why": "我叫小明 muncul sebelum pertanyaan tentang nama lawan bicara."
+      },
+      {
+        "prompt": "Lengkapi sapaan 你___！",
+        "options": [
+          "名",
+          "好",
+          "叫"
+        ],
+        "key": "好",
+        "why": "你好 adalah salam, dibaca nǐ hǎo dengan perubahan bunyi nada pertama saat diucapkan berurutan."
+      },
+      {
+        "prompt": "Apa arti “你好” dalam topik ini?",
+        "options": [
+          "Anda (sopan)",
+          "baik",
+          "halo"
+        ],
+        "key": "halo",
+        "why": "Dalam konteks salam, nada, dan nama, “你好” (nǐ hǎo) berarti halo."
+      },
+      {
+        "prompt": "Siapa yang disapa Li Yue?",
+        "options": [
+          "Kakak",
+          "Guru",
+          "Dokter"
+        ],
+        "key": "Guru",
+        "why": "老师好 adalah sapaan kepada guru."
+      },
+      {
+        "prompt": "Apa status Li Yue?",
+        "options": [
+          "Pelajar",
+          "Guru",
+          "Dokter"
+        ],
+        "key": "Pelajar",
+        "why": "我是学生 berarti saya pelajar."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih pengucapan sapaan sopan 您好.",
+      "options": [
+        "nǐ jiào",
+        "nǐ ma",
+        "nín hǎo"
+      ],
+      "key": "nín hǎo",
+      "why": "您 dibaca nín dan digunakan untuk menyapa dengan hormat."
+    },
+    "finalCheck": {
+      "prompt": "Apa pertanyaan yang sesuai untuk jawaban 我叫小明？",
+      "options": [
+        "你叫什么名字？",
+        "你好吗？",
+        "你几岁？"
+      ],
+      "key": "你叫什么名字？",
+      "why": "什么名字 menanyakan nama. 几岁 menanyakan usia."
+    },
+    "pinyin": {
+      "text": "nǐ hǎo！ wǒ jiào Xiǎomíng。 nǐ jiào shénme míngzi？ wǒ jiào Ānnà。",
+      "reading": "lǎoshī hǎo！ wǒ jiào Lǐ Yuè。 wǒ shì xuésheng。 hěn gāoxìng rènshi nín。",
+      "dictation": "nǐ hǎo ma？",
+      "example": "nǐ hǎo， wǒ jiào Xiǎomíng。",
+      "fixed": "wǒ jiào Xiǎomíng。",
+      "model": "lǎoshī hǎo！ wǒ jiào Ānnà。 hěn gāoxìng rènshi nín。"
+    }
+  },
+  {
+    "title": "Asal negara dan identitas",
+    "goal": "Menyatakan identitas serta menjawab pertanyaan ya atau tidak.",
+    "rule": "是、不是 dan 吗",
+    "note": "Pola A 是 B menghubungkan orang dengan identitasnya. Tambahkan 人 setelah nama negara untuk menyebut kebangsaan. Letakkan 吗 di akhir pernyataan untuk bertanya. Negasikan 是 dengan 不. Sebelum nada keempat, bù diucapkan bú, seperti bú shì. 他 dan 她 sama-sama berbunyi tā.",
+    "example": "你是印度尼西亚人吗？",
+    "exampleMeaning": "Apakah kamu orang Indonesia?",
+    "wrong": "我是不是老师吗？",
+    "fixed": "我是老师吗？",
+    "tip": "Gunakan satu pola pertanyaan. Pilih 我是老师吗 atau 我是不是老师 tanpa menambah 吗 lagi.",
+    "task": "Buat tanya jawab tentang asal negara, lalu sebutkan status sebagai pelajar.",
+    "model": "你是中国人吗？不是，我是印度尼西亚人。我是学生。",
+    "text": "你是中国人吗？不是，我是印度尼西亚人。",
+    "meaning": "Apakah kamu orang Tiongkok? Bukan, saya orang Indonesia.",
+    "dictation": "我是学生。",
+    "reading": "他叫王东，是中国人。她叫安娜，是美国人。他们都是我的朋友。",
+    "translation": "Namanya Wang Dong, orang Tiongkok. Perempuan itu bernama Anna, orang Amerika. Mereka berdua teman saya.",
+    "id": "zh-hsk1-2",
+    "vocab": [
+      [
+        "中国",
+        "Tiongkok",
+        "Zhōngguó"
+      ],
+      [
+        "人",
+        "orang",
+        "rén"
+      ],
+      [
+        "是",
+        "adalah",
+        "shì"
+      ],
+      [
+        "不是",
+        "bukan",
+        "bú shì"
+      ],
+      [
+        "吗",
+        "partikel tanya ya atau tidak",
+        "ma"
+      ],
+      [
+        "他",
+        "dia (laki-laki)",
+        "tā"
+      ],
+      [
+        "她",
+        "dia (perempuan)",
+        "tā"
+      ],
+      [
+        "朋友",
+        "teman",
+        "péngyou"
+      ],
+      [
+        "我们",
+        "kami atau kita",
+        "wǒmen"
+      ],
+      [
+        "他们",
+        "mereka",
+        "tāmen"
+      ],
+      [
+        "都",
+        "semua",
+        "dōu"
+      ],
+      [
+        "哪",
+        "mana",
+        "nǎ"
+      ],
+      [
+        "国",
+        "negara",
+        "guó"
+      ],
+      [
+        "美国",
+        "Amerika Serikat",
+        "Měiguó"
+      ],
+      [
+        "印度尼西亚",
+        "Indonesia",
+        "Yìndùníxīyà"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Dari mana orang yang menjawab pertanyaan dalam rekaman berasal?",
+        "options": [
+          "Indonesia",
+          "Tiongkok",
+          "Amerika Serikat"
+        ],
+        "key": "Indonesia",
+        "why": "Ia menjawab 不是 untuk pertanyaan tentang Tiongkok dan menyebut 印度尼西亚."
+      },
+      {
+        "prompt": "Ubah 你是学生 menjadi pertanyaan ya atau tidak dengan menambahkan satu partikel di akhir.",
+        "options": [
+          "都",
+          "吗",
+          "的"
+        ],
+        "key": "吗",
+        "why": "吗 mengubah pernyataan menjadi pertanyaan ya atau tidak."
+      },
+      {
+        "prompt": "Apa arti “中国” dalam topik ini?",
+        "options": [
+          "teman",
+          "negara",
+          "Tiongkok"
+        ],
+        "key": "Tiongkok",
+        "why": "Dalam konteks asal negara dan identitas, “中国” (Zhōngguó) berarti Tiongkok."
+      },
+      {
+        "prompt": "Dari negara mana Wang Dong berasal?",
+        "options": [
+          "印度尼西亚",
+          "美国",
+          "中国"
+        ],
+        "key": "中国",
+        "why": "Setelah nama 王东 muncul 是中国人, yaitu orang Tiongkok."
+      },
+      {
+        "prompt": "Apa hubungan Wang Dong dan Anna dengan narator?",
+        "options": [
+          "Keduanya adik narator",
+          "Keduanya teman narator",
+          "Keduanya guru narator"
+        ],
+        "key": "Keduanya teman narator",
+        "why": "他们都是我的朋友 berarti mereka semua teman saya."
+      }
+    ],
+    "review": {
+      "prompt": "Bagaimana menulis “Kami semua pelajar”?",
+      "options": [
+        "我们都是学生。",
+        "他们是老师。",
+        "我们是不是学生？"
+      ],
+      "key": "我们都是学生。",
+      "why": "都 sebelum 是 bermakna semua, sedangkan 我们 berarti kami atau kita."
+    },
+    "finalCheck": {
+      "prompt": "Pilih terjemahan “Dia perempuan, bukan guru”.",
+      "options": [
+        "她不是老师。",
+        "她是老师吗？",
+        "他是老师。"
+      ],
+      "key": "她不是老师。",
+      "why": "她 menandai perempuan dalam tulisan. 不是 menyangkal identitas."
+    },
+    "pinyin": {
+      "text": "nǐ shì Zhōngguó rén ma？ bú shì， wǒ shì Yìndùníxīyà rén。",
+      "reading": "tā jiào Wáng Dōng， shì Zhōngguó rén。 tā jiào Ānnà， shì Měiguó rén。 tāmen dōu shì wǒ de péngyou。",
+      "dictation": "wǒ shì xuésheng。",
+      "example": "nǐ shì Yìndùníxīyà rén ma？",
+      "fixed": "wǒ shì lǎoshī ma？",
+      "model": "nǐ shì Zhōngguó rén ma？ bú shì， wǒ shì Yìndùníxīyà rén。 wǒ shì xuésheng。"
+    }
+  },
+  {
+    "title": "Keluarga dan kepemilikan",
+    "goal": "Mengenalkan anggota keluarga dan menanyakan jumlah orang di rumah.",
+    "rule": "有、口 dan 的",
+    "note": "有 menyatakan punya atau ada. Untuk anggota keluarga gunakan bilangan + 口 + 人. Pertanyaan 几口人 meminta jumlah orang. 的 menghubungkan pemilik dengan benda atau anggota keluarga. Untuk hubungan dekat, 我的妈妈 sering dipendekkan menjadi 我妈妈.",
+    "example": "我家有三口人。",
+    "exampleMeaning": "Keluarga saya terdiri dari tiga orang.",
+    "wrong": "我家有三人个。",
+    "fixed": "我家有三口人。",
+    "tip": "Kata penggolong ditempatkan di antara bilangan dan kata benda. 口 dipakai untuk menghitung anggota keluarga.",
+    "task": "Sebutkan jumlah anggota keluarga dan perkenalkan dua di antaranya.",
+    "model": "我家有四口人。这是我爸爸，那是我妈妈。我还有一个哥哥。",
+    "text": "你家有几口人？我家有四口人，爸爸、妈妈、姐姐和我。",
+    "meaning": "Ada berapa orang dalam keluargamu? Keluarga saya empat orang, ayah, ibu, kakak perempuan, dan saya.",
+    "dictation": "我有一个妹妹。",
+    "reading": "这是我的哥哥。他二十岁，是大学生。那是我的弟弟，他今年八岁。",
+    "translation": "Ini kakak laki-laki saya. Usianya dua puluh tahun dan ia mahasiswa. Itu adik laki-laki saya, tahun ini ia berusia delapan tahun.",
+    "id": "zh-hsk1-3",
+    "vocab": [
+      [
+        "家",
+        "keluarga atau rumah",
+        "jiā"
+      ],
+      [
+        "爸爸",
+        "ayah",
+        "bàba"
+      ],
+      [
+        "妈妈",
+        "ibu",
+        "māma"
+      ],
+      [
+        "哥哥",
+        "kakak laki-laki",
+        "gēge"
+      ],
+      [
+        "姐姐",
+        "kakak perempuan",
+        "jiějie"
+      ],
+      [
+        "弟弟",
+        "adik laki-laki",
+        "dìdi"
+      ],
+      [
+        "妹妹",
+        "adik perempuan",
+        "mèimei"
+      ],
+      [
+        "口",
+        "penggolong anggota keluarga",
+        "kǒu"
+      ],
+      [
+        "几",
+        "berapa",
+        "jǐ"
+      ],
+      [
+        "有",
+        "punya",
+        "yǒu"
+      ],
+      [
+        "和",
+        "dan",
+        "hé"
+      ],
+      [
+        "的",
+        "penanda milik",
+        "de"
+      ],
+      [
+        "这",
+        "ini",
+        "zhè"
+      ],
+      [
+        "那",
+        "itu",
+        "nà"
+      ],
+      [
+        "大学生",
+        "mahasiswa",
+        "dàxuéshēng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa orang dalam keluarga pada rekaman pertama bab keluarga?",
+        "options": [
+          "三口人",
+          "四口人",
+          "五口人"
+        ],
+        "key": "四口人",
+        "why": "Anggotanya ayah, ibu, kakak perempuan, dan pembicara."
+      },
+      {
+        "prompt": "Penggolong apa yang melengkapi 我家有五___人？",
+        "options": [
+          "口",
+          "杯",
+          "本"
+        ],
+        "key": "口",
+        "why": "口 dipakai untuk menghitung anggota keluarga."
+      },
+      {
+        "prompt": "Apa arti “家” dalam topik ini?",
+        "options": [
+          "dan",
+          "keluarga atau rumah",
+          "ini"
+        ],
+        "key": "keluarga atau rumah",
+        "why": "Dalam konteks keluarga dan kepemilikan, “家” (jiā) berarti keluarga atau rumah."
+      },
+      {
+        "prompt": "Siapa yang sudah menjadi mahasiswa?",
+        "options": [
+          "爸爸",
+          "哥哥",
+          "弟弟"
+        ],
+        "key": "哥哥",
+        "why": "他二十岁，是大学生 merujuk pada 哥哥."
+      },
+      {
+        "prompt": "Berapa usia adik laki-laki dalam bacaan?",
+        "options": [
+          "4 tahun",
+          "8 tahun",
+          "20 tahun"
+        ],
+        "key": "8 tahun",
+        "why": "弟弟 diikuti 今年八岁."
+      }
+    ],
+    "review": {
+      "prompt": "Siapakah 爸爸的妈妈？",
+      "options": [
+        "Adik perempuan ibu",
+        "Ibu dari teman",
+        "Nenek dari pihak ayah"
+      ],
+      "key": "Nenek dari pihak ayah",
+      "why": "Baca dari pemilik ke hubungan keluarga, yaitu ibunya ayah."
+    },
+    "finalCheck": {
+      "prompt": "Pilih arti 我的姐姐.",
+      "options": [
+        "Kakak perempuan saya",
+        "Adik perempuan saya",
+        "Kakak laki-laki saya"
+      ],
+      "key": "Kakak perempuan saya",
+      "why": "的 menghubungkan 我 dengan 姐姐, yaitu kakak perempuan."
+    },
+    "pinyin": {
+      "text": "nǐ jiā yǒu jǐ kǒu rén？ wǒ jiā yǒu sì kǒu rén， bàba、 māma、 jiějie hé wǒ。",
+      "reading": "zhè shì wǒ de gēge。 tā èr shí suì， shì dàxuéshēng。 nà shì wǒ de dìdi， tā jīnnián bā suì。",
+      "dictation": "wǒ yǒu yí ge mèimei。",
+      "example": "wǒ jiā yǒu sān kǒu rén。",
+      "fixed": "wǒ jiā yǒu sān kǒu rén。",
+      "model": "wǒ jiā yǒu sì kǒu rén。 zhè shì wǒ bàba， nà shì wǒ māma。 wǒ hái yǒu yí ge gēge。"
+    }
+  },
+  {
+    "title": "Angka dan umur",
+    "goal": "Membaca angka sampai 99 dan menyatakan usia.",
+    "rule": "十、二、两 dan 岁",
+    "note": "十一 berarti sebelas, 二十 berarti dua puluh, 二十三 berarti dua puluh tiga. Gunakan 二 ketika menyusun bilangan seperti 二十. Gunakan 两 sebelum penggolong, misalnya 两只猫. Dalam kalimat usia, letakkan angka sebelum 岁 tanpa memerlukan 是. Gunakan 您多大年纪 untuk bertanya dengan lebih hormat.",
+    "example": "我今年二十一岁。",
+    "exampleMeaning": "Tahun ini saya berusia 21 tahun.",
+    "wrong": "我有二只猫。",
+    "fixed": "我有两只猫。",
+    "tip": "Sebelum penggolong 只 gunakan 两 untuk menyebut dua ekor. Untuk angka 22, gunakan 二十二.",
+    "task": "Sebutkan dua usia berbeda dan jumlah hewan peliharaan dalam contoh rekaan.",
+    "model": "我今年十八岁，姐姐二十岁。我们有两只狗。",
+    "text": "你今年多大？我十八岁。你呢？我十九岁。",
+    "meaning": "Berapa usiamu tahun ini? Saya 18 tahun. Kamu? Saya 19 tahun.",
+    "dictation": "她今年十二岁。",
+    "reading": "小林十岁。他有两只猫和一只狗。两只猫都三岁，狗五岁。",
+    "translation": "Xiaolin berusia sepuluh tahun. Ia punya dua kucing dan seekor anjing. Kedua kucing berusia tiga tahun dan anjingnya lima tahun.",
+    "id": "zh-hsk1-4",
+    "vocab": [
+      [
+        "岁",
+        "tahun (usia)",
+        "suì"
+      ],
+      [
+        "今年",
+        "tahun ini",
+        "jīnnián"
+      ],
+      [
+        "多大",
+        "berapa umur",
+        "duō dà"
+      ],
+      [
+        "一",
+        "satu",
+        "yī"
+      ],
+      [
+        "二",
+        "dua dalam bilangan",
+        "èr"
+      ],
+      [
+        "两",
+        "dua sebelum penggolong",
+        "liǎng"
+      ],
+      [
+        "三",
+        "tiga",
+        "sān"
+      ],
+      [
+        "四",
+        "empat",
+        "sì"
+      ],
+      [
+        "五",
+        "lima",
+        "wǔ"
+      ],
+      [
+        "六",
+        "enam",
+        "liù"
+      ],
+      [
+        "七",
+        "tujuh",
+        "qī"
+      ],
+      [
+        "八",
+        "delapan",
+        "bā"
+      ],
+      [
+        "九",
+        "sembilan",
+        "jiǔ"
+      ],
+      [
+        "十",
+        "sepuluh",
+        "shí"
+      ],
+      [
+        "零",
+        "nol",
+        "líng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa usia orang pertama yang menjawab dalam percakapan umur?",
+        "options": [
+          "10 tahun",
+          "19 tahun",
+          "18 tahun"
+        ],
+        "key": "18 tahun",
+        "why": "十八 adalah sepuluh ditambah delapan. 十九 adalah jawaban orang berikutnya."
+      },
+      {
+        "prompt": "Pilih bilangan 23.",
+        "options": [
+          "十三",
+          "三十二",
+          "二十三"
+        ],
+        "key": "二十三",
+        "why": "二十 adalah dua puluh. Tambahkan 三 untuk tiga."
+      },
+      {
+        "prompt": "Apa arti “岁” dalam topik ini?",
+        "options": [
+          "tahun (usia)",
+          "tujuh",
+          "dua dalam bilangan"
+        ],
+        "key": "tahun (usia)",
+        "why": "Dalam konteks angka dan umur, “岁” (suì) berarti tahun (usia)."
+      },
+      {
+        "prompt": "Berapa jumlah hewan peliharaan Xiaolin?",
+        "options": [
+          "Dua ekor",
+          "Lima ekor",
+          "Tiga ekor"
+        ],
+        "key": "Tiga ekor",
+        "why": "两只猫 dan 一只狗 berarti dua kucing serta satu anjing."
+      },
+      {
+        "prompt": "Hewan mana yang lebih tua?",
+        "options": [
+          "Kucing",
+          "Anjing",
+          "Keduanya sama"
+        ],
+        "key": "Anjing",
+        "why": "狗五岁 berarti anjing berusia lima tahun. Kucing berusia tiga tahun."
+      }
+    ],
+    "review": {
+      "prompt": "Berapa nilai 三十五？",
+      "options": [
+        "15",
+        "35",
+        "53"
+      ],
+      "key": "35",
+      "why": "三十 berarti tiga puluh dan 五 menambah lima."
+    },
+    "finalCheck": {
+      "prompt": "Lengkapi 她有___只猫 untuk dua ekor kucing.",
+      "options": [
+        "十",
+        "两",
+        "个"
+      ],
+      "key": "两",
+      "why": "两 sebelum 只 menunjukkan dua ekor."
+    },
+    "pinyin": {
+      "text": "nǐ jīnnián duō dà？ wǒ shí bā suì。 nǐ ne？ wǒ shí jiǔ suì。",
+      "reading": "Xiǎolín shí suì。 tā yǒu liǎng zhī māo hé yì zhī gǒu。 liǎng zhī māo dōu sān suì， gǒu wǔ suì。",
+      "dictation": "tā jīnnián shí èr suì。",
+      "example": "wǒ jīnnián èr shí yī suì。",
+      "fixed": "wǒ yǒu liǎng zhī māo。",
+      "model": "wǒ jīnnián shí bā suì， jiějie èr shí suì。 wǒmen yǒu liǎng zhī gǒu。"
+    }
+  },
+  {
+    "title": "Hari, tanggal, dan ulang tahun",
+    "goal": "Menyebut tanggal dan menanyakan hari dalam seminggu.",
+    "rule": "Urutan 月、日 dan 星期",
+    "note": "Dalam Mandarin urutkan tahun bila ada, lalu bulan dan tanggal. 五月八日 berarti 8 Mei. Dalam percakapan, 日 sering diganti 号. 星期 diikuti angka satu sampai enam untuk Senin sampai Sabtu. Minggu memakai 星期天 atau 星期日. Pertanyaan 星期几 menanyakan hari, 几号 menanyakan tanggal.",
+    "example": "今天是三月二号。",
+    "exampleMeaning": "Hari ini tanggal 2 Maret.",
+    "wrong": "我的生日是八日五月。",
+    "fixed": "我的生日是五月八日。",
+    "tip": "Sebut bulan sebelum tanggal. Urutan ini berbeda dari kebiasaan bahasa Indonesia.",
+    "task": "Tanyakan hari dan sebutkan tanggal ulang tahun rekaan.",
+    "model": "今天星期几？今天星期一。我的生日是六月十号。",
+    "text": "今天星期几？今天星期三。明天我们去学校。",
+    "meaning": "Hari ini hari apa? Hari ini Rabu. Besok kami pergi ke sekolah.",
+    "dictation": "明天星期四。",
+    "reading": "今天是五月六日，星期一。我的生日是五月八日。那天我和朋友去吃饭。",
+    "translation": "Hari ini Senin, 6 Mei. Ulang tahun saya 8 Mei. Hari itu saya pergi makan bersama teman.",
+    "id": "zh-hsk1-5",
+    "vocab": [
+      [
+        "星期",
+        "pekan",
+        "xīngqī"
+      ],
+      [
+        "今天",
+        "hari ini",
+        "jīntiān"
+      ],
+      [
+        "明天",
+        "besok",
+        "míngtiān"
+      ],
+      [
+        "昨天",
+        "kemarin",
+        "zuótiān"
+      ],
+      [
+        "月",
+        "bulan",
+        "yuè"
+      ],
+      [
+        "日",
+        "tanggal (formal)",
+        "rì"
+      ],
+      [
+        "号",
+        "tanggal (percakapan)",
+        "hào"
+      ],
+      [
+        "生日",
+        "ulang tahun",
+        "shēngrì"
+      ],
+      [
+        "星期一",
+        "Senin",
+        "xīngqīyī"
+      ],
+      [
+        "星期二",
+        "Selasa",
+        "xīngqī’èr"
+      ],
+      [
+        "星期三",
+        "Rabu",
+        "xīngqīsān"
+      ],
+      [
+        "星期四",
+        "Kamis",
+        "xīngqīsì"
+      ],
+      [
+        "星期五",
+        "Jumat",
+        "xīngqīwǔ"
+      ],
+      [
+        "星期六",
+        "Sabtu",
+        "xīngqīliù"
+      ],
+      [
+        "星期天",
+        "Minggu",
+        "xīngqītiān"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Hari apa mereka pergi ke sekolah pada rekaman kalender?",
+        "options": [
+          "Selasa",
+          "Kamis",
+          "Rabu"
+        ],
+        "key": "Kamis",
+        "why": "Hari ini 星期三 atau Rabu. 明天 berarti esok hari, yaitu Kamis."
+      },
+      {
+        "prompt": "Pertanyaan untuk mengetahui hari dalam seminggu adalah …",
+        "options": [
+          "今天星期几？",
+          "现在几点？",
+          "今天几号？"
+        ],
+        "key": "今天星期几？",
+        "why": "星期几 menanyakan nama hari, sedangkan 几号 menanyakan tanggal."
+      },
+      {
+        "prompt": "Apa arti “星期” dalam topik ini?",
+        "options": [
+          "pekan",
+          "Senin",
+          "tanggal (formal)"
+        ],
+        "key": "pekan",
+        "why": "Dalam konteks hari, tanggal, dan ulang tahun, “星期” (xīngqī) berarti pekan."
+      },
+      {
+        "prompt": "Kapan ulang tahun narator?",
+        "options": [
+          "5 Agustus",
+          "8 Mei",
+          "6 Mei"
+        ],
+        "key": "8 Mei",
+        "why": "五月八日 berarti bulan kelima tanggal delapan."
+      },
+      {
+        "prompt": "Apa kegiatan pada hari ulang tahun?",
+        "options": [
+          "Naik pesawat",
+          "Belajar di rumah",
+          "Makan dengan teman"
+        ],
+        "key": "Makan dengan teman",
+        "why": "那天我和朋友去吃饭 berarti hari itu saya pergi makan bersama teman."
+      }
+    ],
+    "review": {
+      "prompt": "Jika hari ini 星期五, besok hari apa?",
+      "options": [
+        "星期三",
+        "星期四",
+        "星期六"
+      ],
+      "key": "星期六",
+      "why": "Setelah Jumat adalah Sabtu, yakni 星期六."
+    },
+    "finalCheck": {
+      "prompt": "Bagaimana menulis 12 Maret?",
+      "options": [
+        "三月二十日",
+        "三月十二日",
+        "十二月三日"
+      ],
+      "key": "三月十二日",
+      "why": "Bulan ditulis terlebih dahulu lalu tanggal. 十二 berarti dua belas."
+    },
+    "pinyin": {
+      "text": "jīntiān xīngqī jǐ？ jīntiān xīngqīsān。 míngtiān wǒmen qù xuéxiào。",
+      "reading": "jīntiān shì wǔ yuè liù rì， xīngqīyī。 wǒ de shēngrì shì wǔ yuè bā rì。 nà tiān wǒ hé péngyou qù chīfàn。",
+      "dictation": "míngtiān xīngqīsì。",
+      "example": "jīntiān shì sān yuè èr hào。",
+      "fixed": "wǒ de shēngrì shì wǔ yuè bā rì。",
+      "model": "jīntiān xīngqī jǐ？ jīntiān xīngqīyī。 wǒ de shēngrì shì liù yuè shí hào。"
+    }
+  },
+  {
+    "title": "Jam dan jadwal kelas",
+    "goal": "Memahami jam, menit, dan urutan waktu dalam kalimat.",
+    "rule": "点、分 dan 半",
+    "note": "Letakkan bagian hari sebelum jam. 八点半 berarti 08.30, 八点十分 berarti 08.10. Untuk jam dua gunakan 两点. Waktu kegiatan biasanya diletakkan sebelum kata kerja, setelah subjek atau di awal kalimat. Untuk pukul 08.05 katakan 八点零五分.",
+    "example": "我们下午两点上课。",
+    "exampleMeaning": "Kelas kami mulai pukul dua siang.",
+    "wrong": "我去学校早上八点。",
+    "fixed": "我早上八点去学校。",
+    "tip": "Untuk pola netral tempatkan 早上八点 sebelum 去学校.",
+    "task": "Tuliskan tiga waktu untuk bangun, sarapan dan pulang.",
+    "model": "我早上六点起床，七点半吃早饭，下午五点回家。",
+    "text": "现在几点？八点半。我们九点上课。",
+    "meaning": "Sekarang pukul berapa? Setengah sembilan. Kelas kita mulai pukul sembilan.",
+    "dictation": "现在七点半。",
+    "reading": "我早上六点起床，七点吃早饭。八点十分我去学校，下午四点回家。",
+    "translation": "Saya bangun pukul enam pagi dan sarapan pukul tujuh. Pukul 08.10 saya pergi ke sekolah dan pukul empat sore pulang.",
+    "id": "zh-hsk1-6",
+    "vocab": [
+      [
+        "现在",
+        "sekarang",
+        "xiànzài"
+      ],
+      [
+        "点",
+        "pukul",
+        "diǎn"
+      ],
+      [
+        "分",
+        "menit",
+        "fēn"
+      ],
+      [
+        "半",
+        "setengah",
+        "bàn"
+      ],
+      [
+        "早上",
+        "pagi hari",
+        "zǎoshang"
+      ],
+      [
+        "上午",
+        "sebelum tengah hari",
+        "shàngwǔ"
+      ],
+      [
+        "中午",
+        "tengah hari",
+        "zhōngwǔ"
+      ],
+      [
+        "下午",
+        "siang hingga sore",
+        "xiàwǔ"
+      ],
+      [
+        "晚上",
+        "malam hari",
+        "wǎnshang"
+      ],
+      [
+        "起床",
+        "bangun tidur",
+        "qǐchuáng"
+      ],
+      [
+        "早饭",
+        "sarapan",
+        "zǎofàn"
+      ],
+      [
+        "上课",
+        "mulai kelas",
+        "shàngkè"
+      ],
+      [
+        "回家",
+        "pulang",
+        "huí jiā"
+      ],
+      [
+        "时间",
+        "waktu",
+        "shíjiān"
+      ],
+      [
+        "几点",
+        "pukul berapa",
+        "jǐ diǎn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa menit lagi sebelum kelas dimulai dalam rekaman waktu?",
+        "options": [
+          "60 menit",
+          "15 menit",
+          "30 menit"
+        ],
+        "key": "30 menit",
+        "why": "Dari 八点半 sampai 九点 selisihnya setengah jam."
+      },
+      {
+        "prompt": "Pilih cara mengucapkan pukul 02.30.",
+        "options": [
+          "半点两",
+          "十二点",
+          "两点半"
+        ],
+        "key": "两点半",
+        "why": "两点 berarti pukul dua dan 半 menambahkan setengah jam."
+      },
+      {
+        "prompt": "Apa arti “现在” dalam topik ini?",
+        "options": [
+          "pulang",
+          "sekarang",
+          "mulai kelas"
+        ],
+        "key": "sekarang",
+        "why": "Dalam konteks jam dan jadwal kelas, “现在” (xiànzài) berarti sekarang."
+      },
+      {
+        "prompt": "Kapan narator berangkat ke sekolah?",
+        "options": [
+          "07.00",
+          "08.10",
+          "08.30"
+        ],
+        "key": "08.10",
+        "why": "八点十分 berarti pukul delapan lewat sepuluh menit."
+      },
+      {
+        "prompt": "Jam berapa narator pulang?",
+        "options": [
+          "16.00",
+          "06.00",
+          "04.00"
+        ],
+        "key": "16.00",
+        "why": "下午 menunjukkan sore, jadi 四点 adalah pukul 16.00."
+      }
+    ],
+    "review": {
+      "prompt": "Bagaimana membaca pukul 07.05?",
+      "options": [
+        "七点五十分",
+        "七点零五分",
+        "五点七分"
+      ],
+      "key": "七点零五分",
+      "why": "零 mengisi puluhan menit untuk 05. 五十分 berarti 50 menit."
+    },
+    "finalCheck": {
+      "prompt": "Pilih susunan netral untuk “Saya sarapan pukul tujuh”.",
+      "options": [
+        "七点我早饭吃。",
+        "我七点吃早饭。",
+        "我吃七点早饭。"
+      ],
+      "key": "我七点吃早饭。",
+      "why": "Waktu mendahului tindakan 吃早饭 dan objek mengikuti kata kerja."
+    },
+    "pinyin": {
+      "text": "xiànzài jǐ diǎn？ bā diǎn bàn。 wǒmen jiǔ diǎn shàngkè。",
+      "reading": "wǒ zǎoshang liù diǎn qǐchuáng， qī diǎn chī zǎofàn。 bā diǎn shí fēn wǒ qù xuéxiào， xiàwǔ sì diǎn huí jiā。",
+      "dictation": "xiànzài qī diǎn bàn。",
+      "example": "wǒmen xiàwǔ liǎng diǎn shàngkè。",
+      "fixed": "wǒ zǎoshang bā diǎn qù xuéxiào。",
+      "model": "wǒ zǎoshang liù diǎn qǐchuáng， qī diǎn bàn chī zǎofàn， xiàwǔ wǔ diǎn huí jiā。"
+    }
+  },
+  {
+    "title": "Aktivitas sehari-hari",
+    "goal": "Mengatakan kebiasaan, tempat kerja, dan cara berangkat.",
+    "rule": "每天、在 dan 不",
+    "note": "Gunakan subjek + waktu + 在 + tempat + kegiatan. 在医院工作 berarti bekerja di rumah sakit. 每天 menunjukkan kebiasaan. Letakkan 不 sebelum kata kerja untuk menyangkal kebiasaan atau rencana. Untuk menanyakan cara, tempatkan 怎么 sebelum tindakan.",
+    "example": "我每天在家看书。",
+    "exampleMeaning": "Setiap hari saya membaca buku di rumah.",
+    "wrong": "我每天工作在医院。",
+    "fixed": "我每天在医院工作。",
+    "tip": "Dalam kalimat ini tempat kegiatan 在医院 mendahului 工作.",
+    "task": "Jelaskan rutinitas hari kerja dan satu hal yang tidak dilakukan pada Minggu.",
+    "model": "我每天坐车去医院。星期天我不上班。我在家看电视。",
+    "text": "你每天怎么去上班？我坐公共汽车去上班。",
+    "meaning": "Bagaimana kamu pergi bekerja setiap hari? Saya naik bus ke tempat kerja.",
+    "dictation": "我每天看书。",
+    "reading": "爸爸在医院工作。他早上七点出门，晚上六点回家。星期天他不上班，在家看电视。",
+    "translation": "Ayah bekerja di rumah sakit. Ia keluar pukul tujuh pagi dan pulang pukul enam sore. Hari Minggu ia tidak bekerja dan menonton TV di rumah.",
+    "id": "zh-hsk1-7",
+    "vocab": [
+      [
+        "每天",
+        "setiap hari",
+        "měitiān"
+      ],
+      [
+        "怎么",
+        "bagaimana caranya",
+        "zěnme"
+      ],
+      [
+        "上班",
+        "masuk kerja",
+        "shàngbān"
+      ],
+      [
+        "下班",
+        "selesai bekerja",
+        "xiàbān"
+      ],
+      [
+        "工作",
+        "bekerja",
+        "gōngzuò"
+      ],
+      [
+        "医院",
+        "rumah sakit",
+        "yīyuàn"
+      ],
+      [
+        "医生",
+        "dokter",
+        "yīshēng"
+      ],
+      [
+        "出门",
+        "keluar rumah",
+        "chūmén"
+      ],
+      [
+        "坐",
+        "naik kendaraan",
+        "zuò"
+      ],
+      [
+        "公共汽车",
+        "bus",
+        "gōnggòng qìchē"
+      ],
+      [
+        "看",
+        "melihat atau menonton",
+        "kàn"
+      ],
+      [
+        "书",
+        "buku",
+        "shū"
+      ],
+      [
+        "电视",
+        "televisi",
+        "diànshì"
+      ],
+      [
+        "在家",
+        "di rumah",
+        "zài jiā"
+      ],
+      [
+        "不",
+        "tidak",
+        "bù"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana pembicara berangkat kerja setiap hari?",
+        "options": [
+          "Berjalan kaki",
+          "Naik bus",
+          "Naik pesawat"
+        ],
+        "key": "Naik bus",
+        "why": "坐公共汽车 berarti naik bus."
+      },
+      {
+        "prompt": "Letakkan unsur lokasi yang benar. 我每天___工作。",
+        "options": [
+          "在医院",
+          "医院在",
+          "在工作医院"
+        ],
+        "key": "在医院",
+        "why": "在 dan tempat membentuk keterangan lokasi sebelum kata kerja."
+      },
+      {
+        "prompt": "Apa arti “每天” dalam topik ini?",
+        "options": [
+          "masuk kerja",
+          "setiap hari",
+          "buku"
+        ],
+        "key": "setiap hari",
+        "why": "Dalam konteks aktivitas sehari-hari, “每天” (měitiān) berarti setiap hari."
+      },
+      {
+        "prompt": "Di mana ayah bekerja?",
+        "options": [
+          "学校",
+          "商店",
+          "医院"
+        ],
+        "key": "医院",
+        "why": "在医院工作 berarti bekerja di rumah sakit."
+      },
+      {
+        "prompt": "Apa kegiatan ayah pada Minggu?",
+        "options": [
+          "Menonton televisi di rumah",
+          "Mengajar di sekolah",
+          "Membeli tiket"
+        ],
+        "key": "Menonton televisi di rumah",
+        "why": "星期天他不上班，在家看电视 menunjukkan kegiatan hari libur."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih arti 爸爸每天七点出门。",
+      "options": [
+        "Ayah tidak bekerja",
+        "Ayah keluar rumah setiap pukul tujuh",
+        "Ayah pulang pukul tujuh"
+      ],
+      "key": "Ayah keluar rumah setiap pukul tujuh",
+      "why": "每天 menunjukkan kebiasaan dan 出门 berarti keluar rumah."
+    },
+    "finalCheck": {
+      "prompt": "Apa arti 星期天我不上班？",
+      "options": [
+        "Minggu saya tidak masuk kerja",
+        "Minggu saya tidak pulang",
+        "Senin saya bekerja"
+      ],
+      "key": "Minggu saya tidak masuk kerja",
+      "why": "不 menyangkal 上班 dan 星期天 berarti Minggu."
+    },
+    "pinyin": {
+      "text": "nǐ měitiān zěnme qù shàngbān？ wǒ zuò gōnggòng qìchē qù shàngbān。",
+      "reading": "bàba zài yīyuàn gōngzuò。 tā zǎoshang qī diǎn chūmén， wǎnshang liù diǎn huí jiā。 xīngqītiān tā bú shàngbān， zài jiā kàn diànshì。",
+      "dictation": "wǒ měitiān kàn shū。",
+      "example": "wǒ měitiān zài jiā kàn shū。",
+      "fixed": "wǒ měitiān zài yīyuàn gōngzuò。",
+      "model": "wǒ měitiān zuò chē qù yīyuàn。 xīngqītiān wǒ bú shàngbān。 wǒ zài jiā kàn diànshì。"
+    }
+  },
+  {
+    "title": "Belajar bahasa Mandarin",
+    "goal": "Menyampaikan kemampuan berbahasa dan apa yang sedang dipelajari.",
+    "rule": "会 dan 不会",
+    "note": "会 sebelum kata kerja menyatakan keterampilan yang dipelajari. 不会 berarti tidak bisa. 说汉语 berarti berbicara Mandarin, 写汉字 berarti menulis aksara Han. 一点儿 setelah 说 menunjukkan sedikit. 也 mendahului 会 untuk menyatakan juga bisa.",
+    "example": "我也会写汉字。",
+    "exampleMeaning": "Saya juga bisa menulis Hanzi.",
+    "wrong": "我会不说汉语。",
+    "fixed": "我不会说汉语。",
+    "tip": "Untuk menyangkal kemampuan, letakkan 不 sebelum 会. Pengucapannya bú huì.",
+    "task": "Tulis satu kemampuan yang dikuasai, satu yang belum, dan tanyakan kemampuan teman.",
+    "model": "我会说一点儿汉语。我不会写汉字。你会写吗？",
+    "text": "你会说汉语吗？我会说一点儿。你会写汉字吗？我不会。",
+    "meaning": "Bisakah kamu berbicara bahasa Mandarin? Saya bisa sedikit. Bisakah kamu menulis Hanzi? Belum bisa.",
+    "dictation": "我会说汉语。",
+    "reading": "李老师教我们汉语。上午我们听老师说话，下午读书、写字。我的朋友小王也学汉语。",
+    "translation": "Guru Li mengajar kami bahasa Mandarin. Pagi kami mendengarkan guru berbicara, sore membaca dan menulis. Teman saya Xiaowang juga belajar bahasa Mandarin.",
+    "id": "zh-hsk1-8",
+    "vocab": [
+      [
+        "汉语",
+        "bahasa Mandarin",
+        "Hànyǔ"
+      ],
+      [
+        "汉字",
+        "aksara Han",
+        "Hànzì"
+      ],
+      [
+        "会",
+        "bisa karena belajar",
+        "huì"
+      ],
+      [
+        "说",
+        "berbicara",
+        "shuō"
+      ],
+      [
+        "听",
+        "mendengarkan",
+        "tīng"
+      ],
+      [
+        "读",
+        "membaca",
+        "dú"
+      ],
+      [
+        "写",
+        "menulis",
+        "xiě"
+      ],
+      [
+        "学",
+        "belajar",
+        "xué"
+      ],
+      [
+        "教",
+        "mengajar",
+        "jiāo"
+      ],
+      [
+        "一点儿",
+        "sedikit",
+        "yìdiǎnr"
+      ],
+      [
+        "说话",
+        "berbicara atau mengobrol",
+        "shuōhuà"
+      ],
+      [
+        "学校",
+        "sekolah",
+        "xuéxiào"
+      ],
+      [
+        "字",
+        "aksara",
+        "zì"
+      ],
+      [
+        "也",
+        "juga",
+        "yě"
+      ],
+      [
+        "同学",
+        "teman sekelas",
+        "tóngxué"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kemampuan apa yang belum dikuasai orang yang menjawab dalam rekaman?",
+        "options": [
+          "Menulis Hanzi",
+          "Berbicara sedikit Mandarin",
+          "Bertanya tentang Hanzi"
+        ],
+        "key": "Menulis Hanzi",
+        "why": "Jawaban 我不会 mengacu pada pertanyaan 你会写汉字吗."
+      },
+      {
+        "prompt": "Pilih kalimat “Saya juga bisa bahasa Mandarin secara lisan”.",
+        "options": [
+          "我也不会说汉语。",
+          "我会也说汉语。",
+          "我也会说汉语。"
+        ],
+        "key": "我也会说汉语。",
+        "why": "也 mendahului 会 dan 说 menyatakan berbicara."
+      },
+      {
+        "prompt": "Apa arti “汉语” dalam topik ini?",
+        "options": [
+          "aksara Han",
+          "bahasa Mandarin",
+          "menulis"
+        ],
+        "key": "bahasa Mandarin",
+        "why": "Dalam konteks belajar bahasa mandarin, “汉语” (Hànyǔ) berarti bahasa Mandarin."
+      },
+      {
+        "prompt": "Siapa yang mengajar bahasa Mandarin dalam bacaan?",
+        "options": [
+          "安娜",
+          "小王",
+          "李老师"
+        ],
+        "key": "李老师",
+        "why": "李老师教我们汉语 menyebut Guru Li sebagai pengajar."
+      },
+      {
+        "prompt": "Apa yang dilakukan para siswa setelah tengah hari?",
+        "options": [
+          "Membaca dan menulis",
+          "Menonton TV",
+          "Naik kereta"
+        ],
+        "key": "Membaca dan menulis",
+        "why": "下午读书、写字 menjelaskan kegiatan setelah tengah hari."
+      }
+    ],
+    "review": {
+      "prompt": "Lengkapi 我会说汉语，他___会说。 (juga)",
+      "options": [
+        "没",
+        "也",
+        "吗"
+      ],
+      "key": "也",
+      "why": "也 ditempatkan sebelum 会."
+    },
+    "finalCheck": {
+      "prompt": "Bagaimana menyangkal kemampuan menulis?",
+      "options": [
+        "我不会写字。",
+        "我不字写会。",
+        "我会写字吗？"
+      ],
+      "key": "我不会写字。",
+      "why": "Letakkan 不 sebelum 会 lalu kata kerja 写."
+    },
+    "pinyin": {
+      "text": "nǐ huì shuō Hànyǔ ma？ wǒ huì shuō yìdiǎnr。 nǐ huì xiě Hànzì ma？ wǒ bú huì。",
+      "reading": "Lǐ lǎoshī jiāo wǒmen Hànyǔ。 shàngwǔ wǒmen tīng lǎoshī shuōhuà， xiàwǔ dú shū、 xiě zì。 wǒ de péngyou Xiǎo Wáng yě xué Hànyǔ。",
+      "dictation": "wǒ huì shuō Hànyǔ。",
+      "example": "wǒ yě huì xiě Hànzì。",
+      "fixed": "wǒ bú huì shuō Hànyǔ。",
+      "model": "wǒ huì shuō yìdiǎnr Hànyǔ。 wǒ bú huì xiě Hànzì。 nǐ huì xiě ma？"
+    }
+  },
+  {
+    "title": "Makanan dan minuman",
+    "goal": "Mengungkapkan keinginan dan kesukaan.",
+    "rule": "想 dan 喜欢",
+    "note": "想 + kata kerja menyatakan ingin melakukan sesuatu. 喜欢 + benda atau kegiatan menyatakan kesukaan. Untuk bertanya, ganti objek dengan 什么 dan pertahankan posisinya sesudah kata kerja. 不想 menyatakan tidak ingin, sedangkan 不喜欢 berarti tidak suka.",
+    "example": "你喜欢喝什么？",
+    "exampleMeaning": "Kamu suka minum apa?",
+    "wrong": "我想茶。",
+    "fixed": "我想喝茶。",
+    "tip": "Untuk menyatakan tindakan yang diinginkan gunakan 想喝茶. Untuk langsung memesan teh, gunakan 我要茶.",
+    "task": "Tuliskan minuman yang disukai serta menu sarapan yang kamu inginkan.",
+    "model": "我喜欢喝牛奶。早上我想吃鸡蛋，不想喝咖啡。",
+    "text": "你想喝什么？我想喝茶，不想喝咖啡。",
+    "meaning": "Kamu ingin minum apa? Saya ingin minum teh, tidak ingin kopi.",
+    "dictation": "我想喝水。",
+    "reading": "早上我喝牛奶，吃一个鸡蛋。中午我吃米饭和菜。晚上我喜欢喝热茶。",
+    "translation": "Pagi saya minum susu dan makan satu telur. Siang saya makan nasi dan lauk. Malam saya suka minum teh panas.",
+    "id": "zh-hsk1-9",
+    "vocab": [
+      [
+        "想",
+        "ingin",
+        "xiǎng"
+      ],
+      [
+        "喝",
+        "minum",
+        "hē"
+      ],
+      [
+        "吃",
+        "makan",
+        "chī"
+      ],
+      [
+        "水",
+        "air",
+        "shuǐ"
+      ],
+      [
+        "茶",
+        "teh",
+        "chá"
+      ],
+      [
+        "咖啡",
+        "kopi",
+        "kāfēi"
+      ],
+      [
+        "牛奶",
+        "susu sapi",
+        "niúnǎi"
+      ],
+      [
+        "鸡蛋",
+        "telur ayam",
+        "jīdàn"
+      ],
+      [
+        "米饭",
+        "nasi",
+        "mǐfàn"
+      ],
+      [
+        "菜",
+        "masakan atau lauk",
+        "cài"
+      ],
+      [
+        "喜欢",
+        "suka",
+        "xǐhuan"
+      ],
+      [
+        "热",
+        "panas",
+        "rè"
+      ],
+      [
+        "冷",
+        "dingin",
+        "lěng"
+      ],
+      [
+        "吃饭",
+        "makan bersama atau makan",
+        "chīfàn"
+      ],
+      [
+        "水果",
+        "buah",
+        "shuǐguǒ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Minuman mana yang diinginkan pembicara dalam rekaman minuman?",
+        "options": [
+          "牛奶",
+          "茶",
+          "咖啡"
+        ],
+        "key": "茶",
+        "why": "我想喝茶 menyatakan ingin teh dan 不想喝咖啡 menolak kopi."
+      },
+      {
+        "prompt": "Lengkapi 我想___牛奶 untuk menyatakan ingin minum susu.",
+        "options": [
+          "喝",
+          "吃",
+          "买了"
+        ],
+        "key": "喝",
+        "why": "喝 berarti minum. Susunan 想喝 menyatakan keinginan minum."
+      },
+      {
+        "prompt": "Apa arti “想” dalam topik ini?",
+        "options": [
+          "ingin",
+          "panas",
+          "air"
+        ],
+        "key": "ingin",
+        "why": "Dalam konteks makanan dan minuman, “想” (xiǎng) berarti ingin."
+      },
+      {
+        "prompt": "Apa yang dimakan saat sarapan dalam bacaan?",
+        "options": [
+          "Satu telur",
+          "Dua apel",
+          "Semangkuk mi"
+        ],
+        "key": "Satu telur",
+        "why": "吃一个鸡蛋 berarti makan satu telur."
+      },
+      {
+        "prompt": "Minuman apa yang disukai pada malam hari?",
+        "options": [
+          "Teh panas",
+          "Air dingin",
+          "Susu dingin"
+        ],
+        "key": "Teh panas",
+        "why": "晚上我喜欢喝热茶 menyebut waktu dan jenis minuman."
+      }
+    ],
+    "review": {
+      "prompt": "Apa makna 我不想喝咖啡？",
+      "options": [
+        "Saya tidak pernah membeli kopi",
+        "Saya hanya minum susu",
+        "Saya tidak ingin minum kopi"
+      ],
+      "key": "Saya tidak ingin minum kopi",
+      "why": "不想 menyangkal keinginan, bukan kebiasaan sepanjang waktu."
+    },
+    "finalCheck": {
+      "prompt": "Bagaimana menanyakan apa yang ingin dimakan seseorang?",
+      "options": [
+        "你吃什么吗？",
+        "什么你吃想？",
+        "你想吃什么？"
+      ],
+      "key": "你想吃什么？",
+      "why": "什么 menggantikan objek sesudah 吃 tanpa menambahkan 吗."
+    },
+    "pinyin": {
+      "text": "nǐ xiǎng hē shénme？ wǒ xiǎng hē chá， bù xiǎng hē kāfēi。",
+      "reading": "zǎoshang wǒ hē niúnǎi， chī yí ge jīdàn。 zhōngwǔ wǒ chī mǐfàn hé cài。 wǎnshang wǒ xǐhuan hē rè chá。",
+      "dictation": "wǒ xiǎng hē shuǐ。",
+      "example": "nǐ xǐhuan hē shénme？",
+      "fixed": "wǒ xiǎng hē chá。",
+      "model": "wǒ xǐhuan hē niúnǎi。 zǎoshang wǒ xiǎng chī jīdàn， bù xiǎng hē kāfēi。"
+    }
+  },
+  {
+    "title": "Harga dan transaksi",
+    "goal": "Menanyakan harga dan menghitung total belanja.",
+    "rule": "多少钱 dan 块钱",
+    "note": "Letakkan 多少钱 setelah barang yang harganya ditanya. 块 adalah sebutan lisan untuk yuan. Setelah harga, 钱 boleh dihilangkan bila konteks jelas. 那个呢 menanyakan hal yang sama tentang barang lain. Perhatikan beda nada mǎi berarti membeli dan mài berarti menjual.",
+    "example": "请问，这个苹果多少钱？",
+    "exampleMeaning": "Permisi, berapa harga apel ini?",
+    "wrong": "这个多少钱吗？",
+    "fixed": "这个多少钱？",
+    "tip": "多少 sudah menjadikan kalimat sebagai pertanyaan informasi. Tidak perlu 吗.",
+    "task": "Buat percakapan yang membandingkan harga dua cangkir.",
+    "model": "这个杯子多少钱？十块钱。那个呢？那个十二块。",
+    "text": "请问，这个杯子多少钱？十五块。那个呢？那个二十块。",
+    "meaning": "Permisi, berapa harga cangkir ini? Lima belas yuan. Kalau yang itu? Dua puluh yuan.",
+    "dictation": "这个多少钱？",
+    "reading": "商店里有苹果和香蕉。一个苹果三块钱，一根香蕉两块钱。我买两个苹果和一根香蕉。",
+    "translation": "Di toko ada apel dan pisang. Satu apel tiga yuan, satu pisang dua yuan. Saya membeli dua apel dan satu pisang.",
+    "id": "zh-hsk1-10",
+    "vocab": [
+      [
+        "多少钱",
+        "berapa harganya",
+        "duōshao qián"
+      ],
+      [
+        "多少",
+        "berapa banyak",
+        "duōshao"
+      ],
+      [
+        "钱",
+        "uang",
+        "qián"
+      ],
+      [
+        "块",
+        "yuan (lisan)",
+        "kuài"
+      ],
+      [
+        "元",
+        "yuan",
+        "yuán"
+      ],
+      [
+        "这个",
+        "yang ini",
+        "zhège"
+      ],
+      [
+        "那个",
+        "yang itu",
+        "nàge"
+      ],
+      [
+        "杯子",
+        "cangkir",
+        "bēizi"
+      ],
+      [
+        "商店",
+        "toko",
+        "shāngdiàn"
+      ],
+      [
+        "苹果",
+        "apel",
+        "píngguǒ"
+      ],
+      [
+        "香蕉",
+        "pisang",
+        "xiāngjiāo"
+      ],
+      [
+        "买",
+        "membeli",
+        "mǎi"
+      ],
+      [
+        "卖",
+        "menjual",
+        "mài"
+      ],
+      [
+        "请问",
+        "permisi untuk bertanya",
+        "qǐngwèn"
+      ],
+      [
+        "呢",
+        "partikel pertanyaan balik",
+        "ne"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa selisih harga kedua cangkir dalam audio?",
+        "options": [
+          "5 yuan",
+          "35 yuan",
+          "15 yuan"
+        ],
+        "key": "5 yuan",
+        "why": "Cangkir pertama 十五块 dan kedua 二十块. Selisihnya lima."
+      },
+      {
+        "prompt": "Hanzi apa yang berarti membeli dengan nada ketiga mǎi?",
+        "options": [
+          "吗",
+          "卖",
+          "买"
+        ],
+        "key": "买",
+        "why": "买 dibaca mǎi dan berarti membeli. 卖 dibaca mài dan berarti menjual."
+      },
+      {
+        "prompt": "Apa arti “多少钱” dalam topik ini?",
+        "options": [
+          "toko",
+          "berapa harganya",
+          "partikel pertanyaan balik"
+        ],
+        "key": "berapa harganya",
+        "why": "Dalam konteks harga dan transaksi, “多少钱” (duōshao qián) berarti berapa harganya."
+      },
+      {
+        "prompt": "Berapa harga satu pisang dalam bacaan?",
+        "options": [
+          "1 yuan",
+          "3 yuan",
+          "2 yuan"
+        ],
+        "key": "2 yuan",
+        "why": "一根香蕉两块钱 menyatakan satu pisang seharga dua yuan."
+      },
+      {
+        "prompt": "Berapa total harga pembelian narator?",
+        "options": [
+          "8 yuan",
+          "5 yuan",
+          "10 yuan"
+        ],
+        "key": "8 yuan",
+        "why": "Dua apel seharga enam yuan ditambah satu pisang dua yuan."
+      }
+    ],
+    "review": {
+      "prompt": "Harga satu apel empat yuan. Bagaimana menyebut harga dua apel?",
+      "options": [
+        "八块钱",
+        "两块钱",
+        "六块钱"
+      ],
+      "key": "八块钱",
+      "why": "Dua kali empat sama dengan delapan. 八 berarti delapan."
+    },
+    "finalCheck": {
+      "prompt": "Apa fungsi 那个呢 setelah menanyakan harga?",
+      "options": [
+        "Meminta pembayaran",
+        "Menolak semua barang",
+        "Menanyakan harga barang yang lain"
+      ],
+      "key": "Menanyakan harga barang yang lain",
+      "why": "呢 membawa kembali topik harga tanpa mengulang pertanyaan lengkap."
+    },
+    "pinyin": {
+      "text": "qǐngwèn， zhège bēizi duōshao qián？ shí wǔ kuài。 nàge ne？ nàge èr shí kuài。",
+      "reading": "shāngdiàn lǐ yǒu píngguǒ hé xiāngjiāo。 yí ge píngguǒ sān kuài qián， yì gēn xiāngjiāo liǎng kuài qián。 wǒ mǎi liǎng ge píngguǒ hé yì gēn xiāngjiāo。",
+      "dictation": "zhège duōshao qián？",
+      "example": "qǐngwèn， zhège píngguǒ duōshao qián？",
+      "fixed": "zhège duōshao qián？",
+      "model": "zhège bēizi duōshao qián？ shí kuài qián。 nàge ne？ nàge shí èr kuài。"
+    }
+  },
+  {
+    "title": "Bilangan dan kata penggolong",
+    "goal": "Memilih penggolong sesuai benda yang dihitung.",
+    "rule": "Angka + penggolong + benda",
+    "note": "Gunakan 本 untuk buku, 支 untuk pena, 张 untuk lembaran dan meja, 把 untuk kursi, serta 个 untuk banyak benda umum. Untuk bertanya jumlah, ganti angka dengan 几 dan pertahankan penggolong. 只 dan 支 sama-sama dibaca zhī dalam konteks ini tetapi berbeda pemakaian.",
+    "example": "你有几支笔？",
+    "exampleMeaning": "Kamu punya berapa pena?",
+    "wrong": "我要三书。",
+    "fixed": "我要三本书。",
+    "tip": "Bilangan 三 membutuhkan penggolong 本 sebelum 书 pada pola ini.",
+    "task": "Tuliskan daftar belanja tiga jenis alat belajar dengan penggolong yang sesuai.",
+    "model": "我要两本书、三支笔和五张纸。",
+    "text": "你要几本书？我要两本汉语书，还要三支笔。",
+    "meaning": "Kamu mau berapa buku? Saya mau dua buku Mandarin dan juga tiga pena.",
+    "dictation": "我要两本书。",
+    "reading": "桌子上有一本书、两张纸和三个杯子。书是老师的，纸和杯子都是我的。",
+    "translation": "Di atas meja ada satu buku, dua lembar kertas, dan tiga cangkir. Buku itu milik guru. Kertas dan cangkir semuanya milik saya.",
+    "id": "zh-hsk1-11",
+    "vocab": [
+      [
+        "本",
+        "penggolong buku",
+        "běn"
+      ],
+      [
+        "个",
+        "penggolong umum",
+        "gè"
+      ],
+      [
+        "张",
+        "penggolong lembaran",
+        "zhāng"
+      ],
+      [
+        "支",
+        "penggolong pena",
+        "zhī"
+      ],
+      [
+        "只",
+        "penggolong hewan",
+        "zhī"
+      ],
+      [
+        "件",
+        "penggolong pakaian",
+        "jiàn"
+      ],
+      [
+        "根",
+        "penggolong benda panjang",
+        "gēn"
+      ],
+      [
+        "把",
+        "penggolong kursi",
+        "bǎ"
+      ],
+      [
+        "笔",
+        "pena",
+        "bǐ"
+      ],
+      [
+        "纸",
+        "kertas",
+        "zhǐ"
+      ],
+      [
+        "桌子",
+        "meja",
+        "zhuōzi"
+      ],
+      [
+        "上",
+        "di atas",
+        "shàng"
+      ],
+      [
+        "要",
+        "mau",
+        "yào"
+      ],
+      [
+        "还",
+        "juga atau masih",
+        "hái"
+      ],
+      [
+        "汉语书",
+        "buku Mandarin",
+        "Hànyǔ shū"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa pena yang diminta dalam audio alat belajar?",
+        "options": [
+          "一支",
+          "两支",
+          "三支"
+        ],
+        "key": "三支",
+        "why": "还要三支笔 menambahkan tiga pena setelah pesanan buku."
+      },
+      {
+        "prompt": "Pilih penggolong untuk 两___纸.",
+        "options": [
+          "只",
+          "本",
+          "张"
+        ],
+        "key": "张",
+        "why": "张 dipakai untuk lembaran seperti kertas."
+      },
+      {
+        "prompt": "Apa arti “本” dalam topik ini?",
+        "options": [
+          "kertas",
+          "penggolong umum",
+          "penggolong buku"
+        ],
+        "key": "penggolong buku",
+        "why": "Dalam konteks bilangan dan kata penggolong, “本” (běn) berarti penggolong buku."
+      },
+      {
+        "prompt": "Siapa pemilik buku di atas meja?",
+        "options": [
+          "Dokter",
+          "Narator",
+          "Guru"
+        ],
+        "key": "Guru",
+        "why": "书是老师的 berarti buku milik guru. 的 menggantikan benda yang sudah jelas."
+      },
+      {
+        "prompt": "Benda apa saja milik narator dalam bacaan meja?",
+        "options": [
+          "Buku dan cangkir",
+          "Kertas dan cangkir",
+          "Buku dan pena"
+        ],
+        "key": "Kertas dan cangkir",
+        "why": "纸和杯子都是我的 menyatakan keduanya milik saya."
+      }
+    ],
+    "review": {
+      "prompt": "Penggolong yang cocok untuk tiga ekor anjing adalah …",
+      "options": [
+        "张",
+        "本",
+        "只"
+      ],
+      "key": "只",
+      "why": "三只狗 menggunakan 只 untuk menghitung hewan."
+    },
+    "finalCheck": {
+      "prompt": "Manakah bentuk yang benar untuk tiga pena?",
+      "options": [
+        "三杯笔",
+        "三本笔",
+        "三支笔"
+      ],
+      "key": "三支笔",
+      "why": "支 adalah penggolong benda seperti pena."
+    },
+    "pinyin": {
+      "text": "nǐ yào jǐ běn shū？ wǒ yào liǎng běn Hànyǔ shū， hái yào sān zhī bǐ。",
+      "reading": "zhuōzi shàng yǒu yì běn shū、 liǎng zhāng zhǐ hé sān ge bēizi。 shū shì lǎoshī de， zhǐ hé bēizi dōu shì wǒ de。",
+      "dictation": "wǒ yào liǎng běn shū。",
+      "example": "nǐ yǒu jǐ zhī bǐ？",
+      "fixed": "wǒ yào sān běn shū。",
+      "model": "wǒ yào liǎng běn shū、 sān zhī bǐ hé wǔ zhāng zhǐ。"
+    }
+  },
+  {
+    "title": "Memesan di restoran",
+    "goal": "Menyampaikan pesanan secara sopan dan memahami tanggapan.",
+    "rule": "请给我 dan satuan porsi",
+    "note": "请给我 berarti tolong berikan kepada saya. Ikuti dengan jumlah, satuan porsi, dan benda. 一杯水 berarti segelas air dan 一碗米饭 berarti semangkuk nasi. 杯 menyatakan takaran sedangkan 杯子 berarti benda berupa cangkir. 一下 membuat permintaan menunggu terdengar ringan.",
+    "example": "请给我一碗米饭。",
+    "exampleMeaning": "Tolong beri saya semangkuk nasi.",
+    "wrong": "请给一杯我茶。",
+    "fixed": "请给我一杯茶。",
+    "tip": "Penerima 我 langsung mengikuti 给, lalu benda yang diminta.",
+    "task": "Pesan makanan dan minuman lalu tulis jawaban pelayan.",
+    "model": "服务员，请给我一碗面条和一杯茶。好的，请等一下。",
+    "text": "服务员，请给我一碗面条和一杯水。好的，请等一下。",
+    "meaning": "Pelayan, tolong beri saya semangkuk mi dan segelas air. Baik, mohon tunggu sebentar.",
+    "dictation": "请给我一杯茶。",
+    "reading": "我和妈妈在饭店吃午饭。妈妈要一碗米饭和鱼，我要饺子。我们都喝茶。这里的菜很好吃。",
+    "translation": "Saya dan ibu makan siang di restoran. Ibu memesan semangkuk nasi dan ikan, saya memesan pangsit. Kami berdua minum teh. Masakan di sini enak.",
+    "id": "zh-hsk1-12",
+    "vocab": [
+      [
+        "服务员",
+        "pelayan",
+        "fúwùyuán"
+      ],
+      [
+        "请",
+        "silakan atau tolong",
+        "qǐng"
+      ],
+      [
+        "给",
+        "memberi",
+        "gěi"
+      ],
+      [
+        "碗",
+        "mangkuk",
+        "wǎn"
+      ],
+      [
+        "杯",
+        "gelas (takaran)",
+        "bēi"
+      ],
+      [
+        "面条",
+        "mi",
+        "miàntiáo"
+      ],
+      [
+        "饭店",
+        "restoran",
+        "fàndiàn"
+      ],
+      [
+        "午饭",
+        "makan siang",
+        "wǔfàn"
+      ],
+      [
+        "晚饭",
+        "makan malam",
+        "wǎnfàn"
+      ],
+      [
+        "鱼",
+        "ikan",
+        "yú"
+      ],
+      [
+        "饺子",
+        "pangsit",
+        "jiǎozi"
+      ],
+      [
+        "好吃",
+        "enak",
+        "hǎochī"
+      ],
+      [
+        "等一下",
+        "tunggu sebentar",
+        "děng yíxià"
+      ],
+      [
+        "这里",
+        "di sini",
+        "zhèlǐ"
+      ],
+      [
+        "好的",
+        "baiklah",
+        "hǎo de"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang dipesan bersama semangkuk mi dalam rekaman?",
+        "options": [
+          "Segelas air",
+          "Secangkir kopi",
+          "Semangkuk nasi"
+        ],
+        "key": "Segelas air",
+        "why": "一杯水 berarti satu gelas air."
+      },
+      {
+        "prompt": "Manakah permintaan sopan untuk secangkir teh?",
+        "options": [
+          "请给我一杯茶。",
+          "我给请茶一杯。",
+          "请我给茶杯。"
+        ],
+        "key": "请给我一杯茶。",
+        "why": "请给我 diikuti jumlah, penggolong, lalu minuman."
+      },
+      {
+        "prompt": "Apa arti “服务员” dalam topik ini?",
+        "options": [
+          "restoran",
+          "pelayan",
+          "memberi"
+        ],
+        "key": "pelayan",
+        "why": "Dalam konteks memesan di restoran, “服务员” (fúwùyuán) berarti pelayan."
+      },
+      {
+        "prompt": "Apa yang dipesan ibu di restoran?",
+        "options": [
+          "Mi dan telur",
+          "Nasi dan ikan",
+          "Pangsit dan roti"
+        ],
+        "key": "Nasi dan ikan",
+        "why": "妈妈要一碗米饭和鱼 menyebut pesanan ibu."
+      },
+      {
+        "prompt": "Apa minuman yang dipesan kedua orang dalam bacaan?",
+        "options": [
+          "Teh",
+          "Kopi",
+          "Susu"
+        ],
+        "key": "Teh",
+        "why": "我们都喝茶 berarti kami semua minum teh."
+      }
+    ],
+    "review": {
+      "prompt": "Bagaimana meminta dua mangkuk mi?",
+      "options": [
+        "请给我两杯水。",
+        "请给我两碗面条。",
+        "我要两本书。"
+      ],
+      "key": "请给我两碗面条。",
+      "why": "碗 adalah satuan mangkuk dan 面条 berarti mi."
+    },
+    "finalCheck": {
+      "prompt": "Apa arti 请等一下？",
+      "options": [
+        "Mohon tunggu sebentar",
+        "Tolong beri air",
+        "Silakan pulang"
+      ],
+      "key": "Mohon tunggu sebentar",
+      "why": "等 berarti menunggu dan 一下 menandai durasi singkat."
+    },
+    "pinyin": {
+      "text": "fúwùyuán， qǐng gěi wǒ yì wǎn miàntiáo hé yì bēi shuǐ。 hǎo de， qǐng děng yíxià。",
+      "reading": "wǒ hé māma zài fàndiàn chī wǔfàn。 māma yào yì wǎn mǐfàn hé yú， wǒ yào jiǎozi。 wǒmen dōu hē chá。 zhèlǐ de cài hěn hǎochī。",
+      "dictation": "qǐng gěi wǒ yì bēi chá。",
+      "example": "qǐng gěi wǒ yì wǎn mǐfàn。",
+      "fixed": "qǐng gěi wǒ yì bēi chá。",
+      "model": "fúwùyuán， qǐng gěi wǒ yì wǎn miàntiáo hé yì bēi chá。 hǎo de， qǐng děng yíxià。"
+    }
+  },
+  {
+    "title": "Letak benda di kamar",
+    "goal": "Menanyakan posisi benda dan menjelaskan isi ruangan.",
+    "rule": "Benda + 在 + lokasi dan lokasi + 有 + benda",
+    "note": "Gunakan 在 bila bendanya sudah diketahui dan kamu mencari lokasinya. Sebaliknya, gunakan 有 untuk memperkenalkan benda yang ada di suatu lokasi. Penunjuk posisi biasanya mengikuti acuan, seperti 桌子上 dan 椅子下面. 哪儿 dan 哪里 sama-sama berarti di mana.",
+    "example": "桌子上有一本书。",
+    "exampleMeaning": "Ada sebuah buku di atas meja.",
+    "wrong": "我的手机在上桌子。",
+    "fixed": "我的手机在桌子上。",
+    "tip": "Letakkan 上 sesudah benda acuan 桌子 untuk menyatakan posisinya.",
+    "task": "Tulis tiga kalimat tentang isi kamar dan letak benda di dalamnya.",
+    "model": "房间里有一张桌子。我的书在桌子上。椅子在桌子旁边。",
+    "text": "我的手机在哪儿？在椅子上。椅子在哪儿？在桌子旁边。",
+    "meaning": "Di mana ponsel saya? Di atas kursi. Di mana kursinya? Di samping meja.",
+    "dictation": "书在桌子上。",
+    "reading": "房间里有一张桌子和两把椅子。桌子下面有一只小猫。我的电脑在桌子上，旁边有一个杯子。",
+    "translation": "Di kamar ada satu meja dan dua kursi. Di bawah meja ada seekor kucing kecil. Komputer saya di atas meja dan di sampingnya ada cangkir.",
+    "id": "zh-hsk1-13",
+    "vocab": [
+      [
+        "哪儿",
+        "di mana",
+        "nǎr"
+      ],
+      [
+        "在",
+        "berada di",
+        "zài"
+      ],
+      [
+        "手机",
+        "ponsel",
+        "shǒujī"
+      ],
+      [
+        "椅子",
+        "kursi",
+        "yǐzi"
+      ],
+      [
+        "旁边",
+        "di samping",
+        "pángbiān"
+      ],
+      [
+        "下面",
+        "di bawah",
+        "xiàmiàn"
+      ],
+      [
+        "里面",
+        "di dalam",
+        "lǐmiàn"
+      ],
+      [
+        "房间",
+        "kamar",
+        "fángjiān"
+      ],
+      [
+        "电脑",
+        "komputer",
+        "diànnǎo"
+      ],
+      [
+        "猫",
+        "kucing",
+        "māo"
+      ],
+      [
+        "狗",
+        "anjing",
+        "gǒu"
+      ],
+      [
+        "小",
+        "kecil",
+        "xiǎo"
+      ],
+      [
+        "大",
+        "besar",
+        "dà"
+      ],
+      [
+        "里",
+        "dalam",
+        "lǐ"
+      ],
+      [
+        "上面",
+        "di atas",
+        "shàngmiàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Di mana ponsel dalam rekaman kamar?",
+        "options": [
+          "Di atas kursi",
+          "Di dalam tas",
+          "Di bawah meja"
+        ],
+        "key": "Di atas kursi",
+        "why": "在椅子上 berarti berada di atas kursi."
+      },
+      {
+        "prompt": "Pilih kalimat untuk “Buku berada di atas meja”.",
+        "options": [
+          "书在桌子上。",
+          "书有桌子上。",
+          "书在上桌子。"
+        ],
+        "key": "书在桌子上。",
+        "why": "在 menyatakan lokasi benda yang sudah diketahui. 上 mengikuti acuan."
+      },
+      {
+        "prompt": "Apa arti “哪儿” dalam topik ini?",
+        "options": [
+          "besar",
+          "ponsel",
+          "di mana"
+        ],
+        "key": "di mana",
+        "why": "Dalam konteks letak benda di kamar, “哪儿” (nǎr) berarti di mana."
+      },
+      {
+        "prompt": "Di mana kucing kecil dalam bacaan?",
+        "options": [
+          "Di atas komputer",
+          "Di bawah meja",
+          "Di luar kamar"
+        ],
+        "key": "Di bawah meja",
+        "why": "桌子下面 berarti di bawah meja."
+      },
+      {
+        "prompt": "Apa yang berada di samping komputer?",
+        "options": [
+          "Sebuah cangkir",
+          "Dua buku",
+          "Seekor anjing"
+        ],
+        "key": "Sebuah cangkir",
+        "why": "旁边有一个杯子 memperkenalkan sebuah cangkir di samping komputer."
+      }
+    ],
+    "review": {
+      "prompt": "Apa arti 猫在椅子下面？",
+      "options": [
+        "Anjing di atas kursi",
+        "Kucing di depan rumah",
+        "Kucing berada di bawah kursi"
+      ],
+      "key": "Kucing berada di bawah kursi",
+      "why": "椅子下面 menyatakan posisi di bawah kursi."
+    },
+    "finalCheck": {
+      "prompt": "Lengkapi 房间里___两把椅子 untuk menyatakan ada dua kursi.",
+      "options": [
+        "叫",
+        "去",
+        "有"
+      ],
+      "key": "有",
+      "why": "Lokasi diikuti 有 memperkenalkan benda yang ada di sana."
+    },
+    "pinyin": {
+      "text": "wǒ de shǒujī zài nǎr？ zài yǐzi shàng。 yǐzi zài nǎr？ zài zhuōzi pángbiān。",
+      "reading": "fángjiān lǐ yǒu yì zhāng zhuōzi hé liǎng bǎ yǐzi。 zhuōzi xiàmiàn yǒu yì zhī xiǎo māo。 wǒ de diànnǎo zài zhuōzi shàng， pángbiān yǒu yí ge bēizi。",
+      "dictation": "shū zài zhuōzi shàng。",
+      "example": "zhuōzi shàng yǒu yì běn shū。",
+      "fixed": "wǒ de shǒujī zài zhuōzi shàng。",
+      "model": "fángjiān lǐ yǒu yì zhāng zhuōzi。 wǒ de shū zài zhuōzi shàng。 yǐzi zài zhuōzi pángbiān。"
+    }
+  },
+  {
+    "title": "Arah dan bangunan sekitar",
+    "goal": "Mendeskripsikan lokasi bangunan dari sebuah titik acuan.",
+    "rule": "前面、后面、左边、右边",
+    "note": "Sebut benda acuan sebelum arah. 医院后面 berarti di belakang rumah sakit. 的 dapat muncul di antara tempat dan arah, seperti 学校的右边. Gunakan pola A 在 B 左边 untuk lokasi A, atau B 左边是 A untuk mengidentifikasi yang ada di kiri B.",
+    "example": "书店在学校右边。",
+    "exampleMeaning": "Toko buku berada di sebelah kanan sekolah.",
+    "wrong": "商店在左边医院。",
+    "fixed": "商店在医院左边。",
+    "tip": "Dalam pola ini nama tempat acuan 医院 harus mendahului 左边.",
+    "task": "Pilih satu bangunan acuan dan tempatkan dua bangunan lain di sisi berbeda.",
+    "model": "学校左边是商店，右边是饭店。我家在学校后面。",
+    "text": "请问，学校在哪儿？在医院后面，商店的左边。",
+    "meaning": "Permisi, sekolah di mana? Di belakang rumah sakit, di sebelah kiri toko.",
+    "dictation": "医院在前面。",
+    "reading": "我家前面有一个商店，后面有一个学校。学校右边是饭店。每天我走路去学校。",
+    "translation": "Di depan rumah saya ada toko dan di belakangnya ada sekolah. Di kanan sekolah ada restoran. Setiap hari saya berjalan kaki ke sekolah.",
+    "id": "zh-hsk1-14",
+    "vocab": [
+      [
+        "前面",
+        "di depan",
+        "qiánmiàn"
+      ],
+      [
+        "后面",
+        "di belakang",
+        "hòumiàn"
+      ],
+      [
+        "左边",
+        "sebelah kiri",
+        "zuǒbian"
+      ],
+      [
+        "右边",
+        "sebelah kanan",
+        "yòubian"
+      ],
+      [
+        "走路",
+        "berjalan kaki",
+        "zǒulù"
+      ],
+      [
+        "去",
+        "pergi",
+        "qù"
+      ],
+      [
+        "来",
+        "datang",
+        "lái"
+      ],
+      [
+        "门",
+        "pintu",
+        "mén"
+      ],
+      [
+        "路",
+        "jalan",
+        "lù"
+      ],
+      [
+        "那儿",
+        "di sana",
+        "nàr"
+      ],
+      [
+        "这儿",
+        "di sini",
+        "zhèr"
+      ],
+      [
+        "远",
+        "jauh",
+        "yuǎn"
+      ],
+      [
+        "近",
+        "dekat",
+        "jìn"
+      ],
+      [
+        "哪里",
+        "di mana",
+        "nǎlǐ"
+      ],
+      [
+        "回",
+        "kembali",
+        "huí"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Menurut rekaman arah, di sisi mana sekolah dari toko?",
+        "options": [
+          "Kiri",
+          "Kanan",
+          "Depan"
+        ],
+        "key": "Kiri",
+        "why": "商店的左边 berarti sebelah kiri toko."
+      },
+      {
+        "prompt": "Manakah arti 学校后面？",
+        "options": [
+          "Di belakang sekolah",
+          "Di kiri sekolah",
+          "Di depan sekolah"
+        ],
+        "key": "Di belakang sekolah",
+        "why": "后面 menandai posisi belakang sesudah nama tempat."
+      },
+      {
+        "prompt": "Apa arti “前面” dalam topik ini?",
+        "options": [
+          "di depan",
+          "di belakang",
+          "jauh"
+        ],
+        "key": "di depan",
+        "why": "Dalam konteks arah dan bangunan sekitar, “前面” (qiánmiàn) berarti di depan."
+      },
+      {
+        "prompt": "Apa yang ada di depan rumah narator?",
+        "options": [
+          "Restoran",
+          "Sekolah",
+          "Toko"
+        ],
+        "key": "Toko",
+        "why": "我家前面有一个商店 menunjukkan toko di depan rumah."
+      },
+      {
+        "prompt": "Bagaimana narator menuju sekolah setiap hari?",
+        "options": [
+          "Berjalan kaki",
+          "Naik kereta",
+          "Naik taksi"
+        ],
+        "key": "Berjalan kaki",
+        "why": "走路去学校 berarti pergi ke sekolah dengan berjalan kaki."
+      }
+    ],
+    "review": {
+      "prompt": "Jika sekolah di belakang toko, apa yang sesuai?",
+      "options": [
+        "医院在学校左边。",
+        "学校在商店前面。",
+        "学校在商店后面。"
+      ],
+      "key": "学校在商店后面。",
+      "why": "Sebut subjek sekolah lalu acuan toko dan posisi 后面."
+    },
+    "finalCheck": {
+      "prompt": "Jika A berada tepat di kanan B pada peta, di mana B dari A?",
+      "options": [
+        "左边",
+        "前面",
+        "右边"
+      ],
+      "key": "左边",
+      "why": "Arah kebalikannya adalah kiri, yaitu 左边."
+    },
+    "pinyin": {
+      "text": "qǐngwèn， xuéxiào zài nǎr？ zài yīyuàn hòumiàn， shāngdiàn de zuǒbian。",
+      "reading": "wǒ jiā qiánmiàn yǒu yí ge shāngdiàn， hòumiàn yǒu yí ge xuéxiào。 xuéxiào yòubian shì fàndiàn。 měitiān wǒ zǒulù qù xuéxiào。",
+      "dictation": "yīyuàn zài qiánmiàn。",
+      "example": "shūdiàn zài xuéxiào yòubian。",
+      "fixed": "shāngdiàn zài yīyuàn zuǒbian。",
+      "model": "xuéxiào zuǒbian shì shāngdiàn， yòubian shì fàndiàn。 wǒ jiā zài xuéxiào hòumiàn。"
+    }
+  },
+  {
+    "title": "Naik kendaraan dan menjemput",
+    "goal": "Menanyakan sarana perjalanan serta waktu keberangkatan.",
+    "rule": "坐 + kendaraan + 去 atau 到",
+    "note": "Susun tindakan sesuai urutan. 坐火车去北京 berarti naik kereta untuk pergi ke Beijing. 到 menekankan tiba di tujuan. 怎么 menanyakan cara, 什么时候 menanyakan kapan. Gunakan 接 + orang untuk menyebut siapa yang dijemput.",
+    "example": "我坐出租车去机场。",
+    "exampleMeaning": "Saya naik taksi ke bandara.",
+    "wrong": "我去坐北京火车。",
+    "fixed": "我坐火车去北京。",
+    "tip": "Untuk menyatakan cara pergi, sebut moda kendaraan sesudah 坐 lalu tujuan setelah 去.",
+    "task": "Tanyakan kapan dan bagaimana seorang teman akan pergi ke Beijing. Berikan contoh jawaban.",
+    "model": "你什么时候去北京？你怎么去？我明天上午坐火车去。",
+    "text": "你们怎么去北京？我们坐火车去。什么时候走？明天上午。",
+    "meaning": "Bagaimana kalian pergi ke Beijing? Kami naik kereta. Kapan berangkat? Besok pagi.",
+    "dictation": "我坐车回家。",
+    "reading": "小美今天去机场接爸爸。爸爸下午三点到。小美两点坐出租车去机场，妈妈在家做饭。",
+    "translation": "Xiaomei pergi ke bandara hari ini untuk menjemput ayah. Ayah tiba pukul tiga sore. Xiaomei naik taksi ke bandara pukul dua dan ibu memasak di rumah.",
+    "id": "zh-hsk1-15",
+    "vocab": [
+      [
+        "火车",
+        "kereta api",
+        "huǒchē"
+      ],
+      [
+        "车",
+        "kendaraan",
+        "chē"
+      ],
+      [
+        "飞机",
+        "pesawat",
+        "fēijī"
+      ],
+      [
+        "机场",
+        "bandara",
+        "jīchǎng"
+      ],
+      [
+        "出租车",
+        "taksi",
+        "chūzūchē"
+      ],
+      [
+        "到",
+        "tiba",
+        "dào"
+      ],
+      [
+        "接",
+        "menjemput",
+        "jiē"
+      ],
+      [
+        "走",
+        "berangkat",
+        "zǒu"
+      ],
+      [
+        "北京",
+        "Beijing",
+        "Běijīng"
+      ],
+      [
+        "什么时候",
+        "kapan",
+        "shénme shíhou"
+      ],
+      [
+        "车站",
+        "halte atau stasiun",
+        "chēzhàn"
+      ],
+      [
+        "票",
+        "tiket",
+        "piào"
+      ],
+      [
+        "开车",
+        "mengemudi",
+        "kāichē"
+      ],
+      [
+        "做饭",
+        "memasak",
+        "zuòfàn"
+      ],
+      [
+        "你们",
+        "kalian",
+        "nǐmen"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kendaraan apa yang akan digunakan ke Beijing?",
+        "options": [
+          "出租车",
+          "飞机",
+          "火车"
+        ],
+        "key": "火车",
+        "why": "坐火车 berarti naik kereta api."
+      },
+      {
+        "prompt": "Pertanyaan yang berarti “Kapan kamu berangkat?” adalah …",
+        "options": [
+          "你怎么走？",
+          "你什么时候走？",
+          "你去哪儿？"
+        ],
+        "key": "你什么时候走？",
+        "why": "什么时候 menanyakan waktu dan 走 dalam konteks perjalanan berarti berangkat."
+      },
+      {
+        "prompt": "Apa arti “火车” dalam topik ini?",
+        "options": [
+          "kalian",
+          "Beijing",
+          "kereta api"
+        ],
+        "key": "kereta api",
+        "why": "Dalam konteks naik kendaraan dan menjemput, “火车” (huǒchē) berarti kereta api."
+      },
+      {
+        "prompt": "Untuk apa Xiaomei ke bandara?",
+        "options": [
+          "Menjemput ayah",
+          "Mengantar ibu",
+          "Membeli pesawat"
+        ],
+        "key": "Menjemput ayah",
+        "why": "接爸爸 berarti menjemput ayah."
+      },
+      {
+        "prompt": "Berapa selisih waktu keberangkatan Xiaomei dan kedatangan ayah?",
+        "options": [
+          "Dua jam",
+          "Tiga jam",
+          "Satu jam"
+        ],
+        "key": "Satu jam",
+        "why": "Xiaomei berangkat pukul dua dan ayah tiba pukul tiga. Ini selisih waktu, bukan lama perjalanan yang pasti."
+      }
+    ],
+    "review": {
+      "prompt": "Apa yang ditanyakan 你怎么去上海？",
+      "options": [
+        "Cara pergi ke Shanghai",
+        "Harga tiket",
+        "Waktu berangkat"
+      ],
+      "key": "Cara pergi ke Shanghai",
+      "why": "怎么 di depan 去 menanyakan cara pergi."
+    },
+    "finalCheck": {
+      "prompt": "Pilih susunan untuk “Saya ke bandara naik taksi”.",
+      "options": [
+        "我坐机场去出租车。",
+        "我坐出租车去机场。",
+        "我机场出租车坐去。"
+      ],
+      "key": "我坐出租车去机场。",
+      "why": "Susun 坐 diikuti kendaraan, lalu 去 dan tujuan."
+    },
+    "pinyin": {
+      "text": "nǐmen zěnme qù Běijīng？ wǒmen zuò huǒchē qù。 shénme shíhou zǒu？ míngtiān shàngwǔ。",
+      "reading": "Xiǎoměi jīntiān qù jīchǎng jiē bàba。 bàba xiàwǔ sān diǎn dào。 Xiǎoměi liǎng diǎn zuò chūzūchē qù jīchǎng， māma zài jiā zuòfàn。",
+      "dictation": "wǒ zuò chē huí jiā。",
+      "example": "wǒ zuò chūzūchē qù jīchǎng。",
+      "fixed": "wǒ zuò huǒchē qù Běijīng。",
+      "model": "nǐ shénme shíhou qù Běijīng？ nǐ zěnme qù？ wǒ míngtiān shàngwǔ zuò huǒchē qù。"
+    }
+  },
+  {
+    "title": "Cuaca dan perubahan rencana",
+    "goal": "Menggambarkan cuaca dan menjelaskan perubahan kegiatan.",
+    "rule": "很、太…了 dan 不…了",
+    "note": "Kata sifat dapat langsung menjadi predikat dengan 很, seperti 今天很冷. 很 tidak selalu berarti penekanan kuat. 太热了 menunjukkan terlalu panas atau seruan tentang panas. 不去了 menunjukkan perubahan rencana menjadi tidak jadi pergi, berbeda dengan 不去 yang hanya menyatakan tidak pergi.",
+    "example": "今天下雨，我们不去了。",
+    "exampleMeaning": "Hari ini hujan, kami jadi tidak pergi.",
+    "wrong": "今天很是热。",
+    "fixed": "今天很热。",
+    "tip": "Dalam pernyataan cuaca netral langsung gunakan 很 + kata sifat. Tidak perlu 是.",
+    "task": "Tulis cuaca hari ini dan ubah satu rencana menjadi kegiatan di rumah.",
+    "model": "今天太冷了。我不去公园了。我想在家看电影。",
+    "text": "今天天气怎么样？很冷，还下雨。我们不去公园了。",
+    "meaning": "Bagaimana cuaca hari ini? Dingin sekali dan juga hujan. Kita jadi tidak pergi ke taman.",
+    "dictation": "今天很热。",
+    "reading": "昨天很热，我和朋友去游泳了。今天下雨，我在家看电影。明天天气好，我想去公园。",
+    "translation": "Kemarin panas, saya pergi berenang dengan teman. Hari ini hujan, saya menonton film di rumah. Besok cuacanya bagus, saya ingin ke taman.",
+    "id": "zh-hsk1-16",
+    "vocab": [
+      [
+        "天气",
+        "cuaca",
+        "tiānqì"
+      ],
+      [
+        "怎么样",
+        "bagaimana keadaannya",
+        "zěnmeyàng"
+      ],
+      [
+        "下雨",
+        "hujan",
+        "xiàyǔ"
+      ],
+      [
+        "下雪",
+        "turun salju",
+        "xiàxuě"
+      ],
+      [
+        "公园",
+        "taman",
+        "gōngyuán"
+      ],
+      [
+        "游泳",
+        "berenang",
+        "yóuyǒng"
+      ],
+      [
+        "电影",
+        "film",
+        "diànyǐng"
+      ],
+      [
+        "晴天",
+        "hari cerah",
+        "qíngtiān"
+      ],
+      [
+        "阴天",
+        "hari mendung",
+        "yīntiān"
+      ],
+      [
+        "风",
+        "angin",
+        "fēng"
+      ],
+      [
+        "雨",
+        "hujan (kata benda)",
+        "yǔ"
+      ],
+      [
+        "雪",
+        "salju",
+        "xuě"
+      ],
+      [
+        "太",
+        "terlalu",
+        "tài"
+      ],
+      [
+        "了",
+        "partikel perubahan atau penyelesaian",
+        "le"
+      ],
+      [
+        "天",
+        "hari",
+        "tiān"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pembicara batal pergi ke taman?",
+        "options": [
+          "Cuaca terlalu panas",
+          "Taman tutup",
+          "Dingin dan hujan"
+        ],
+        "key": "Dingin dan hujan",
+        "why": "很冷，还下雨 menyatakan dua keadaan cuaca sebelum perubahan rencana."
+      },
+      {
+        "prompt": "Apa makna perubahan dalam 我不去了？",
+        "options": [
+          "Saya selalu bepergian",
+          "Saya sudah kembali",
+          "Saya jadi tidak pergi"
+        ],
+        "key": "Saya jadi tidak pergi",
+        "why": "了 di akhir kalimat menandai perubahan dari rencana sebelumnya."
+      },
+      {
+        "prompt": "Apa arti “天气” dalam topik ini?",
+        "options": [
+          "hari",
+          "salju",
+          "cuaca"
+        ],
+        "key": "cuaca",
+        "why": "Dalam konteks cuaca dan perubahan rencana, “天气” (tiānqì) berarti cuaca."
+      },
+      {
+        "prompt": "Apa yang dilakukan narator kemarin saat panas?",
+        "options": [
+          "Berenang dengan teman",
+          "Menonton TV bersama ibu",
+          "Belajar di kelas"
+        ],
+        "key": "Berenang dengan teman",
+        "why": "昨天 dan 去游泳了 menghubungkan renang dengan hari kemarin."
+      },
+      {
+        "prompt": "Apa kegiatan narator pada hari hujan dalam bacaan?",
+        "options": [
+          "Menonton film di rumah",
+          "Membeli tiket pesawat",
+          "Pergi berenang"
+        ],
+        "key": "Menonton film di rumah",
+        "why": "今天下雨，我在家看电影 menyebut kegiatan saat hujan."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih kalimat untuk “Kemarin turun salju”.",
+      "options": [
+        "今天太热了。",
+        "昨天下雪了。",
+        "明天下雨。"
+      ],
+      "key": "昨天下雪了。",
+      "why": "昨天 berarti kemarin dan 下雪 berarti turun salju."
+    },
+    "finalCheck": {
+      "prompt": "Pilih seruan “Terlalu panas!”",
+      "options": [
+        "热太吗？",
+        "太热了！",
+        "太冷了！"
+      ],
+      "key": "太热了！",
+      "why": "Pola 太 + kata sifat + 了 menyatakan intensitas. 热 berarti panas."
+    },
+    "pinyin": {
+      "text": "jīntiān tiānqì zěnmeyàng？ hěn lěng， hái xiàyǔ。 wǒmen bú qù gōngyuán le。",
+      "reading": "zuótiān hěn rè， wǒ hé péngyou qù yóuyǒng le。 jīntiān xiàyǔ， wǒ zài jiā kàn diànyǐng。 míngtiān tiānqì hǎo， wǒ xiǎng qù gōngyuán。",
+      "dictation": "jīntiān hěn rè。",
+      "example": "jīntiān xiàyǔ， wǒmen bú qù le。",
+      "fixed": "jīntiān hěn rè。",
+      "model": "jīntiān tài lěng le。 wǒ bú qù gōngyuán le。 wǒ xiǎng zài jiā kàn diànyǐng。"
+    }
+  },
+  {
+    "title": "Sedang melakukan apa?",
+    "goal": "Membedakan aktivitas yang sedang berlangsung dari lokasi.",
+    "rule": "在 + kata kerja dan 正在",
+    "note": "在 sebelum kata kerja bisa menandai aktivitas yang tengah berlangsung, misalnya 在听音乐. Sebelum tempat, 在 menunjukkan lokasi. Keduanya dapat digabung, seperti 我正在家里看书. Gunakan 呢 untuk menanyakan orang kedua setelah konteksnya jelas.",
+    "example": "他正在打电话。",
+    "exampleMeaning": "Dia sedang menelepon.",
+    "wrong": "我在音乐听。",
+    "fixed": "我在听音乐。",
+    "tip": "Letakkan 在 sebelum kata kerja 听 dan objek 音乐 sesudahnya.",
+    "task": "Gambarkan kegiatan tiga anggota keluarga sekarang.",
+    "model": "爸爸在做饭，妈妈在看电视，哥哥在打电话。",
+    "text": "你在做什么？我在听音乐。你哥哥呢？他在打电话。",
+    "meaning": "Kamu sedang apa? Saya sedang mendengarkan musik. Kalau kakak laki-lakimu? Ia sedang menelepon.",
+    "dictation": "她在看电视。",
+    "reading": "现在是晚上八点。爸爸在看书，妈妈在和朋友说话。我在写汉字，妹妹在看电影。",
+    "translation": "Sekarang pukul delapan malam. Ayah sedang membaca dan ibu sedang berbincang dengan teman. Saya sedang menulis Hanzi dan adik perempuan menonton film.",
+    "id": "zh-hsk1-17",
+    "vocab": [
+      [
+        "正在",
+        "sedang",
+        "zhèngzài"
+      ],
+      [
+        "做",
+        "melakukan",
+        "zuò"
+      ],
+      [
+        "音乐",
+        "musik",
+        "yīnyuè"
+      ],
+      [
+        "打电话",
+        "menelepon",
+        "dǎ diànhuà"
+      ],
+      [
+        "看书",
+        "membaca buku",
+        "kàn shū"
+      ],
+      [
+        "看电视",
+        "menonton TV",
+        "kàn diànshì"
+      ],
+      [
+        "听音乐",
+        "mendengarkan musik",
+        "tīng yīnyuè"
+      ],
+      [
+        "写字",
+        "menulis aksara",
+        "xiě zì"
+      ],
+      [
+        "睡觉",
+        "tidur",
+        "shuìjiào"
+      ],
+      [
+        "学习",
+        "belajar",
+        "xuéxí"
+      ],
+      [
+        "看电影",
+        "menonton film",
+        "kàn diànyǐng"
+      ],
+      [
+        "电话",
+        "telepon",
+        "diànhuà"
+      ],
+      [
+        "唱歌",
+        "bernyanyi",
+        "chànggē"
+      ],
+      [
+        "跑步",
+        "berlari",
+        "pǎobù"
+      ],
+      [
+        "忙",
+        "sibuk",
+        "máng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang sedang dilakukan kakak laki-laki dalam rekaman?",
+        "options": [
+          "Menelepon",
+          "Mendengarkan musik",
+          "Tidur"
+        ],
+        "key": "Menelepon",
+        "why": "他在打电话 merujuk pada 哥哥."
+      },
+      {
+        "prompt": "Lengkapi 他正在___音乐.",
+        "options": [
+          "睡觉",
+          "听",
+          "做饭"
+        ],
+        "key": "听",
+        "why": "听音乐 berarti mendengarkan musik. 正在 menandai kegiatan sedang berlangsung."
+      },
+      {
+        "prompt": "Apa arti “正在” dalam topik ini?",
+        "options": [
+          "berlari",
+          "sedang",
+          "membaca buku"
+        ],
+        "key": "sedang",
+        "why": "Dalam konteks sedang melakukan apa?, “正在” (zhèngzài) berarti sedang."
+      },
+      {
+        "prompt": "Kapan kegiatan keluarga pada bacaan berlangsung?",
+        "options": [
+          "Pukul delapan malam",
+          "Pukul enam sore",
+          "Pukul delapan pagi"
+        ],
+        "key": "Pukul delapan malam",
+        "why": "晚上八点 menegaskan pukul 20.00."
+      },
+      {
+        "prompt": "Siapa yang sedang menulis Hanzi dalam bacaan?",
+        "options": [
+          "Adik perempuan",
+          "Ibu",
+          "Narator"
+        ],
+        "key": "Narator",
+        "why": "我在写汉字 menunjukkan kegiatan pembicara sendiri."
+      }
+    ],
+    "review": {
+      "prompt": "Apa padanan 我正在做饭？",
+      "options": [
+        "Saya sedang memasak",
+        "Saya sudah makan",
+        "Saya mau menelepon"
+      ],
+      "key": "Saya sedang memasak",
+      "why": "正在 menunjukkan proses yang berlangsung dan 做饭 adalah memasak."
+    },
+    "finalCheck": {
+      "prompt": "Dalam 她在看书, apa fungsi 在？",
+      "options": [
+        "Menunjukkan letak sebuah gedung",
+        "Menyatakan kepemilikan",
+        "Menandai kegiatan sedang berlangsung"
+      ],
+      "key": "Menandai kegiatan sedang berlangsung",
+      "why": "在 berada sebelum tindakan 看书, bukan nama tempat."
+    },
+    "pinyin": {
+      "text": "nǐ zài zuò shénme？ wǒ zài tīng yīnyuè。 nǐ gēge ne？ tā zài dǎ diànhuà。",
+      "reading": "xiànzài shì wǎnshang bā diǎn。 bàba zài kàn shū， māma zài hé péngyou shuōhuà。 wǒ zài xiě Hànzì， mèimei zài kàn diànyǐng。",
+      "dictation": "tā zài kàn diànshì。",
+      "example": "tā zhèngzài dǎ diànhuà。",
+      "fixed": "wǒ zài tīng yīnyuè。",
+      "model": "bàba zài zuòfàn， māma zài kàn diànshì， gēge zài dǎ diànhuà。"
+    }
+  },
+  {
+    "title": "Kegiatan yang sudah dilakukan",
+    "goal": "Menceritakan kegiatan selesai dan menyangkal kejadian kemarin.",
+    "rule": "了 setelah kata kerja dan 没有",
+    "note": "了 setelah kata kerja menandai tindakan sebagai kejadian utuh, misalnya 买了一本书. Waktu lampau ditentukan konteks seperti 昨天, bukan oleh 了 saja. Untuk menyangkal kejadian selesai, gunakan 没 atau 没有 sebelum kata kerja dan hilangkan 了 penanda penyelesaian.",
+    "example": "我昨天没买衣服。",
+    "exampleMeaning": "Kemarin saya tidak membeli pakaian.",
+    "wrong": "我昨天没看了电影。",
+    "fixed": "我昨天没看电影。",
+    "tip": "没 sudah menyangkal terjadinya tindakan. Hilangkan 了 yang menandai penyelesaian setelah 看.",
+    "task": "Ceritakan dua kegiatan kemarin dan satu hal yang tidak kamu lakukan.",
+    "model": "我昨天买了一本书，写了三个汉字。我没看电影。",
+    "text": "昨天你去哪儿了？我去商店了。你买什么了？我买了一件衣服。",
+    "meaning": "Kemarin kamu pergi ke mana? Saya ke toko. Apa yang kamu beli? Saya membeli satu pakaian.",
+    "dictation": "我买了一个苹果。",
+    "reading": "昨天上午我看了一部电影。下午我没去学校，在家写了五个汉字。晚上我给老师打了电话。",
+    "translation": "Kemarin pagi saya menonton satu film. Sore saya tidak pergi ke sekolah dan menulis lima Hanzi di rumah. Malamnya saya menelepon guru.",
+    "id": "zh-hsk1-18",
+    "vocab": [
+      [
+        "衣服",
+        "pakaian",
+        "yīfu"
+      ],
+      [
+        "没",
+        "tidak (kejadian)",
+        "méi"
+      ],
+      [
+        "没有",
+        "tidak ada atau belum",
+        "méiyǒu"
+      ],
+      [
+        "部",
+        "penggolong film",
+        "bù"
+      ],
+      [
+        "昨天上午",
+        "kemarin pagi",
+        "zuótiān shàngwǔ"
+      ],
+      [
+        "昨天下午",
+        "kemarin sore",
+        "zuótiān xiàwǔ"
+      ],
+      [
+        "昨天晚上",
+        "kemarin malam",
+        "zuótiān wǎnshang"
+      ],
+      [
+        "买东西",
+        "berbelanja",
+        "mǎi dōngxi"
+      ],
+      [
+        "东西",
+        "barang",
+        "dōngxi"
+      ],
+      [
+        "回去",
+        "kembali ke sana",
+        "huíqù"
+      ],
+      [
+        "回来",
+        "kembali ke sini",
+        "huílai"
+      ],
+      [
+        "看见",
+        "melihat",
+        "kànjiàn"
+      ],
+      [
+        "听见",
+        "mendengar",
+        "tīngjiàn"
+      ],
+      [
+        "吃了",
+        "sudah makan",
+        "chī le"
+      ],
+      [
+        "去了",
+        "sudah pergi",
+        "qù le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang dibeli dalam rekaman kegiatan kemarin?",
+        "options": [
+          "Satu apel",
+          "Satu cangkir",
+          "Satu pakaian"
+        ],
+        "key": "Satu pakaian",
+        "why": "一件衣服 berarti satu potong pakaian."
+      },
+      {
+        "prompt": "Pilih bentuk negatif “Kemarin saya tidak membeli buku”.",
+        "options": [
+          "我明天买书。",
+          "我昨天没买了书。",
+          "我昨天没买书。"
+        ],
+        "key": "我昨天没买书。",
+        "why": "没 digunakan sebelum 买 dan penanda penyelesaian 了 dihilangkan."
+      },
+      {
+        "prompt": "Apa arti “衣服” dalam topik ini?",
+        "options": [
+          "berbelanja",
+          "kemarin pagi",
+          "pakaian"
+        ],
+        "key": "pakaian",
+        "why": "Dalam konteks kegiatan yang sudah dilakukan, “衣服” (yīfu) berarti pakaian."
+      },
+      {
+        "prompt": "Berapa Hanzi yang ditulis kemarin sore?",
+        "options": [
+          "3",
+          "5",
+          "8"
+        ],
+        "key": "5",
+        "why": "写了五个汉字 berarti telah menulis lima Hanzi."
+      },
+      {
+        "prompt": "Siapa yang ditelepon pada malam hari?",
+        "options": [
+          "Adik",
+          "Guru",
+          "Ibu"
+        ],
+        "key": "Guru",
+        "why": "给老师打了电话 menyatakan menelepon guru."
+      }
+    ],
+    "review": {
+      "prompt": "Bagaimana menyatakan “Saya membeli tiga buku”?",
+      "options": [
+        "我想买一个杯子。",
+        "我没买书。",
+        "我买了三本书。"
+      ],
+      "key": "我买了三本书。",
+      "why": "买了 menyatakan pembelian yang sudah dilakukan dan 三本书 berarti tiga buku."
+    },
+    "finalCheck": {
+      "prompt": "Apa fungsi 了 dalam 我看了一部电影？",
+      "options": [
+        "Mengubah 电影 menjadi jamak",
+        "Menanyakan jumlah film",
+        "Menandai tindakan menonton sebagai kejadian utuh"
+      ],
+      "key": "Menandai tindakan menonton sebagai kejadian utuh",
+      "why": "了 sesudah 看 menandai aspek selesai, sementara 一部 menunjukkan satu film."
+    },
+    "pinyin": {
+      "text": "zuótiān nǐ qù nǎr le？ wǒ qù shāngdiàn le。 nǐ mǎi shénme le？ wǒ mǎi le yí jiàn yīfu。",
+      "reading": "zuótiān shàngwǔ wǒ kàn le yí bù diànyǐng。 xiàwǔ wǒ méi qù xuéxiào， zài jiā xiě le wǔ ge Hànzì。 wǎnshang wǒ gěi lǎoshī dǎ le diànhuà。",
+      "dictation": "wǒ mǎi le yí ge píngguǒ。",
+      "example": "wǒ zuótiān méi mǎi yīfu。",
+      "fixed": "wǒ zuótiān méi kàn diànyǐng。",
+      "model": "wǒ zuótiān mǎi le yì běn shū， xiě le sān ge Hànzì。 wǒ méi kàn diànyǐng。"
+    }
+  },
+  {
+    "title": "Mengajak teman dan membuat janji",
+    "goal": "Mengundang, menerima, dan menyepakati waktu.",
+    "rule": "跟…一起 dan 吧",
+    "note": "Gunakan 跟 + orang + 一起 + kegiatan untuk menyatakan melakukan sesuatu bersama. 吧 pada akhir kalimat melembutkan usul. 吗 menanyakan kesediaan. 好啊 merupakan jawaban menerima dengan ramah. Untuk menolak, gunakan 对不起 lalu jelaskan keterbatasan waktumu.",
+    "example": "我们星期天一起吃饭吧！",
+    "exampleMeaning": "Ayo makan bersama hari Minggu!",
+    "wrong": "我想跟一起你去。",
+    "fixed": "我想跟你一起去。",
+    "tip": "Untuk pola dasar yang alami, sebut 跟你 terlebih dahulu kemudian 一起 dan kegiatannya.",
+    "task": "Ajak teman melakukan satu kegiatan dan sepakati jam pertemuan.",
+    "model": "你明天有时间吗？我们一起看电影吧！好啊，下午三点见。",
+    "text": "明天你想跟我一起去看电影吗？好啊！我们几点见？下午两点。",
+    "meaning": "Besok mau menonton film bersama saya? Boleh! Kita bertemu pukul berapa? Pukul dua sore.",
+    "dictation": "我们明天见。",
+    "reading": "星期六我想请朋友来我家吃饭。小王上午有课，下午三点来。小李四点来。我们五点一起做饭。",
+    "translation": "Sabtu saya ingin mengundang teman makan di rumah. Xiaowang ada kelas pagi dan datang pukul tiga sore. Xiaoli datang pukul empat. Kami memasak bersama pukul lima.",
+    "id": "zh-hsk1-19",
+    "vocab": [
+      [
+        "一起",
+        "bersama",
+        "yìqǐ"
+      ],
+      [
+        "跟",
+        "dengan",
+        "gēn"
+      ],
+      [
+        "见",
+        "bertemu",
+        "jiàn"
+      ],
+      [
+        "好啊",
+        "baik, ayo",
+        "hǎo a"
+      ],
+      [
+        "有时间",
+        "punya waktu",
+        "yǒu shíjiān"
+      ],
+      [
+        "有课",
+        "ada kelas",
+        "yǒu kè"
+      ],
+      [
+        "几号",
+        "tanggal berapa",
+        "jǐ hào"
+      ],
+      [
+        "明天见",
+        "sampai besok",
+        "míngtiān jiàn"
+      ],
+      [
+        "吧",
+        "partikel ajakan",
+        "ba"
+      ],
+      [
+        "朋友们",
+        "teman-teman",
+        "péngyoumen"
+      ],
+      [
+        "来我家",
+        "datang ke rumah saya",
+        "lái wǒ jiā"
+      ],
+      [
+        "等",
+        "menunggu",
+        "děng"
+      ],
+      [
+        "去学校",
+        "pergi ke sekolah",
+        "qù xuéxiào"
+      ],
+      [
+        "见面",
+        "bertemu langsung",
+        "jiànmiàn"
+      ],
+      [
+        "吃午饭",
+        "makan siang",
+        "chī wǔfàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Jam berapa pembicara sepakat menonton film?",
+        "options": [
+          "Pukul dua siang",
+          "Pukul dua pagi",
+          "Pukul tiga sore"
+        ],
+        "key": "Pukul dua siang",
+        "why": "下午两点 berarti pukul 14.00."
+      },
+      {
+        "prompt": "Partikel untuk menyampaikan ajakan dalam 我们走___ adalah …",
+        "options": [
+          "吧",
+          "的",
+          "本"
+        ],
+        "key": "吧",
+        "why": "吧 membuat usulan terasa lebih lembut."
+      },
+      {
+        "prompt": "Apa arti “一起” dalam topik ini?",
+        "options": [
+          "datang ke rumah saya",
+          "partikel ajakan",
+          "bersama"
+        ],
+        "key": "bersama",
+        "why": "Dalam konteks mengajak teman dan membuat janji, “一起” (yìqǐ) berarti bersama."
+      },
+      {
+        "prompt": "Mengapa Xiaowang baru datang sore hari?",
+        "options": [
+          "Ada kelas pagi",
+          "Ia harus menjemput ayah",
+          "Ia sedang memasak"
+        ],
+        "key": "Ada kelas pagi",
+        "why": "上午有课 berarti ada kelas pada pagi hari."
+      },
+      {
+        "prompt": "Apa yang dilakukan bersama pukul lima?",
+        "options": [
+          "Berangkat ke sekolah",
+          "Memasak",
+          "Menonton film"
+        ],
+        "key": "Memasak",
+        "why": "五点一起做饭 berarti memasak bersama pukul lima."
+      }
+    ],
+    "review": {
+      "prompt": "Apa respons yang menerima undangan 我们一起去吧？",
+      "options": [
+        "我没时间。",
+        "好啊！",
+        "对不起，我不去。"
+      ],
+      "key": "好啊！",
+      "why": "好啊 menerima ajakan dengan ramah."
+    },
+    "finalCheck": {
+      "prompt": "Pilih penolakan sopan karena tidak punya waktu.",
+      "options": [
+        "我们一起去吧！",
+        "对不起，我没时间。",
+        "好啊，明天见！"
+      ],
+      "key": "对不起，我没时间。",
+      "why": "对不起 membuka permintaan maaf dan 没时间 menjelaskan alasan."
+    },
+    "pinyin": {
+      "text": "míngtiān nǐ xiǎng gēn wǒ yìqǐ qù kàn diànyǐng ma？ hǎo a！ wǒmen jǐ diǎn jiàn？ xiàwǔ liǎng diǎn。",
+      "reading": "xīngqīliù wǒ xiǎng qǐng péngyou lái wǒ jiā chīfàn。 Xiǎo Wáng shàngwǔ yǒu kè， xiàwǔ sān diǎn lái。 Xiǎo Lǐ sì diǎn lái。 wǒmen wǔ diǎn yìqǐ zuòfàn。",
+      "dictation": "wǒmen míngtiān jiàn。",
+      "example": "wǒmen xīngqītiān yìqǐ chīfàn ba！",
+      "fixed": "wǒ xiǎng gēn nǐ yìqǐ qù。",
+      "model": "nǐ míngtiān yǒu shíjiān ma？ wǒmen yìqǐ kàn diànyǐng ba！ hǎo a， xiàwǔ sān diǎn jiàn。"
+    }
+  },
+  {
+    "title": "Proyek akhir • Pesan untuk teman baru",
+    "goal": "Menggabungkan perkenalan, lokasi, waktu, dan ajakan dalam pesan sederhana.",
+    "rule": "Urutan waktu, tempat, dan kegiatan",
+    "note": "Pola praktisnya ialah subjek + waktu + 在 + tempat + kegiatan. Untuk pertemuan, gunakan 我们 + waktu + 在 + tempat + 见吧. Bedakan 有时间 untuk punya waktu dan 没时间 untuk tidak punya waktu. Tanggapi pesan dengan memeriksa hari, jam, dan tujuan sebelum menjawab.",
+    "example": "我们明天下午在学校门口见吧！",
+    "exampleMeaning": "Mari bertemu besok sore di pintu sekolah!",
+    "wrong": "我们在见书店门口吧。",
+    "fixed": "我们在书店门口见吧。",
+    "tip": "Sebutkan lokasi lengkap 书店门口 sesudah 在, lalu letakkan tindakan 见 dan partikel ajakan 吧.",
+    "task": "Tulis pesan 35–60 Hanzi. Perkenalkan diri, sebutkan waktu luang, ajak teman, tentukan waktu dan tempat, lalu tanyakan kesediaannya. Bacakan dua kali.",
+    "model": "你好，我叫李月。我住在北京，喜欢看书。星期六下午我有时间。我们三点在书店门口见吧！你想一起去吗？",
+    "text": "你好，我是小雨。我住在上海，喜欢学汉语。星期天你有时间吗？我们一起去书店吧！",
+    "meaning": "Halo, saya Xiaoyu. Saya tinggal di Shanghai dan suka belajar bahasa Mandarin. Hari Minggu kamu punya waktu? Ayo ke toko buku bersama!",
+    "dictation": "我们一起去学校吧。",
+    "reading": "小雨，你好！我叫王明。星期天上午我要去医院看朋友。下午我有时间。我们两点半在书店门口见吧！我想买一本汉语书。",
+    "translation": "Halo, Xiaoyu! Nama saya Wang Ming. Minggu pagi saya harus ke rumah sakit menjenguk teman. Sore saya punya waktu. Mari bertemu pukul setengah tiga di pintu toko buku! Saya ingin membeli satu buku Mandarin.",
+    "id": "zh-hsk1-20",
+    "vocab": [
+      [
+        "书店",
+        "toko buku",
+        "shūdiàn"
+      ],
+      [
+        "门口",
+        "pintu masuk",
+        "ménkǒu"
+      ],
+      [
+        "住",
+        "tinggal",
+        "zhù"
+      ],
+      [
+        "上海",
+        "Shanghai",
+        "Shànghǎi"
+      ],
+      [
+        "看朋友",
+        "menjenguk teman",
+        "kàn péngyou"
+      ],
+      [
+        "上午好",
+        "selamat pagi",
+        "shàngwǔ hǎo"
+      ],
+      [
+        "下午好",
+        "selamat siang",
+        "xiàwǔ hǎo"
+      ],
+      [
+        "有空",
+        "ada waktu luang",
+        "yǒu kòng"
+      ],
+      [
+        "明天上午",
+        "besok pagi",
+        "míngtiān shàngwǔ"
+      ],
+      [
+        "两点半",
+        "pukul setengah tiga",
+        "liǎng diǎn bàn"
+      ],
+      [
+        "星期日",
+        "hari Minggu",
+        "xīngqīrì"
+      ],
+      [
+        "没时间",
+        "tidak ada waktu",
+        "méi shíjiān"
+      ],
+      [
+        "对不起",
+        "maaf",
+        "duìbuqǐ"
+      ],
+      [
+        "没关系",
+        "tidak apa-apa",
+        "méi guānxi"
+      ],
+      [
+        "再说一遍",
+        "ulangi sekali lagi",
+        "zài shuō yí biàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Di kota mana Xiaoyu tinggal?",
+        "options": [
+          "广州",
+          "北京",
+          "上海"
+        ],
+        "key": "上海",
+        "why": "我住在上海 menunjukkan tempat tinggal di Shanghai."
+      },
+      {
+        "prompt": "Pilih pesan dengan urutan waktu, tempat, lalu kegiatan.",
+        "options": [
+          "我们明天学校见在吧！",
+          "我们见在明天学校吧！",
+          "我们明天在学校见吧！"
+        ],
+        "key": "我们明天在学校见吧！",
+        "why": "明天 menyatakan waktu, 在学校 lokasi, dan 见 tindakan bertemu."
+      },
+      {
+        "prompt": "Apa arti “书店” dalam topik ini?",
+        "options": [
+          "ulangi sekali lagi",
+          "Shanghai",
+          "toko buku"
+        ],
+        "key": "toko buku",
+        "why": "Dalam konteks proyek akhir • pesan untuk teman baru, “书店” (shūdiàn) berarti toko buku."
+      },
+      {
+        "prompt": "Mengapa Wang Ming tidak mengusulkan pertemuan Minggu pagi?",
+        "options": [
+          "Ia ada kelas memasak",
+          "Toko buku baru buka malam",
+          "Ia akan menjenguk teman di rumah sakit"
+        ],
+        "key": "Ia akan menjenguk teman di rumah sakit",
+        "why": "星期天上午我要去医院看朋友 menunjukkan rencana pagi."
+      },
+      {
+        "prompt": "Apa waktu dan tempat pertemuan yang diusulkan Wang Ming?",
+        "options": [
+          "02.30 di rumah sakit",
+          "14.30 di pintu toko buku",
+          "15.00 di pintu sekolah"
+        ],
+        "key": "14.30 di pintu toko buku",
+        "why": "下午 menunjukkan siang. 两点半 adalah pukul setengah tiga dan 书店门口 berarti pintu toko buku."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih pesan yang menetapkan lokasi dan waktu sekaligus.",
+      "options": [
+        "明天我很忙。",
+        "明天下午两点在书店见。",
+        "我有两本书。"
+      ],
+      "key": "明天下午两点在书店见。",
+      "why": "明天下午两点 memberikan waktu dan 在书店 menunjukkan lokasi."
+    },
+    "finalCheck": {
+      "prompt": "Teman bertanya 星期天你有时间吗？ Pilih jawaban yang mengusulkan waktu tertentu.",
+      "options": [
+        "我是学生。",
+        "书在桌子上。",
+        "有，我们下午三点见吧！"
+      ],
+      "key": "有，我们下午三点见吧！",
+      "why": "有 menyatakan punya waktu dan 下午三点见吧 mengusulkan pertemuan pukul tiga sore."
+    },
+    "pinyin": {
+      "text": "nǐ hǎo， wǒ shì Xiǎoyǔ。 wǒ zhù zài Shànghǎi， xǐhuan xué Hànyǔ。 xīngqītiān nǐ yǒu shíjiān ma？ wǒmen yìqǐ qù shūdiàn ba！",
+      "reading": "Xiǎoyǔ， nǐ hǎo！ wǒ jiào Wáng Míng。 xīngqītiān shàngwǔ wǒ yào qù yīyuàn kàn péngyou。 xiàwǔ wǒ yǒu shíjiān。 wǒmen liǎng diǎn bàn zài shūdiàn ménkǒu jiàn ba！ wǒ xiǎng mǎi yì běn Hànyǔ shū。",
+      "dictation": "wǒmen yìqǐ qù xuéxiào ba。",
+      "example": "wǒmen míngtiān xiàwǔ zài xuéxiào ménkǒu jiàn ba！",
+      "fixed": "wǒmen zài shūdiàn ménkǒu jiàn ba。",
+      "model": "nǐ hǎo， wǒ jiào Lǐ Yuè。 wǒ zhù zài Běijīng， xǐhuan kàn shū。 xīngqīliù xiàwǔ wǒ yǒu shíjiān。 wǒmen sān diǎn zài shūdiàn ménkǒu jiàn ba！ nǐ xiǎng yìqǐ qù ma？"
+    }
+  }
+]

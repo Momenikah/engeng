@@ -11,9 +11,9 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Podcast Bahasa — Video Pelajaran & Latihan Soal",
+  title: "Podcast Bahasa — Materi & Latihan Soal",
   description:
-    "Belajar berbagai bahasa lewat video pelajaran dan latihan soal berpenilaian otomatis.",
+    "Belajar berbagai bahasa lewat materi dan latihan soal berpenilaian otomatis.",
 };
 
 export const viewport: Viewport = {

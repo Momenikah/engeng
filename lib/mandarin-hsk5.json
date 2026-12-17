@@ -1,0 +1,3522 @@
+[
+  {
+    "title": "Memeriksa sumber berita",
+    "goal": "Memisahkan laporan media, konfirmasi, dan kabar yang beredar.",
+    "rule": "据 + sumber + 报道，isi berita",
+    "note": "据 menandai asal informasi. Ketika sumbernya tidak disebut khusus, 据报道 cukup berarti menurut pemberitaan. 有人说 mengutip perkataan yang belum tentu dikonfirmasi.",
+    "example": "据当地媒体报道，车站将重新开放。",
+    "exampleMeaning": "Menurut media setempat, stasiun akan dibuka kembali.",
+    "wrong": "据报道当地报纸，车站将开放。",
+    "fixed": "据当地报纸报道，车站将开放。",
+    "tip": "Sisipkan nama sumber di antara 据 dan 报道.",
+    "task": "Buat berita dua kalimat. Sebutkan perubahan yang dilaporkan dan satu rincian yang masih belum pasti.",
+    "model": "据市里的报纸报道，老车站将改成博物馆。不过，开放时间还没有确定。",
+    "text": "听说旧车站要拆了，是真的吗？据当地报纸报道，车站会保留下来，改成一座小型博物馆。",
+    "meaning": "Katanya stasiun lama akan dibongkar, benarkah? Menurut koran setempat, stasiun itu akan dipertahankan dan diubah menjadi museum kecil.",
+    "dictation": "据报道，工程将在年底完成。",
+    "reading": "据市里的报纸报道，老车站明年将向公众开放。记者说，候车室将用来展示老照片。至于门票，有人说周末免费，但记者向负责人了解后发现，具体价格还没有确定。",
+    "translation": "Menurut koran kota, stasiun lama akan dibuka untuk umum tahun depan. Wartawan mengatakan ruang tunggu akan dipakai untuk memamerkan foto lama. Ada kabar bahwa masuk gratis pada akhir pekan, tetapi setelah bertanya kepada penanggung jawab, wartawan mengetahui harga pastinya belum ditetapkan.",
+    "id": "zh-hsk5-1",
+    "vocab": [
+      [
+        "报道",
+        "pemberitaan",
+        "bàodào"
+      ],
+      [
+        "当地",
+        "setempat",
+        "dāngdì"
+      ],
+      [
+        "报纸",
+        "koran",
+        "bàozhǐ"
+      ],
+      [
+        "拆",
+        "membongkar",
+        "chāi"
+      ],
+      [
+        "保留",
+        "mempertahankan",
+        "bǎoliú"
+      ],
+      [
+        "博物馆",
+        "museum",
+        "bówùguǎn"
+      ],
+      [
+        "工程",
+        "proyek konstruksi",
+        "gōngchéng"
+      ],
+      [
+        "年底",
+        "akhir tahun",
+        "niándǐ"
+      ],
+      [
+        "公众",
+        "publik",
+        "gōngzhòng"
+      ],
+      [
+        "记者",
+        "wartawan",
+        "jìzhě"
+      ],
+      [
+        "候车室",
+        "ruang tunggu",
+        "hòuchēshì"
+      ],
+      [
+        "展示",
+        "memamerkan",
+        "zhǎnshì"
+      ],
+      [
+        "负责人",
+        "penanggung jawab",
+        "fùzérén"
+      ],
+      [
+        "具体",
+        "spesifik",
+        "jùtǐ"
+      ],
+      [
+        "确定",
+        "menetapkan",
+        "quèdìng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Menurut koran setempat, apa nasib stasiun lama?",
+        "key": "Diubah menjadi museum",
+        "options": [
+          "Dibongkar seluruhnya",
+          "Dijadikan pasar",
+          "Diubah menjadi museum"
+        ],
+        "why": "保留下来 dan 改成 menunjukkan bangunan dipertahankan dengan fungsi baru."
+      },
+      {
+        "prompt": "Menurut laporan media • ___媒体报道，机场明天开放。",
+        "key": "据",
+        "options": [
+          "据",
+          "尽管",
+          "趁"
+        ],
+        "why": "据 memperkenalkan media sebagai sumber."
+      },
+      {
+        "prompt": "Apa arti “报道” dalam konteks ini?",
+        "key": "pemberitaan",
+        "options": [
+          "koran",
+          "pemberitaan",
+          "setempat"
+        ],
+        "why": "报道 (bàodào) berarti pemberitaan."
+      },
+      {
+        "prompt": "Bagian mana akan menjadi tempat pameran foto?",
+        "key": "Ruang tunggu",
+        "options": [
+          "Loket tiket",
+          "Peron",
+          "Ruang tunggu"
+        ],
+        "why": "候车室 adalah ruang yang disebut sebelum 展示老照片."
+      },
+      {
+        "prompt": "Kabar apa yang belum dikonfirmasi pengelola?",
+        "key": "Masuk gratis akhir pekan",
+        "options": [
+          "Rencana membuka stasiun tahun depan",
+          "Rencana pameran foto",
+          "Masuk gratis akhir pekan"
+        ],
+        "why": "有人说 mengantar kabar gratis, sementara 具体价格还没有确定 menunjukkan harga belum pasti."
+      }
+    ],
+    "review": {
+      "prompt": "Mana atribusi yang jelas menyebut surat kabar sebagai sumber?",
+      "key": "据当地报纸报道",
+      "options": [
+        "据当地报纸报道",
+        "听朋友说",
+        "我个人认为"
+      ],
+      "why": "报纸 menyebut media cetak, sedangkan dua lainnya merujuk teman dan pendapat pribadi."
+    },
+    "finalCheck": {
+      "prompt": "据校报报道，食堂将扩大。有人说饭菜会降价。Apa yang bersumber dari koran sekolah?",
+      "key": "Kantin akan diperluas",
+      "options": [
+        "Kantin akan diperluas",
+        "Kantin ditutup",
+        "Harga makanan pasti turun"
+      ],
+      "why": "据校报报道 hanya mengantar informasi perluasan. Soal harga berasal dari 有人说."
+    },
+    "pinyin": {
+      "text": "tīngshuō jiù chēzhàn yào chāi le， shì zhēn de ma？ jù dāngdì bàozhǐ bàodào， chēzhàn huì bǎoliú xiàlái， gǎi chéng yí zuò xiǎoxíng bówùguǎn。",
+      "reading": "jù shì lǐ de bàozhǐ bàodào， lǎo chēzhàn míngnián jiāng xiàng gōngzhòng kāifàng。 jìzhě shuō， hòuchēshì jiāng yòng lái zhǎnshì lǎo zhàopiān。 zhìyú mén piào， yǒu rén shuō zhōumò miǎnfèi， dàn jìzhě xiàng fùzérén liǎojiě hòu fāxiàn， jùtǐ jiàgé hái méiyǒu quèdìng。",
+      "dictation": "jù bàodào， gōngchéng jiāng zài niándǐ wánchéng。",
+      "example": "jù dāngdì méi tǐ bàodào， chēzhàn jiāng chóngxīn kāifàng。",
+      "fixed": "jù dāngdì bàozhǐ bàodào， chēzhàn jiāng kāifàng。",
+      "model": "jù shì lǐ de bàozhǐ bàodào， lǎo chēzhàn jiāng gǎi chéng bówùguǎn。 bùguò， kāifàng shíjiān hái méiyǒu quèdìng。"
+    }
+  },
+  {
+    "title": "Angka dan asumsi",
+    "goal": "Menolak kesimpulan yang melampaui data.",
+    "rule": "A 并不意味着 B",
+    "note": "并 mempertegas negasi terhadap dugaan. Pola ini menolak anggapan bahwa A otomatis membuktikan B, sambil membuka kemungkinan penjelasan lain.",
+    "example": "价格高并不意味着质量好。",
+    "exampleMeaning": "Harga tinggi belum tentu menandakan kualitas yang baik.",
+    "wrong": "人数下降意味着并不失败。",
+    "fixed": "人数下降并不意味着失败。",
+    "tip": "Letakkan 并不 sebelum 意味着 untuk menyangkal hubungan antara dua hal.",
+    "task": "Jelaskan penurunan kehadiran dengan dua kemungkinan tanpa memastikan penyebabnya.",
+    "model": "参加的人少了，并不意味着大家没兴趣。也许时间不合适，也许通知发得太晚。",
+    "text": "最近报名的人少了，是不是说明大家失去了兴趣？报名人数下降，并不意味着需求减少了，也许是时间不合适。",
+    "meaning": "Pendaftar belakangan berkurang, apakah orang kehilangan minat? Penurunan jumlah pendaftar belum tentu berarti kebutuhan berkurang. Mungkin waktunya kurang sesuai.",
+    "dictation": "沉默并不意味着同意。",
+    "reading": "去年语言中心把周末的写作课改到了周三下午，报名人数从四十人降到了二十五人。回访时，十几位老学员表示，他们仍然想参加，只是工作日请假不方便。中心决定下个月试开一个晚班。",
+    "translation": "Tahun lalu pusat bahasa memindahkan kelas menulis akhir pekan ke Rabu sore. Pendaftar turun dari 40 menjadi 25. Saat dihubungi kembali, belasan peserta lama mengatakan masih ingin ikut, hanya saja sulit izin pada hari kerja. Pusat tersebut memutuskan mencoba kelas malam bulan depan.",
+    "id": "zh-hsk5-2",
+    "vocab": [
+      [
+        "意味着",
+        "berarti",
+        "yìwèizhe"
+      ],
+      [
+        "报名",
+        "mendaftar",
+        "bàomíng"
+      ],
+      [
+        "下降",
+        "menurun",
+        "xiàjiàng"
+      ],
+      [
+        "需求",
+        "kebutuhan",
+        "xūqiú"
+      ],
+      [
+        "减少",
+        "berkurang",
+        "jiǎnshǎo"
+      ],
+      [
+        "沉默",
+        "diam",
+        "chénmò"
+      ],
+      [
+        "同意",
+        "menyetujui",
+        "tóngyì"
+      ],
+      [
+        "写作",
+        "menulis",
+        "xiězuò"
+      ],
+      [
+        "回访",
+        "menghubungi kembali",
+        "huífǎng"
+      ],
+      [
+        "学员",
+        "peserta kursus",
+        "xuéyuán"
+      ],
+      [
+        "表示",
+        "menyatakan",
+        "biǎoshì"
+      ],
+      [
+        "仍然",
+        "masih",
+        "réngrán"
+      ],
+      [
+        "工作日",
+        "hari kerja",
+        "gōngzuòrì"
+      ],
+      [
+        "请假",
+        "meminta izin absen",
+        "qǐngjià"
+      ],
+      [
+        "晚班",
+        "kelas malam",
+        "wǎnbān"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa penjelasan alternatif untuk turunnya pendaftar?",
+        "key": "Jadwal kurang sesuai",
+        "options": [
+          "Jadwal kurang sesuai",
+          "Guru mengundurkan diri",
+          "Biaya pasti naik"
+        ],
+        "why": "也许 menunjukkan dugaan mengenai 时间不合适."
+      },
+      {
+        "prompt": "Belum tentu berarti • 没人提问，___大家都懂了。",
+        "key": "并不意味着",
+        "options": [
+          "一定表示",
+          "并不意味着",
+          "足以证明"
+        ],
+        "why": "并不意味着 menolak kepastian bahwa semua orang paham."
+      },
+      {
+        "prompt": "Apa arti “意味着” dalam konteks ini?",
+        "key": "berarti",
+        "options": [
+          "mendaftar",
+          "menurun",
+          "berarti"
+        ],
+        "why": "意味着 (yìwèizhe) berarti berarti."
+      },
+      {
+        "prompt": "Berapa orang selisih jumlah pendaftar?",
+        "key": "15",
+        "options": [
+          "25",
+          "15",
+          "40"
+        ],
+        "why": "Jumlah turun dari empat puluh ke dua puluh lima, selisihnya lima belas."
+      },
+      {
+        "prompt": "Mengapa kelas malam patut diuji?",
+        "key": "Peserta lama sulit izin pada hari kerja",
+        "options": [
+          "Peserta lama sulit izin pada hari kerja",
+          "Semua peserta menolak akhir pekan",
+          "Kelas lama terlalu mahal"
+        ],
+        "why": "工作日请假不方便 menunjukkan kendala waktu meski minat masih ada."
+      }
+    ],
+    "review": {
+      "prompt": "Apa fungsi 并不 dalam 他并不反对？",
+      "key": "Menegaskan bahwa ia tidak menentang",
+      "options": [
+        "Menegaskan bahwa ia tidak menentang",
+        "Menyatakan larangan",
+        "Menyebut kesepakatan tertulis"
+      ],
+      "why": "并 memperkuat penyangkalan atas dugaan penolakan."
+    },
+    "finalCheck": {
+      "prompt": "阅读量上升并不意味着每位读者都读完了文章。Apa yang belum terbukti?",
+      "key": "Semua pembaca menuntaskan artikel",
+      "options": [
+        "Jumlah bacaan naik",
+        "Artikel dibaca orang",
+        "Semua pembaca menuntaskan artikel"
+      ],
+      "why": "并不意味着 menolak lompatan dari jumlah bacaan ke penyelesaian oleh semua orang."
+    },
+    "pinyin": {
+      "text": "zuìjìn bàomíng de rén shǎo le， shì bú shì shuō míng dàjiā shī qù le xīng qù？ bàomíng rénshù xiàjiàng， bìng bú yìwèizhe xūqiú jiǎnshǎo le， yě xǔ shì shíjiān bù héshì。",
+      "reading": "qùnián yǔ yán zhōng xīn bǎ zhōumò de xiězuò kè gǎi dào le zhōusān xiàwǔ， bàomíng rénshù cóng sì shí rén jiàng dào le èr shí wǔ rén。 huífǎng shí， shí jǐ wèi lǎo xuéyuán biǎoshì， tāmen réngrán xiǎng cānjiā， zhǐshì gōngzuòrì qǐngjià bù fāngbiàn。 zhōng xīn juédìng xià ge yuè shì kāi yí ge wǎnbān。",
+      "dictation": "chénmò bìng bú yìwèizhe tóngyì。",
+      "example": "jiàgé gāo bìng bú yìwèizhe zhì liàng hǎo。",
+      "fixed": "rénshù xiàjiàng bìng bú yìwèizhe shībài。",
+      "model": "cānjiā de rén shǎo le， bìng bú yìwèizhe dàjiā méi xīng qù。 yě xǔ shíjiān bù héshì， yě xǔ tōngzhī fā de tài wǎn。"
+    }
+  },
+  {
+    "title": "Menjelaskan keberhasilan",
+    "goal": "Menyampaikan hasil yang ingin dijelaskan sebelum mengungkap penyebabnya.",
+    "rule": "subjek + 之所以 + hasil，是因为 + sebab",
+    "note": "Bagian sebelum koma menyebut gejala yang sudah diamati. 是因为 menempatkan fokus pada alasan di bagian kedua. Hindari memasukkan 所以 lagi sesudah koma.",
+    "example": "他之所以进步快，是因为每天都练习。",
+    "exampleMeaning": "Ia cepat maju karena berlatih setiap hari.",
+    "wrong": "他之所以成功，所以他很努力。",
+    "fixed": "他之所以成功，是因为他很努力。",
+    "tip": "Pastikan kerja keras muncul sebagai sebab keberhasilan.",
+    "task": "Bandingkan dua tempat dan jelaskan mengapa salah satunya lebih ramai.",
+    "model": "两家店的价格差不多。这家店之所以更受欢迎，是因为服务更好。",
+    "text": "这次展览为什么吸引了这么多年轻人？之所以这么受欢迎，是因为参观者可以亲手制作展品。",
+    "meaning": "Mengapa pameran ini menarik begitu banyak anak muda? Pameran ini populer karena pengunjung bisa membuat sendiri benda pameran.",
+    "dictation": "他之所以留下来，是因为舍不得离开。",
+    "reading": "老街上有两家茶馆，价格和环境都差不多。南边那家之所以总是坐满了人，是因为老板每周都邀请附近的老人来讲老街的故事。不少客人听完以后，还会带着自己的老照片再来。",
+    "translation": "Di jalan tua ada dua kedai teh dengan harga dan suasana hampir sama. Kedai sebelah selatan selalu penuh karena pemiliknya tiap minggu mengundang lansia sekitar untuk bercerita tentang jalan itu. Banyak pengunjung kembali membawa foto lama mereka sendiri.",
+    "id": "zh-hsk5-3",
+    "vocab": [
+      [
+        "吸引",
+        "menarik perhatian",
+        "xīyǐn"
+      ],
+      [
+        "展览",
+        "pameran",
+        "zhǎnlǎn"
+      ],
+      [
+        "参观者",
+        "pengunjung",
+        "cānguānzhě"
+      ],
+      [
+        "亲手",
+        "dengan tangan sendiri",
+        "qīnshǒu"
+      ],
+      [
+        "制作",
+        "membuat",
+        "zhìzuò"
+      ],
+      [
+        "展品",
+        "benda pameran",
+        "zhǎnpǐn"
+      ],
+      [
+        "舍不得",
+        "berat hati melepas",
+        "shěbude"
+      ],
+      [
+        "茶馆",
+        "kedai teh",
+        "cháguǎn"
+      ],
+      [
+        "环境",
+        "lingkungan",
+        "huánjìng"
+      ],
+      [
+        "差不多",
+        "hampir sama",
+        "chàbuduō"
+      ],
+      [
+        "南边",
+        "sisi selatan",
+        "nánbiān"
+      ],
+      [
+        "坐满",
+        "terisi penuh",
+        "zuòmǎn"
+      ],
+      [
+        "邀请",
+        "mengundang",
+        "yāoqǐng"
+      ],
+      [
+        "顾客",
+        "pelanggan",
+        "gùkè"
+      ],
+      [
+        "老街",
+        "jalan tua",
+        "lǎojiē"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang membuat pameran menarik bagi anak muda?",
+        "key": "Bisa membuat benda pameran sendiri",
+        "options": [
+          "Lokasi di pusat kota",
+          "Bisa membuat benda pameran sendiri",
+          "Masuk gratis"
+        ],
+        "why": "亲手制作 menekankan pengalaman langsung membuat benda."
+      },
+      {
+        "prompt": "Jelaskan penyebab • 他之所以迟到，___路上堵车。",
+        "key": "是因为",
+        "options": [
+          "从而",
+          "所以",
+          "是因为"
+        ],
+        "why": "是因为 menempatkan kemacetan sebagai penyebab."
+      },
+      {
+        "prompt": "Apa arti “吸引” dalam konteks ini?",
+        "key": "menarik perhatian",
+        "options": [
+          "pengunjung",
+          "pameran",
+          "menarik perhatian"
+        ],
+        "why": "吸引 (xīyǐn) berarti menarik perhatian."
+      },
+      {
+        "prompt": "Apa keunggulan khusus kedai di selatan?",
+        "key": "Lansia diundang bercerita rutin",
+        "options": [
+          "Bangunannya lebih besar",
+          "Harganya jauh lebih murah",
+          "Lansia diundang bercerita rutin"
+        ],
+        "why": "Harga dan suasana hampir sama. Pembeda yang disebut ialah cerita warga setiap minggu."
+      },
+      {
+        "prompt": "Perilaku mana menunjukkan pengunjung ikut menyumbang kenangan?",
+        "key": "Kembali membawa foto lama",
+        "options": [
+          "Memesan teh lebih banyak",
+          "Mengundang pemilik pindah",
+          "Kembali membawa foto lama"
+        ],
+        "why": "带着自己的老照片再来 menunjukkan mereka kembali membawa foto sendiri."
+      }
+    ],
+    "review": {
+      "prompt": "哪些词说明原因？Pilih penanda sebelum sebab dalam pola 之所以.",
+      "key": "是因为",
+      "options": [
+        "于是",
+        "是因为",
+        "因此"
+      ],
+      "why": "是因为 terletak tepat sebelum penjelasan sebab."
+    },
+    "finalCheck": {
+      "prompt": "订单之所以减少，是因为客人等得太久。Apa masalah yang perlu ditangani dahulu?",
+      "key": "Waktu tunggu",
+      "options": [
+        "Jam kerja pegawai",
+        "Warna produk",
+        "Waktu tunggu"
+      ],
+      "why": "等得太久 setelah 是因为 menyatakan penyebab penurunan pesanan."
+    },
+    "pinyin": {
+      "text": "zhècì zhǎnlǎn wèishénme xīyǐn le zhème duō niánqīng rén？ zhī suǒyǐ zhème shòuhuānyíng， shì yīnwèi cānguānzhě kěyǐ qīnshǒu zhìzuò zhǎnpǐn。",
+      "reading": "lǎojiē shàng yǒu liǎng jiā cháguǎn， jiàgé hé huánjìng dōu chàbuduō。 nánbiān nà jiā zhī suǒyǐ zǒng shì zuòmǎn le rén， shì yīnwèi lǎo bǎn měizhōu dōu yāoqǐng fùjìn de lǎorén lái jiǎng lǎojiē de gùshi。 bùshǎo kèrén tīng wán yǐhòu， hái huì dài zhe zìjǐ de lǎo zhàopiān zài lái。",
+      "dictation": "tā zhī suǒyǐ liú xiàlái， shì yīnwèi shěbude líkāi。",
+      "example": "tā zhī suǒyǐ jìnbù kuài， shì yīnwèi měitiān dōu liànxí。",
+      "fixed": "tā zhī suǒyǐ chénggōng， shì yīnwèi tā hěn nǔ lì。",
+      "model": "liǎng jiā diàn de jiàgé chàbuduō。 zhè jiā diàn zhī suǒyǐ gèng shòuhuānyíng， shì yīnwèi fúwù gèng hǎo。"
+    }
+  },
+  {
+    "title": "Membatasi sudut penilaian",
+    "goal": "Memberi rekomendasi berdasarkan kriteria yang jelas.",
+    "rule": "就 + aspek + 而言，penilaian",
+    "note": "Pola ini membatasi penilaian pada satu aspek. Ulangi pola untuk aspek kedua bila hasil perbandingan berbeda. Sesuaikan pilihan akhir dengan tujuan.",
+    "example": "就内容而言，这本书更适合初学者。",
+    "exampleMeaning": "Dari segi isi, buku ini lebih cocok untuk pemula.",
+    "wrong": "就而言价格，第二本更便宜。",
+    "fixed": "就价格而言，第二本更便宜。",
+    "tip": "Kriteria pembanding berada di antara 就 dan 而言.",
+    "task": "Nilai dua buku berdasarkan harga dan isi. Pilih satu untuk kelas percakapan.",
+    "model": "就价格而言，第一本更便宜。就内容而言，第二本的对话更自然，所以我选第二本。",
+    "text": "你觉得新规定有效吗？就目前的情况而言，排队的时间确实短了，但还得看看节假日的情况。",
+    "meaning": "Menurutmu aturan baru efektif? Melihat kondisi saat ini, waktu antre memang berkurang, tetapi kita masih perlu melihat situasi saat liburan.",
+    "dictation": "就费用而言，这个方案更合理。",
+    "reading": "学校试用了两种教材。就词汇量而言，第一本更丰富。不过，第二本的对话更接近真实生活，也给学生留下了更多讨论的机会。考虑到这是一门口语课，老师最终选择了第二本。",
+    "translation": "Sekolah mencoba dua buku ajar. Dari jumlah kosakata, buku pertama lebih kaya. Namun dialog buku kedua lebih dekat dengan kehidupan nyata dan memberi lebih banyak kesempatan berdiskusi. Mengingat ini kelas percakapan, guru akhirnya memilih buku kedua.",
+    "id": "zh-hsk5-4",
+    "vocab": [
+      [
+        "目前",
+        "saat ini",
+        "mùqián"
+      ],
+      [
+        "规定",
+        "peraturan",
+        "guīdìng"
+      ],
+      [
+        "有效",
+        "efektif",
+        "yǒuxiào"
+      ],
+      [
+        "排队",
+        "mengantre",
+        "páiduì"
+      ],
+      [
+        "确实",
+        "memang",
+        "quèshí"
+      ],
+      [
+        "节假日",
+        "hari libur",
+        "jiéjiàrì"
+      ],
+      [
+        "费用",
+        "biaya",
+        "fèiyòng"
+      ],
+      [
+        "方案",
+        "rancangan",
+        "fāng’àn"
+      ],
+      [
+        "合理",
+        "masuk akal",
+        "hélǐ"
+      ],
+      [
+        "教材",
+        "buku ajar",
+        "jiàocái"
+      ],
+      [
+        "词汇量",
+        "jumlah kosakata",
+        "cíhuìliàng"
+      ],
+      [
+        "丰富",
+        "kaya",
+        "fēngfù"
+      ],
+      [
+        "接近",
+        "mendekati",
+        "jiējìn"
+      ],
+      [
+        "真实",
+        "nyata",
+        "zhēnshí"
+      ],
+      [
+        "最终",
+        "akhirnya",
+        "zuìzhōng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Situasi apa yang masih perlu diuji?",
+        "key": "Hari libur",
+        "options": [
+          "Hari libur",
+          "Jam buka hari ini",
+          "Hari kerja biasa"
+        ],
+        "why": "还得看看节假日的情况 membatasi kesimpulan sementara."
+      },
+      {
+        "prompt": "Dari segi waktu • 就时间___，明天更合适。",
+        "key": "而言",
+        "options": [
+          "从而",
+          "以来",
+          "而言"
+        ],
+        "why": "而言 menutup batas aspek yang dinilai."
+      },
+      {
+        "prompt": "Apa arti “目前” dalam konteks ini?",
+        "key": "saat ini",
+        "options": [
+          "peraturan",
+          "efektif",
+          "saat ini"
+        ],
+        "why": "目前 (mùqián) berarti saat ini."
+      },
+      {
+        "prompt": "Dalam aspek apa buku pertama lebih unggul?",
+        "key": "Jumlah kosakata",
+        "options": [
+          "Kesempatan diskusi",
+          "Jumlah kosakata",
+          "Kealamian dialog"
+        ],
+        "why": "就词汇量而言 mengkhususkan perbandingan pada jumlah kosakata."
+      },
+      {
+        "prompt": "Mengapa guru memilih buku kedua?",
+        "key": "Lebih menunjang tujuan kelas percakapan",
+        "options": [
+          "Harga lebih rendah",
+          "Daftar katanya terpanjang",
+          "Lebih menunjang tujuan kelas percakapan"
+        ],
+        "why": "对话 dan 讨论 relevan dengan 口语课 yang menjadi pertimbangan terakhir."
+      }
+    ],
+    "review": {
+      "prompt": "Lengkapi penilaian biaya • ___费用而言，坐车更合适。",
+      "key": "就",
+      "options": [
+        "据",
+        "就",
+        "趁"
+      ],
+      "why": "就 dan 而言 mengapit aspek biaya."
+    },
+    "finalCheck": {
+      "prompt": "就距离而言，甲更近。但乙的服务更好。Aspek mana yang menguntungkan 甲?",
+      "key": "Jarak",
+      "options": [
+        "Harga",
+        "Jarak",
+        "Pelayanan"
+      ],
+      "why": "距离 adalah aspek yang dibatasi oleh 就…而言 untuk 甲."
+    },
+    "pinyin": {
+      "text": "nǐ juéde xīn guīdìng yǒuxiào ma？ jiù mùqián de qíngkuàng éryán， páiduì de shíjiān quèshí duǎn le， dàn hái děi kànkan jiéjiàrì de qíngkuàng。",
+      "reading": "xuéxiào shìyòng le liǎng zhǒng jiàocái。 jiù cíhuìliàng éryán， dì yī běn gèng fēngfù。 bùguò， dìèr běn de duì huà gèng jiējìn zhēnshí shēnghuó， yě gěi xuésheng liú xià le gèng duō tǎolùn de jīhuì。 kǎolǜ dào zhè shì yì mén kǒuyǔ kè， lǎoshī zuìzhōng xuǎnzé le dìèr běn。",
+      "dictation": "jiù fèiyòng éryán， zhè ge fāng’àn gèng hélǐ。",
+      "example": "jiù nèi róng éryán， zhè běn shū gèng shìhé chū xué zhě。",
+      "fixed": "jiù jiàgé éryán， dìèr běn gèng piányi。",
+      "model": "jiù jiàgé éryán， dì yī běn gèng piányi。 jiù nèi róng éryán， dìèr běn de duì huà gèng zìrán， suǒyǐ wǒ xuǎn dìèr běn。"
+    }
+  },
+  {
+    "title": "Mengakui keterbatasan",
+    "goal": "Menjelaskan hasil yang terjadi walaupun ada kendala nyata.",
+    "rule": "尽管 A，subjek + 却 + B",
+    "note": "尽管 menerima A sebagai fakta. 却 mengantar hasil yang berlawanan dengan dugaan. Bandingkan dengan 即使 yang juga dapat membuka situasi hipotetis.",
+    "example": "尽管下着雨，观众却没有离开。",
+    "exampleMeaning": "Walau hujan turun, penonton tetap di tempat.",
+    "wrong": "尽管很累，却他没有休息。",
+    "fixed": "尽管很累，他却没有休息。",
+    "tip": "Jika subjek disebut di bagian kedua, letakkan sebelum 却.",
+    "task": "Ceritakan cara memanfaatkan ruangan sempit dengan menyebut keterbatasan dan hasil.",
+    "model": "尽管房间很小，我们却能在这里一起读书。我们把书架装在墙上，省下了不少空间。",
+    "text": "路这么远，你为什么还坚持骑车上班？尽管每天要多花十分钟，我却能利用这段时间放松一下。",
+    "meaning": "Jalannya begitu jauh, mengapa tetap bersepeda ke kantor? Meski setiap hari perlu sepuluh menit ekstra, saya bisa menggunakan waktu itu untuk bersantai.",
+    "dictation": "尽管条件有限，他们却没有放弃。",
+    "reading": "尽管村里的图书室只有二十平方米，孩子们却很喜欢去那里。管理员把书架装在墙上，给孩子们留出了活动的空间。每到周六，几位家长还轮流来给孩子们读故事。",
+    "translation": "Meski ruang baca desa hanya 20 meter persegi, anak-anak suka ke sana. Pengelola memasang rak di dinding agar ada ruang kegiatan bagi anak. Setiap Sabtu beberapa orang tua bergiliran membacakan cerita.",
+    "id": "zh-hsk5-5",
+    "vocab": [
+      [
+        "尽管",
+        "meskipun",
+        "jǐnguǎn"
+      ],
+      [
+        "坚持",
+        "tetap melakukan",
+        "jiānchí"
+      ],
+      [
+        "利用",
+        "memanfaatkan",
+        "lìyòng"
+      ],
+      [
+        "放松",
+        "bersantai",
+        "fàngsōng"
+      ],
+      [
+        "条件",
+        "kondisi",
+        "tiáojiàn"
+      ],
+      [
+        "有限",
+        "terbatas",
+        "yǒuxiàn"
+      ],
+      [
+        "放弃",
+        "menyerah",
+        "fàngqì"
+      ],
+      [
+        "村里",
+        "di desa",
+        "cūnlǐ"
+      ],
+      [
+        "图书室",
+        "ruang baca",
+        "túshūshì"
+      ],
+      [
+        "平方米",
+        "meter persegi",
+        "píngfāngmǐ"
+      ],
+      [
+        "管理员",
+        "pengelola",
+        "guǎnlǐyuán"
+      ],
+      [
+        "书架",
+        "rak buku",
+        "shūjià"
+      ],
+      [
+        "墙",
+        "dinding",
+        "qiáng"
+      ],
+      [
+        "空间",
+        "ruang",
+        "kōngjiān"
+      ],
+      [
+        "轮流",
+        "bergiliran",
+        "lúnliú"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa manfaat tambahan sepuluh menit perjalanan bagi penutur?",
+        "key": "Kesempatan bersantai",
+        "options": [
+          "Mendapat uang tambahan",
+          "Kesempatan bersantai",
+          "Tiba lebih cepat"
+        ],
+        "why": "利用这段时间放松一下 menjelaskan cara ia menggunakan waktu itu."
+      },
+      {
+        "prompt": "Walaupun lelah • 尽管很累，他___坚持完成了任务。",
+        "key": "却",
+        "options": [
+          "以至于",
+          "却",
+          "从而"
+        ],
+        "why": "却 menunjukkan hasil yang berlawanan dengan dugaan."
+      },
+      {
+        "prompt": "Apa arti “尽管” dalam konteks ini?",
+        "key": "meskipun",
+        "options": [
+          "memanfaatkan",
+          "meskipun",
+          "tetap melakukan"
+        ],
+        "why": "尽管 (jǐnguǎn) berarti meskipun."
+      },
+      {
+        "prompt": "Bagaimana pengelola menyediakan ruang bagi anak?",
+        "key": "Memasang rak di dinding",
+        "options": [
+          "Memasang rak di dinding",
+          "Menyewa gedung kedua",
+          "Mengurangi jam buka"
+        ],
+        "why": "把书架装在墙上 membebaskan ruang untuk kegiatan anak."
+      },
+      {
+        "prompt": "Siapa yang bergantian membacakan cerita?",
+        "key": "Beberapa orang tua",
+        "options": [
+          "Pengunjung dari luar desa",
+          "Beberapa orang tua",
+          "Guru sekolah"
+        ],
+        "why": "几位家长 adalah pelaku tindakan 轮流读故事 setiap Sabtu."
+      }
+    ],
+    "review": {
+      "prompt": "Kendala benar terjadi. Pilih pembuka konsesif • ___路很远，他却每天走路去。",
+      "key": "尽管",
+      "options": [
+        "尽管",
+        "万一",
+        "为了"
+      ],
+      "why": "尽管 mengakui fakta perjalanan jauh."
+    },
+    "finalCheck": {
+      "prompt": "尽管场地有限，活动却吸引了两百人。Apa yang mengejutkan?",
+      "key": "Dua ratus peserta datang meski tempat terbatas",
+      "options": [
+        "Dua ratus peserta datang meski tempat terbatas",
+        "Tempat diperluas dua kali",
+        "Acara batal"
+      ],
+      "why": "却 menyoroti jumlah peserta di tengah keterbatasan lokasi."
+    },
+    "pinyin": {
+      "text": "lù zhème yuǎn， nǐ wèishénme hái jiānchí qíchē shàngbān？ jǐnguǎn měitiān yào duō huā shí fēnzhōng， wǒ què néng lìyòng zhè duàn shíjiān fàngsōng yíxià。",
+      "reading": "jǐnguǎn cūnlǐ de túshūshì zhǐyǒu èr shí píngfāngmǐ， háizimen què hěn xǐhuan qù nà lǐ。 guǎnlǐyuán bǎ shūjià zhuāng zài qiáng shàng， gěi háizimen liúchū le huódòng de kōngjiān。 měi dào zhōu liù， jǐ wèi jiā zhǎng hái lúnliú lái gěi háizimen dú gùshi。",
+      "dictation": "jǐnguǎn tiáojiàn yǒuxiàn， tāmen què méiyǒu fàngqì。",
+      "example": "jǐnguǎn xià zhe yǔ， guānzhòng què méiyǒu líkāi。",
+      "fixed": "jǐnguǎn hěn lèi， tā què méiyǒu xiūxī。",
+      "model": "jǐnguǎn fángjiān hěn xiǎo， wǒmen què néng zài zhèlǐ yìqǐ dú shū。 wǒmen bǎ shūjià zhuāng zài qiáng shàng， shěng xià le bùshǎo kōngjiān。"
+    }
+  },
+  {
+    "title": "Dampak yang berlawanan",
+    "goal": "Membedakan kegagalan biasa dari dampak yang membalik harapan.",
+    "rule": "不但没 + hasil harapan，反而 + hasil aktual",
+    "note": "反而 menandai arah yang berlawanan dengan perkiraan. Jelaskan dahulu tujuan tindakan agar pembaca memahami mengapa hasilnya mengejutkan.",
+    "example": "换了软件以后，速度不但没提高，反而更慢了。",
+    "exampleMeaning": "Setelah perangkat lunak diganti, kecepatannya malah menurun.",
+    "wrong": "他不但没休息，反而他更忙了。",
+    "fixed": "他不但没休息，反而更忙了。",
+    "tip": "Pertahankan subjek yang sama dan lanjutkan langsung ke hasil setelah 反而.",
+    "task": "Gambarkan satu upaya yang gagal dan menimbulkan akibat sebaliknya.",
+    "model": "为了省时间，我换了一条路。没想到，我不但没早点到，反而迟到了。",
+    "text": "设备已经换了，问题解决了吗？不但没解决，反而出现了新的麻烦，资料也打不开了。",
+    "meaning": "Perangkat sudah diganti, apakah masalahnya selesai? Masalahnya belum selesai, malah timbul masalah baru. Berkas juga tidak bisa dibuka.",
+    "dictation": "他不但没生气，反而笑了。",
+    "reading": "为了吸引顾客，面包店把每天出售的面包从十种增加到三十种。没想到，顾客不但没多买，反而常常因为不知道选哪种就空手离开。老板后来每天只推荐三种，销售情况才慢慢好转。",
+    "translation": "Untuk menarik pelanggan, toko roti menambah jenis roti harian dari 10 menjadi 30. Di luar dugaan, pelanggan tidak membeli lebih banyak, malah sering pulang dengan tangan kosong karena bingung memilih. Setelah pemilik hanya merekomendasikan tiga jenis setiap hari, penjualan perlahan membaik.",
+    "id": "zh-hsk5-6",
+    "vocab": [
+      [
+        "反而",
+        "malah",
+        "fǎn’ér"
+      ],
+      [
+        "设备",
+        "perangkat",
+        "shèbèi"
+      ],
+      [
+        "解决",
+        "menyelesaikan",
+        "jiějué"
+      ],
+      [
+        "出现",
+        "muncul",
+        "chūxiàn"
+      ],
+      [
+        "资料",
+        "berkas",
+        "zīliào"
+      ],
+      [
+        "出售",
+        "menjual",
+        "chūshòu"
+      ],
+      [
+        "增加",
+        "menambah",
+        "zēngjiā"
+      ],
+      [
+        "没想到",
+        "tak disangka",
+        "méi xiǎngdào"
+      ],
+      [
+        "空手",
+        "dengan tangan kosong",
+        "kōngshǒu"
+      ],
+      [
+        "离开",
+        "meninggalkan",
+        "líkāi"
+      ],
+      [
+        "推荐",
+        "merekomendasikan",
+        "tuījiàn"
+      ],
+      [
+        "销售",
+        "penjualan",
+        "xiāoshòu"
+      ],
+      [
+        "情况",
+        "keadaan",
+        "qíngkuàng"
+      ],
+      [
+        "慢慢",
+        "perlahan",
+        "mànmàn"
+      ],
+      [
+        "好转",
+        "membaik",
+        "hǎozhuǎn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa masalah baru setelah alat diganti?",
+        "key": "Berkas tidak bisa dibuka",
+        "options": [
+          "Pelanggan tidak datang",
+          "Berkas tidak bisa dibuka",
+          "Kantor tutup"
+        ],
+        "why": "资料也打不开了 menyatakan kendala tambahan."
+      },
+      {
+        "prompt": "Bukannya berkurang malah bertambah • 压力不但没减少，___增加了。",
+        "key": "反而",
+        "options": [
+          "反而",
+          "以免",
+          "以及"
+        ],
+        "why": "反而 menunjukkan arah perubahan yang terbalik."
+      },
+      {
+        "prompt": "Apa arti “反而” dalam konteks ini?",
+        "key": "malah",
+        "options": [
+          "menyelesaikan",
+          "malah",
+          "perangkat"
+        ],
+        "why": "反而 (fǎn’ér) berarti malah."
+      },
+      {
+        "prompt": "Mengapa pembeli sering pergi tanpa membeli?",
+        "key": "Bingung memilih",
+        "options": [
+          "Roti habis",
+          "Harga tiga kali lipat",
+          "Bingung memilih"
+        ],
+        "why": "不知道选哪种 menunjukkan kesulitan memilih di antara tiga puluh jenis."
+      },
+      {
+        "prompt": "Apa tepatnya perubahan terakhir pemilik toko?",
+        "key": "Merekomendasikan tiga jenis per hari",
+        "options": [
+          "Merekomendasikan tiga jenis per hari",
+          "Mengurangi harga sepertiga",
+          "Menghentikan produksi semua jenis lain"
+        ],
+        "why": "只推荐三种 membatasi jumlah rekomendasi. Jumlah produksi baru tidak disebutkan."
+      }
+    ],
+    "review": {
+      "prompt": "本想省钱，反而花得更多。Apa relasi kedua bagian?",
+      "key": "Hasil berlawanan dengan tujuan",
+      "options": [
+        "Hasil berlawanan dengan tujuan",
+        "Dua hasil identik",
+        "Tujuan sudah tercapai"
+      ],
+      "why": "Tujuan berhemat berlawanan dengan pengeluaran yang membesar."
+    },
+    "finalCheck": {
+      "prompt": "加了一道手续后，错误不但没减少，反而多了。Apa hasil penambahan prosedur?",
+      "key": "Kesalahan meningkat",
+      "options": [
+        "Tidak ada perubahan",
+        "Kesalahan turun sedikit",
+        "Kesalahan meningkat"
+      ],
+      "why": "反而多了 menyatakan peningkatan yang berlawanan dengan harapan."
+    },
+    "pinyin": {
+      "text": "shèbèi yǐjīng huàn le， wèntí jiějué le ma？ búdàn méi jiějué， fǎn’ér chūxiàn le xīn de máfan， zīliào yě dǎ bu kāi le。",
+      "reading": "wèile xīyǐn gùkè， miàn bāo diàn bǎ měitiān chūshòu de miàn bāo cóng shí zhǒng zēngjiā dào sān shí zhǒng。 méi xiǎngdào， gùkè búdàn méi duō mǎi， fǎn’ér chángcháng yīnwèi bù zhīdào xuǎn nǎ zhǒng jiù kōngshǒu líkāi。 lǎo bǎn hòulái měitiān zhǐ tuījiàn sān zhǒng， xiāoshòu qíngkuàng cái mànmàn hǎozhuǎn。",
+      "dictation": "tā búdàn méi shēngqì， fǎn’ér xiào le。",
+      "example": "huàn le ruǎnjiàn yǐhòu， sùdù búdàn méi tígāo， fǎn’ér gèng màn le。",
+      "fixed": "tā búdàn méi xiūxī， fǎn’ér gèng máng le。",
+      "model": "wèile shěng shíjiān， wǒ huàn le yì tiáo lù。 méi xiǎngdào， wǒ búdàn méi zǎo diǎn dào， fǎn’ér chídào le。"
+    }
+  },
+  {
+    "title": "Menamai pengalaman dengan tepat",
+    "goal": "Membandingkan dua cara menggambarkan peristiwa.",
+    "rule": "与其说 A，不如说 B",
+    "note": "说 di kedua bagian menilai ketepatan dua gambaran. B dianggap lebih sesuai. Tanpa 说, 与其…不如 sering digunakan untuk menyarankan tindakan.",
+    "example": "与其说这是考试，不如说这是一次交流。",
+    "exampleMeaning": "Kegiatan ini lebih tepat disebut pertukaran pikiran daripada ujian.",
+    "wrong": "与其说是讨论，不如分享说是。",
+    "fixed": "与其说是讨论，不如说是分享。",
+    "tip": "Ulangi 说 sebelum gambaran kedua dan buat bentuknya sejajar.",
+    "task": "Beri dua sebutan untuk sebuah acara lalu dukung pilihan kedua dengan bukti.",
+    "model": "与其说这是一次演讲，不如说是一次聊天。大家都能随时提问。",
+    "text": "这家店算是书店吗？与其说它是书店，不如说它是附近居民交流的地方。",
+    "meaning": "Apakah tempat ini bisa disebut toko buku? Lebih tepat menyebutnya tempat warga sekitar berinteraksi daripada sekadar toko buku.",
+    "dictation": "与其说他在教，不如说他在听。",
+    "reading": "第一次参加读书会时，我以为大家会分析小说的结构。没想到，主持人只问了一句，书里哪个人物让你想起了自己？接下来的两个小时，大家谈的几乎都是亲身经历。与其说这是一次讨论，不如说是一次分享。",
+    "translation": "Pertama kali ikut klub buku, saya mengira kami akan menganalisis struktur novel. Ternyata pemandu hanya bertanya tokoh mana yang mengingatkan kami pada diri sendiri. Selama dua jam berikutnya hampir semua membahas pengalaman pribadi. Pertemuan itu lebih tepat disebut sesi berbagi daripada diskusi.",
+    "id": "zh-hsk5-7",
+    "vocab": [
+      [
+        "交流",
+        "berinteraksi",
+        "jiāoliú"
+      ],
+      [
+        "居民",
+        "warga",
+        "jūmín"
+      ],
+      [
+        "附近",
+        "sekitar",
+        "fùjìn"
+      ],
+      [
+        "书店",
+        "toko buku",
+        "shūdiàn"
+      ],
+      [
+        "读书会",
+        "klub buku",
+        "dúshūhuì"
+      ],
+      [
+        "分析",
+        "menganalisis",
+        "fēnxī"
+      ],
+      [
+        "小说",
+        "novel",
+        "xiǎoshuō"
+      ],
+      [
+        "结构",
+        "struktur",
+        "jiégòu"
+      ],
+      [
+        "主持人",
+        "pemandu acara",
+        "zhǔchírén"
+      ],
+      [
+        "人物",
+        "tokoh",
+        "rénwù"
+      ],
+      [
+        "想起",
+        "teringat",
+        "xiǎngqǐ"
+      ],
+      [
+        "几乎",
+        "hampir",
+        "jīhū"
+      ],
+      [
+        "亲身",
+        "secara pribadi",
+        "qīnshēn"
+      ],
+      [
+        "经历",
+        "pengalaman",
+        "jīnglì"
+      ],
+      [
+        "分享",
+        "berbagi",
+        "fēnxiǎng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Sebutan apa yang dinilai lebih tepat untuk toko tersebut?",
+        "key": "Ruang interaksi warga",
+        "options": [
+          "Kelas menulis",
+          "Gudang buku",
+          "Ruang interaksi warga"
+        ],
+        "why": "不如说 mengantar gambaran yang dianggap lebih sesuai."
+      },
+      {
+        "prompt": "Lebih tepat disebut latihan • 与其说是比赛，___是练习。",
+        "key": "不如说",
+        "options": [
+          "以至于",
+          "从而",
+          "不如说"
+        ],
+        "why": "不如说 mengantar penamaan yang dinilai lebih akurat."
+      },
+      {
+        "prompt": "Apa arti “交流” dalam konteks ini?",
+        "key": "berinteraksi",
+        "options": [
+          "berinteraksi",
+          "warga",
+          "sekitar"
+        ],
+        "why": "交流 (jiāoliú) berarti berinteraksi."
+      },
+      {
+        "prompt": "Apa perkiraan awal penulis tentang klub buku?",
+        "key": "Akan menganalisis struktur novel",
+        "options": [
+          "Akan menganalisis struktur novel",
+          "Akan menulis autobiografi",
+          "Akan memilih ketua"
+        ],
+        "why": "我以为 menandai perkiraan sebelum pertemuan."
+      },
+      {
+        "prompt": "Apa bukti pertemuan lebih mirip sesi berbagi?",
+        "key": "Hampir semua membahas pengalaman pribadi",
+        "options": [
+          "Peserta mengulas susunan bab",
+          "Hampir semua membahas pengalaman pribadi",
+          "Pemandu membacakan novel dua jam"
+        ],
+        "why": "亲身经历 menjadi isi utama percakapan dua jam setelah pertanyaan pemandu."
+      }
+    ],
+    "review": {
+      "prompt": "Mana pola untuk menilai ketepatan dua sebutan?",
+      "key": "与其说…不如说…",
+      "options": [
+        "与其说…不如说…",
+        "一边…一边…",
+        "自从…以来…"
+      ],
+      "why": "说 menandai perbandingan cara mendeskripsikan."
+    },
+    "finalCheck": {
+      "prompt": "与其说她是我的老师，不如说她是我的伙伴。Sebutan mana yang dirasa lebih pas?",
+      "key": "Rekan",
+      "options": [
+        "Rekan",
+        "Atasan",
+        "Guru"
+      ],
+      "why": "伙伴 muncul sebagai deskripsi pilihan setelah 不如说."
+    },
+    "pinyin": {
+      "text": "zhè jiā diàn suàn shì shūdiàn ma？ yǔqí shuō tā shì shūdiàn， bùrú shuō tā shì fùjìn jūmín jiāoliú de dìfang。",
+      "reading": "dì yī cì cānjiā dúshūhuì shí， wǒ yǐwéi dàjiā huì fēnxī xiǎoshuō de jiégòu。 méi xiǎngdào， zhǔchírén zhǐ wèn le yí jù， shū lǐ nǎ ge rénwù ràng nǐ xiǎngqǐ le zìjǐ？ jiē xiàlái de liǎng ge xiǎoshí， dàjiā tán de jīhū dōu shì qīnshēn jīnglì。 yǔqí shuō zhè shì yí cì tǎolùn， bùrú shuō shì yí cì fēnxiǎng。",
+      "dictation": "yǔqí shuō tā zài jiāo， bùrú shuō tā zài tīng。",
+      "example": "yǔqí shuō zhè shì kǎoshì， bùrú shuō zhè shì yí cì jiāoliú。",
+      "fixed": "yǔqí shuō shì tǎolùn， bùrú shuō shì fēnxiǎng。",
+      "model": "yǔqí shuō zhè shì yí cì yǎn jiǎng， bùrú shuō shì yí cì liáotiān。 dàjiā dōu néng suí shí tí wèn。"
+    }
+  },
+  {
+    "title": "Kriteria yang berlaku umum",
+    "goal": "Menyebut variabel yang tidak mengubah kewajiban peserta.",
+    "rule": "不管 A 还是 B，都 + ketentuan",
+    "note": "Gunakan 还是 untuk pilihan yang dicakup. Bentuk ringkas seperti 不管年龄大小 memasangkan dua kutub. Bagian setelah 都 berlaku bagi semua pilihan.",
+    "example": "不管是新手还是专家，都要遵守规定。",
+    "exampleMeaning": "Baik pemula maupun ahli wajib mematuhi aturan.",
+    "wrong": "不管用手机还是相机，大家要都报名。",
+    "fixed": "不管用手机还是相机，大家都要报名。",
+    "tip": "都 mendahului kata bantu 要 agar kewajiban mencakup semua peserta.",
+    "task": "Tulis aturan lomba yang berlaku untuk dua kelompok dan satu kriteria penilaian.",
+    "model": "不管是学生还是老师，都可以参加。我们最看重作品有没有自己的特点。",
+    "text": "你们的新课程只针对年轻人吗？不管年龄大小，只要愿意学习，都可以报名。",
+    "meaning": "Apakah kursus baru kalian khusus untuk kaum muda? Berapa pun usianya, siapa pun yang mau belajar boleh mendaftar.",
+    "dictation": "不管结果如何，我都会接受。",
+    "reading": "社区开设了一门摄影课。不管用手机还是用相机，学员都要完成同样的任务，用三张照片记录一位邻居的一天。老师评分时，最看重的是照片之间有没有联系，而不是设备的价格。",
+    "translation": "Lingkungan warga membuka kelas fotografi. Baik menggunakan ponsel maupun kamera, peserta harus menyelesaikan tugas yang sama, yaitu merekam sehari dalam hidup seorang tetangga lewat tiga foto. Saat menilai, guru paling memperhatikan keterkaitan antarfoto dibandingkan harga alat.",
+    "id": "zh-hsk5-8",
+    "vocab": [
+      [
+        "针对",
+        "ditujukan kepada",
+        "zhēnduì"
+      ],
+      [
+        "课程",
+        "kursus",
+        "kèchéng"
+      ],
+      [
+        "年龄",
+        "usia",
+        "niánlíng"
+      ],
+      [
+        "如何",
+        "bagaimana",
+        "rúhé"
+      ],
+      [
+        "接受",
+        "menerima",
+        "jiēshòu"
+      ],
+      [
+        "开设",
+        "menyelenggarakan",
+        "kāishè"
+      ],
+      [
+        "摄影",
+        "fotografi",
+        "shèyǐng"
+      ],
+      [
+        "相机",
+        "kamera",
+        "xiàngjī"
+      ],
+      [
+        "任务",
+        "tugas",
+        "rènwù"
+      ],
+      [
+        "记录",
+        "merekam",
+        "jìlù"
+      ],
+      [
+        "邻居",
+        "tetangga",
+        "línjū"
+      ],
+      [
+        "评分",
+        "memberi nilai",
+        "píngfēn"
+      ],
+      [
+        "看重",
+        "menganggap penting",
+        "kànzhòng"
+      ],
+      [
+        "之间",
+        "di antara",
+        "zhījiān"
+      ],
+      [
+        "联系",
+        "keterkaitan",
+        "liánxì"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa syarat yang disebut selain soal usia?",
+        "key": "Bersedia belajar",
+        "options": [
+          "Bersedia belajar",
+          "Berusia di bawah tiga puluh",
+          "Memiliki kamera"
+        ],
+        "why": "只要愿意学习 menekankan kemauan belajar untuk semua usia."
+      },
+      {
+        "prompt": "Apa pun alatnya • 不管用手机___相机，都可以。",
+        "key": "还是",
+        "options": [
+          "还是",
+          "反而",
+          "因此"
+        ],
+        "why": "还是 menghubungkan dua alternatif setelah 不管."
+      },
+      {
+        "prompt": "Apa arti “针对” dalam konteks ini?",
+        "key": "ditujukan kepada",
+        "options": [
+          "kursus",
+          "ditujukan kepada",
+          "usia"
+        ],
+        "why": "针对 (zhēnduì) berarti ditujukan kepada."
+      },
+      {
+        "prompt": "Apa tugas yang sama bagi pengguna ponsel dan kamera?",
+        "key": "Tiga foto tentang satu hari seorang tetangga",
+        "options": [
+          "Satu foto tiga tetangga",
+          "Tiga foto tentang satu hari seorang tetangga",
+          "Tiga foto peralatan"
+        ],
+        "why": "三张照片 menentukan jumlah dan 一位邻居的一天 menentukan subjek serta periode."
+      },
+      {
+        "prompt": "Apa yang paling memengaruhi penilaian guru?",
+        "key": "Hubungan antarfoto",
+        "options": [
+          "Banyaknya lensa",
+          "Harga kamera",
+          "Hubungan antarfoto"
+        ],
+        "why": "最看重 menonjolkan 联系 antara ketiga foto."
+      }
+    ],
+    "review": {
+      "prompt": "不管价格高低，我都不买。Apa yang tidak mengubah keputusan?",
+      "key": "Harga",
+      "options": [
+        "Harga",
+        "Warna",
+        "Tanggal"
+      ],
+      "why": "高低 mencakup tinggi dan rendahnya 价格."
+    },
+    "finalCheck": {
+      "prompt": "不管在线上还是在线下，报名都必须在周五前完成。Siapa terikat tenggat?",
+      "key": "Pendaftar daring dan luring",
+      "options": [
+        "Pendaftar daring dan luring",
+        "Hanya pendaftar daring",
+        "Hanya pendaftar luring"
+      ],
+      "why": "都 mencakup kedua cara mendaftar."
+    },
+    "pinyin": {
+      "text": "nǐmen de xīn kèchéng zhǐ zhēnduì niánqīng rén ma？ bùguǎn niánlíng dà xiǎo， zhǐyào yuànyi xuéxí， dōu kěyǐ bàomíng。",
+      "reading": "shèqū kāishè le yì mén shèyǐng kè。 bùguǎn yòng shǒujī háishi yòng xiàngjī， xuéyuán dōu yào wánchéng tóngyàng de rènwù， yòng sān zhāng zhàopiān jìlù yí wèi línjū de yì tiān。 lǎoshī píngfēn shí， zuì kànzhòng de shì zhàopiān zhījiān yǒu méiyǒu liánxì， ér bú shì shèbèi de jiàgé。",
+      "dictation": "bùguǎn jiéguǒ rúhé， wǒ dōu huì jiēshòu。",
+      "example": "bùguǎn shì xīn shǒu háishi zhuān jiā， dōu yào zūn shǒu guīdìng。",
+      "fixed": "bùguǎn yòng shǒujī háishi xiàngjī， dàjiā dōu yào bàomíng。",
+      "model": "bùguǎn shì xuésheng háishi lǎoshī， dōu kěyǐ cānjiā。 wǒmen zuì kànzhòng zuò pǐn yǒu méiyǒu zìjǐ de tèdiǎn。"
+    }
+  },
+  {
+    "title": "Proses dan hasil kerja",
+    "goal": "Menerangkan mekanisme yang menghasilkan manfaat.",
+    "rule": "tindakan atau perubahan，从而 + hasil",
+    "note": "从而 menunjukkan hasil yang muncul melalui langkah sebelumnya. 为了 mengantar tujuan awal. Keduanya dapat muncul bersama untuk menjelaskan tujuan dan jalur pencapaiannya.",
+    "example": "我们减少了手续，从而缩短了等待时间。",
+    "exampleMeaning": "Kami mengurangi prosedur sehingga waktu tunggu lebih singkat.",
+    "wrong": "我们从而减少了手续，缩短了等待时间。",
+    "fixed": "我们减少了手续，从而缩短了等待时间。",
+    "tip": "Sebut tindakan penyebab sebelum memperkenalkan hasil dengan 从而.",
+    "task": "Uraikan satu proses yang diperbaiki dan dampaknya bagi pengguna.",
+    "model": "我们把资料放在同一个地方，从而减少了大家查找文件的时间。",
+    "text": "你们为什么把说明书改得这么短？为了让顾客更快找到重点，从而减少操作中的错误。",
+    "meaning": "Mengapa petunjuknya dibuat begitu singkat? Agar pelanggan lebih cepat menemukan inti petunjuk sehingga kesalahan penggunaan berkurang.",
+    "dictation": "明确分工，从而提高效率。",
+    "reading": "以前，医院的病人要在几个窗口之间来回跑。后来，医院把三项手续集中到同一个窗口，病人只需要排一次队，从而节省了不少时间。不过，第一次来的人仍然需要有人指路。",
+    "translation": "Dulu pasien harus bolak-balik antara beberapa loket rumah sakit. Kemudian tiga prosedur disatukan di satu loket sehingga pasien cukup mengantre sekali dan menghemat banyak waktu. Meski begitu, pengunjung baru masih memerlukan petunjuk arah.",
+    "id": "zh-hsk5-9",
+    "vocab": [
+      [
+        "从而",
+        "sehingga",
+        "cóng’ér"
+      ],
+      [
+        "说明书",
+        "buku petunjuk",
+        "shuōmíngshū"
+      ],
+      [
+        "重点",
+        "inti",
+        "zhòngdiǎn"
+      ],
+      [
+        "操作",
+        "pengoperasian",
+        "cāozuò"
+      ],
+      [
+        "错误",
+        "kesalahan",
+        "cuòwù"
+      ],
+      [
+        "明确",
+        "memperjelas",
+        "míngquè"
+      ],
+      [
+        "分工",
+        "pembagian tugas",
+        "fēngōng"
+      ],
+      [
+        "效率",
+        "efisiensi",
+        "xiàolǜ"
+      ],
+      [
+        "病人",
+        "pasien",
+        "bìngrén"
+      ],
+      [
+        "窗口",
+        "loket",
+        "chuāngkǒu"
+      ],
+      [
+        "来回",
+        "bolak balik",
+        "láihuí"
+      ],
+      [
+        "手续",
+        "prosedur",
+        "shǒuxù"
+      ],
+      [
+        "集中",
+        "memusatkan",
+        "jízhōng"
+      ],
+      [
+        "节省",
+        "menghemat",
+        "jiéshěng"
+      ],
+      [
+        "指路",
+        "menunjukkan arah",
+        "zhǐlù"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana petunjuk singkat membantu menekan kesalahan?",
+        "key": "Inti instruksi lebih cepat ditemukan",
+        "options": [
+          "Inti instruksi lebih cepat ditemukan",
+          "Jumlah pengguna berkurang",
+          "Harga perangkat turun"
+        ],
+        "why": "更快找到重点 merupakan langkah perantara sebelum 从而."
+      },
+      {
+        "prompt": "Gabungkan langkah dan manfaat • 他们简化了手续，___节省了时间。",
+        "key": "从而",
+        "options": [
+          "从而",
+          "万一",
+          "尽管"
+        ],
+        "why": "从而 menyatakan hasil melalui penyederhanaan prosedur."
+      },
+      {
+        "prompt": "Apa arti “从而” dalam konteks ini?",
+        "key": "sehingga",
+        "options": [
+          "sehingga",
+          "buku petunjuk",
+          "inti"
+        ],
+        "why": "从而 (cóng’ér) berarti sehingga."
+      },
+      {
+        "prompt": "Berapa kali pasien perlu mengantre setelah perubahan?",
+        "key": "Sekali",
+        "options": [
+          "Tiga kali",
+          "Tidak perlu sama sekali",
+          "Sekali"
+        ],
+        "why": "三项手续 dikumpulkan di satu loket sehingga 只需要排一次队."
+      },
+      {
+        "prompt": "Masalah apa yang belum sepenuhnya tertangani?",
+        "key": "Pengunjung baru masih butuh petunjuk arah",
+        "options": [
+          "Pasien harus antre tiga kali",
+          "Semua loket tutup",
+          "Pengunjung baru masih butuh petunjuk arah"
+        ],
+        "why": "不过 menandai batas manfaat dan 仍然 menyatakan kebutuhan yang tersisa."
+      }
+    ],
+    "review": {
+      "prompt": "Mana penghubung yang memperkenalkan hasil melalui langkah sebelumnya?",
+      "key": "从而",
+      "options": [
+        "为了",
+        "趁",
+        "从而"
+      ],
+      "why": "从而 menandai hasil, sedangkan 为了 menandai tujuan."
+    },
+    "finalCheck": {
+      "prompt": "商店延长了营业时间，从而方便了晚下班的人。Siapa yang diuntungkan?",
+      "key": "Orang yang pulang kerja larut",
+      "options": [
+        "Hanya pemilik toko",
+        "Orang yang pulang kerja larut",
+        "Orang yang tidak bekerja"
+      ],
+      "why": "晚下班的人 adalah kelompok yang mendapat kemudahan dari jam buka lebih lama."
+    },
+    "pinyin": {
+      "text": "nǐmen wèishénme bǎ shuōmíngshū gǎi de zhème duǎn？ wèile ràng gùkè gèng kuài zhǎodào zhòngdiǎn， cóng’ér jiǎnshǎo cāozuò zhōng de cuòwù。",
+      "reading": "yǐqián， yīyuàn de bìngrén yào zài jǐ ge chuāngkǒu zhījiān láihuí pǎo。 hòulái， yīyuàn bǎ sān xiàng shǒuxù jízhōng dào tóng yí ge chuāngkǒu， bìngrén zhǐ xūyào pái yí cì duì， cóng’ér jiéshěng le bùshǎo shíjiān。 bùguò， dì yī cì lái de rén réngrán xūyào yǒu rén zhǐlù。",
+      "dictation": "míngquè fēngōng， cóng’ér tígāo xiàolǜ。",
+      "example": "wǒmen jiǎnshǎo le shǒuxù， cóng’ér suōduǎn le děng dài shíjiān。",
+      "fixed": "wǒmen jiǎnshǎo le shǒuxù， cóng’ér suōduǎn le děng dài shíjiān。",
+      "model": "wǒmen bǎ zīliào fàng zài tóng yí ge dìfang， cóng’ér jiǎnshǎo le dàjiā chá zhǎo wén jiàn de shíjiān。"
+    }
+  },
+  {
+    "title": "Ketika sesuatu menjadi berlebihan",
+    "goal": "Menghubungkan intensitas keadaan dengan konsekuensinya.",
+    "rule": "keadaan ekstrem，以至于 + akibat",
+    "note": "太, 不断 atau 长达 dapat memperjelas tingkat yang dicapai. 以至于 menyoroti akibat dari tingkat tersebut, sering kali sesuatu yang tidak direncanakan.",
+    "example": "现场太吵，以至于我听不清问题。",
+    "exampleMeaning": "Tempat itu begitu bising sampai saya tidak bisa mendengar pertanyaan dengan jelas.",
+    "wrong": "他以至于太忙，忘了吃饭。",
+    "fixed": "他太忙，以至于忘了吃饭。",
+    "tip": "Bagian setelah 以至于 harus berisi akibat kesibukan.",
+    "task": "Jelaskan mengapa dokumen terlalu panjang menyulitkan pembaca dan beri saran.",
+    "model": "这份报告太长，以至于大家找不到重点。建议把结论放在第一页。",
+    "text": "你怎么把会议时间记错了？昨天收到的消息太多了，以至于我没注意到最后那条通知。",
+    "meaning": "Mengapa kamu salah mengingat waktu rapat? Kemarin pesan masuk begitu banyak sampai saya melewatkan pemberitahuan terakhir.",
+    "dictation": "他太投入了，以至于忘了时间。",
+    "reading": "为了把报告写得更详细，小周不断加入新的例子。结果，报告长达五十页，以至于同事们很难在开会前读完。经理建议他把结论放在第一页，具体的数据留在后面，供需要的人查阅。",
+    "translation": "Agar laporannya lebih terperinci, Xiaozhou terus menambah contoh baru. Laporan itu akhirnya mencapai 50 halaman sehingga rekan kerja kesulitan membacanya sampai selesai sebelum rapat. Manajer menyarankan menaruh kesimpulan di halaman pertama dan data rinci di belakang untuk pembaca yang membutuhkan.",
+    "id": "zh-hsk5-10",
+    "vocab": [
+      [
+        "以至于",
+        "sampai sampai",
+        "yǐzhìyú"
+      ],
+      [
+        "消息",
+        "pesan",
+        "xiāoxi"
+      ],
+      [
+        "注意",
+        "memperhatikan",
+        "zhùyì"
+      ],
+      [
+        "通知",
+        "pemberitahuan",
+        "tōngzhī"
+      ],
+      [
+        "投入",
+        "larut dalam kegiatan",
+        "tóurù"
+      ],
+      [
+        "详细",
+        "terperinci",
+        "xiángxì"
+      ],
+      [
+        "不断",
+        "terus menerus",
+        "bùduàn"
+      ],
+      [
+        "加入",
+        "menambahkan",
+        "jiārù"
+      ],
+      [
+        "例子",
+        "contoh",
+        "lìzi"
+      ],
+      [
+        "长达",
+        "mencapai panjang",
+        "chángdá"
+      ],
+      [
+        "同事",
+        "rekan kerja",
+        "tóngshì"
+      ],
+      [
+        "结论",
+        "kesimpulan",
+        "jiélùn"
+      ],
+      [
+        "数据",
+        "data",
+        "shùjù"
+      ],
+      [
+        "供",
+        "menyediakan untuk",
+        "gōng"
+      ],
+      [
+        "查阅",
+        "merujuk bahan",
+        "cháyuè"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pemberitahuan terakhir terlewat?",
+        "key": "Pesan masuk terlalu banyak",
+        "options": [
+          "Pesan masuk terlalu banyak",
+          "Telepon hilang",
+          "Rapat dibatalkan"
+        ],
+        "why": "消息太多了 mengantar penyebab sebelum 以至于."
+      },
+      {
+        "prompt": "Demikian cepat sampai sulit dicatat • 他说得太快，___我来不及记。",
+        "key": "以至于",
+        "options": [
+          "据说",
+          "以免",
+          "以至于"
+        ],
+        "why": "以至于 menghubungkan kecepatan berlebihan dengan akibatnya."
+      },
+      {
+        "prompt": "Apa arti “以至于” dalam konteks ini?",
+        "key": "sampai sampai",
+        "options": [
+          "memperhatikan",
+          "pesan",
+          "sampai sampai"
+        ],
+        "why": "以至于 (yǐzhìyú) berarti sampai sampai."
+      },
+      {
+        "prompt": "Apa yang menyulitkan rekan kerja sebelum rapat?",
+        "key": "Laporan mencapai lima puluh halaman",
+        "options": [
+          "Tidak ada contoh",
+          "Laporan belum dikirim",
+          "Laporan mencapai lima puluh halaman"
+        ],
+        "why": "长达五十页 menunjukkan panjangnya dokumen yang sulit dibaca hingga selesai."
+      },
+      {
+        "prompt": "Apa strategi manajer untuk pembaca dengan waktu terbatas?",
+        "key": "Kesimpulan di depan dan data di belakang",
+        "options": [
+          "Menambahkan contoh di halaman pertama",
+          "Menghapus semua data",
+          "Kesimpulan di depan dan data di belakang"
+        ],
+        "why": "结论放在第一页 memungkinkan pembaca mengetahui inti sebelum 查阅 data."
+      }
+    ],
+    "review": {
+      "prompt": "雨下得太大，以至于比赛取消了。Mana akibatnya?",
+      "key": "比赛取消了",
+      "options": [
+        "雨下得太大",
+        "天气转晴",
+        "比赛取消了"
+      ],
+      "why": "Klausa sesudah 以至于 mengungkap pembatalan."
+    },
+    "finalCheck": {
+      "prompt": "她看书看得太专心，以至于坐过了站。Apa akibatnya?",
+      "key": "Melewati halte tujuan",
+      "options": [
+        "Kehilangan buku",
+        "Melewati halte tujuan",
+        "Tidak jadi naik"
+      ],
+      "why": "坐过了站 berarti tetap di kendaraan hingga melewati pemberhentian yang dituju."
+    },
+    "pinyin": {
+      "text": "nǐ zěnme bǎ huìyì shíjiān jì cuò le？ zuótiān shōudào de xiāoxi tài duō le， yǐzhìyú wǒ méi zhùyì dào zuìhòu nà tiáo tōngzhī。",
+      "reading": "wèile bǎ bàogào xiě de gèng xiángxì， Xiǎo Zhōu bùduàn jiārù xīn de lìzi。 jiéguǒ， bàogào chángdá wǔ shí yè， yǐzhìyú tóngshì men hěn nán zài kāihuì qián dú wán。 jīnglǐ jiànyì tā bǎ jiélùn fàng zài dì yī yè， jùtǐ de shùjù liú zài hòumiàn， gōng xūyào de rén cháyuè。",
+      "dictation": "tā tài tóurù le， yǐzhìyú wàng le shíjiān。",
+      "example": "xiàn chǎng tài chǎo， yǐzhìyú wǒ tīng bu qīng wèntí。",
+      "fixed": "tā tài máng， yǐzhìyú wàng le chīfàn。",
+      "model": "zhè fèn bàogào tài zhǎng， yǐzhìyú dàjiā zhǎo bu dào zhòngdiǎn。 jiànyì bǎ jiélùn fàng zài dì yī yè。"
+    }
+  },
+  {
+    "title": "Menyimpulkan dari bukti",
+    "goal": "Menyusun kesimpulan yang sebanding dengan kekuatan bukti.",
+    "rule": "bukti，由此可见 + simpulan",
+    "note": "可见 memperkenalkan inferensi dari pengamatan sebelumnya. 由此 menekankan kaitan itu. Hindari menyimpulkan sikap semua orang jika data hanya mencakup sebagian.",
+    "example": "很多人再次报名。由此可见，课程有吸引力。",
+    "exampleMeaning": "Banyak orang mendaftar kembali. Dari situ terlihat kursusnya menarik.",
+    "wrong": "由此大家可见很重视这个问题。",
+    "fixed": "由此可见，大家很重视这个问题。",
+    "tip": "Letakkan 由此可见 sebelum seluruh simpulan.",
+    "task": "Beri bukti berupa perilaku peserta, satu simpulan, lalu satu batasan.",
+    "model": "不少学员带朋友来参加。可见，推荐起了作用。不过，我们还不知道其他人的看法。",
+    "text": "你怎么知道他们已经达成了协议？双方都在合同上签了字，可见主要问题已经解决了。",
+    "meaning": "Bagaimana kamu tahu mereka sudah mencapai kesepakatan? Kedua pihak sudah menandatangani kontrak. Dari situ terlihat masalah utama sudah teratasi.",
+    "dictation": "可见，耐心比速度更重要。",
+    "reading": "第一周，只有五个人来参加免费的修理活动。一个月后，参加的人已经有三十多个，其中一半是老学员介绍来的。可见，学员之间的推荐对活动的推广起了重要作用。不过，这并不能说明每个人都满意。",
+    "translation": "Minggu pertama hanya lima orang mengikuti kegiatan perbaikan gratis. Sebulan kemudian pesertanya lebih dari tiga puluh, separuhnya datang atas rekomendasi peserta lama. Terlihat bahwa rekomendasi antarpeserta berperan penting dalam promosi. Hal ini belum membuktikan semua orang puas.",
+    "id": "zh-hsk5-11",
+    "vocab": [
+      [
+        "可见",
+        "dari situ terlihat",
+        "kějiàn"
+      ],
+      [
+        "达成",
+        "mencapai",
+        "dáchéng"
+      ],
+      [
+        "协议",
+        "kesepakatan",
+        "xiéyì"
+      ],
+      [
+        "双方",
+        "kedua pihak",
+        "shuāngfāng"
+      ],
+      [
+        "合同",
+        "kontrak",
+        "hétóng"
+      ],
+      [
+        "签字",
+        "menandatangani",
+        "qiānzì"
+      ],
+      [
+        "主要",
+        "utama",
+        "zhǔyào"
+      ],
+      [
+        "耐心",
+        "kesabaran",
+        "nàixīn"
+      ],
+      [
+        "速度",
+        "kecepatan",
+        "sùdù"
+      ],
+      [
+        "免费",
+        "gratis",
+        "miǎnfèi"
+      ],
+      [
+        "修理",
+        "memperbaiki",
+        "xiūlǐ"
+      ],
+      [
+        "介绍",
+        "memperkenalkan",
+        "jièshào"
+      ],
+      [
+        "推广",
+        "mempromosikan",
+        "tuīguǎng"
+      ],
+      [
+        "作用",
+        "peran",
+        "zuòyòng"
+      ],
+      [
+        "满意",
+        "puas",
+        "mǎnyì"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bukti apa yang digunakan untuk menyimpulkan adanya kesepakatan?",
+        "key": "Kedua pihak menandatangani kontrak",
+        "options": [
+          "Kedua pihak menandatangani kontrak",
+          "Rapat berlangsung lama",
+          "Salah satu pihak berjanji menelepon"
+        ],
+        "why": "双方 dan 签了字 menunjukkan tindakan nyata dari kedua pihak."
+      },
+      {
+        "prompt": "Tandai simpulan dari bukti • 由此___，准备很重要。",
+        "key": "可见",
+        "options": [
+          "不管",
+          "可见",
+          "万一"
+        ],
+        "why": "由此可见 memperkenalkan simpulan berdasarkan fakta tadi."
+      },
+      {
+        "prompt": "Apa arti “可见” dalam konteks ini?",
+        "key": "dari situ terlihat",
+        "options": [
+          "dari situ terlihat",
+          "kesepakatan",
+          "mencapai"
+        ],
+        "why": "可见 (kějiàn) berarti dari situ terlihat."
+      },
+      {
+        "prompt": "Bagaimana separuh peserta setelah sebulan mengetahui kegiatan?",
+        "key": "Melalui peserta lama",
+        "options": [
+          "Dari iklan televisi",
+          "Melalui peserta lama",
+          "Dari pengumuman sekolah"
+        ],
+        "why": "老学员介绍来的 menyebut jalur rekomendasi peserta lama."
+      },
+      {
+        "prompt": "Simpulan apa yang melampaui bukti bacaan?",
+        "key": "Semua peserta puas",
+        "options": [
+          "Rekomendasi berperan",
+          "Semua peserta puas",
+          "Peserta bertambah"
+        ],
+        "why": "并不能说明每个人都满意 membatasi kesimpulan tentang kepuasan."
+      }
+    ],
+    "review": {
+      "prompt": "Dalam 已经连续三天满座，可见很受欢迎, mana buktinya?",
+      "key": "连续三天满座",
+      "options": [
+        "连续三天满座",
+        "以后一定满座",
+        "很受欢迎"
+      ],
+      "why": "Kursi penuh tiga hari adalah pengamatan yang mendahului 可见."
+    },
+    "finalCheck": {
+      "prompt": "十名顾客中有八名再次购买。Simpulan mana paling didukung data?",
+      "key": "Sebagian besar dari sepuluh pelanggan membeli lagi",
+      "options": [
+        "Sebagian besar dari sepuluh pelanggan membeli lagi",
+        "Harga pasti paling murah",
+        "Semua warga menyukai produk"
+      ],
+      "why": "Delapan dari sepuluh cukup untuk mayoritas sampel, tanpa membuktikan motif atau pendapat seluruh warga."
+    },
+    "pinyin": {
+      "text": "nǐ zěnme zhīdào tāmen yǐjīng dáchéng le xiéyì？ shuāngfāng dōu zài hétóng shàng qiān le zì， kějiàn zhǔyào wèntí yǐjīng jiějué le。",
+      "reading": "dì yī zhōu， zhǐyǒu wǔ ge rén lái cānjiā miǎnfèi de xiūlǐ huódòng。 yí ge yuè hòu， cānjiā de rén yǐjīng yǒu sān shí duō ge， qízhōng yíbàn shì lǎo xuéyuán jièshào lái de。 kějiàn， xuéyuán zhījiān de tuījiàn duì huódòng de tuīguǎng qǐ le zhòngyào zuòyòng。 bùguò， zhè bìng bù néng shuō míng měi ge rén dōu mǎnyì。",
+      "dictation": "kějiàn， nàixīn bǐ sùdù gèng zhòngyào。",
+      "example": "hěn duō rén zài cì bàomíng。 yóucǐ kějiàn， kèchéng yǒu xīyǐn lì。",
+      "fixed": "yóucǐ kějiàn， dàjiā hěn zhòngshì zhè ge wèntí。",
+      "model": "bùshǎo xuéyuán dài péngyou lái cānjiā。 kějiàn， tuījiàn qǐ le zuòyòng。 bùguò， wǒmen hái bù zhīdào qítā rén de kànfǎ。"
+    }
+  },
+  {
+    "title": "Perubahan sejak masa lalu",
+    "goal": "Mengaitkan titik awal dengan kebiasaan yang bertahan hingga kini.",
+    "rule": "自从 + peristiwa + 以来，…一直…",
+    "note": "自从 membuka titik awal dan 以来 merentangkan periode hingga titik acuan sekarang. 一直 menyoroti kesinambungan, sedangkan 很少 dapat menyatakan turunnya frekuensi.",
+    "example": "自从换了工作以来，我一直骑车上班。",
+    "exampleMeaning": "Sejak berganti pekerjaan, saya selalu bersepeda ke kantor.",
+    "wrong": "自从以来毕业，我们一直联系。",
+    "fixed": "自从毕业以来，我们一直保持联系。",
+    "tip": "Letakkan peristiwa awal di antara 自从 dan 以来.",
+    "task": "Jelaskan dua perubahan yang bertahan sejak kamu pindah atau berganti kebiasaan.",
+    "model": "自从搬到这里以来，我一直走路上班，也很少在外面吃饭了。",
+    "text": "你怎么突然开始学画画了？自从搬到海边以来，我就一直想把每天看到的景色画下来。",
+    "meaning": "Mengapa tiba-tiba mulai belajar melukis? Sejak pindah ke tepi laut saya selalu ingin melukis pemandangan yang saya lihat setiap hari.",
+    "dictation": "自从毕业以来，我们一直保持联系。",
+    "reading": "自从社区办起旧物交换活动以来，我家很少再买新玩具。孩子们每个月选出两件不常玩的玩具，带去和别人交换。最让我意外的是，女儿现在特别爱护自己的东西，因为她希望下一个孩子也能用。",
+    "translation": "Sejak lingkungan kami mengadakan pertukaran barang bekas, keluarga kami jarang membeli mainan baru. Tiap bulan anak-anak memilih dua mainan yang jarang digunakan untuk ditukar. Yang paling mengejutkan, putri saya kini sangat merawat barangnya agar anak berikutnya juga bisa memakainya.",
+    "id": "zh-hsk5-12",
+    "vocab": [
+      [
+        "自从",
+        "sejak",
+        "zìcóng"
+      ],
+      [
+        "海边",
+        "tepi laut",
+        "hǎibiān"
+      ],
+      [
+        "景色",
+        "pemandangan",
+        "jǐngsè"
+      ],
+      [
+        "毕业",
+        "lulus",
+        "bìyè"
+      ],
+      [
+        "保持",
+        "menjaga",
+        "bǎochí"
+      ],
+      [
+        "社区",
+        "lingkungan warga",
+        "shèqū"
+      ],
+      [
+        "旧物",
+        "barang bekas",
+        "jiùwù"
+      ],
+      [
+        "交换",
+        "bertukar",
+        "jiāohuàn"
+      ],
+      [
+        "玩具",
+        "mainan",
+        "wánjù"
+      ],
+      [
+        "选出",
+        "memilih",
+        "xuǎnchū"
+      ],
+      [
+        "不常",
+        "jarang",
+        "bù cháng"
+      ],
+      [
+        "意外",
+        "di luar dugaan",
+        "yìwài"
+      ],
+      [
+        "女儿",
+        "anak perempuan",
+        "nǚ’ér"
+      ],
+      [
+        "爱护",
+        "merawat",
+        "àihù"
+      ],
+      [
+        "东西",
+        "barang",
+        "dōngxi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Sejak peristiwa apa penutur ingin melukis pemandangan?",
+        "key": "Pindah ke tepi laut",
+        "options": [
+          "Mendapat hadiah",
+          "Pindah ke tepi laut",
+          "Lulus sekolah"
+        ],
+        "why": "自从搬到海边以来 menandai awal keinginan tersebut."
+      },
+      {
+        "prompt": "Sejak pindah hingga sekarang • 自从搬家___，他一直坐地铁。",
+        "key": "以来",
+        "options": [
+          "以前",
+          "以来",
+          "以免"
+        ],
+        "why": "以来 menunjukkan rentang dari peristiwa awal sampai sekarang."
+      },
+      {
+        "prompt": "Apa arti “自从” dalam konteks ini?",
+        "key": "sejak",
+        "options": [
+          "tepi laut",
+          "pemandangan",
+          "sejak"
+        ],
+        "why": "自从 (zìcóng) berarti sejak."
+      },
+      {
+        "prompt": "Berapa mainan dipilih keluarga untuk ditukar setiap bulan?",
+        "key": "Dua",
+        "options": [
+          "Satu",
+          "Semua mainan",
+          "Dua"
+        ],
+        "why": "两件不常玩的玩具 menetapkan jumlah dua dan frekuensi pemakaian rendah."
+      },
+      {
+        "prompt": "Apa perubahan tak terduga pada putri penulis?",
+        "key": "Lebih merawat barangnya",
+        "options": [
+          "Meminta mainan baru tiap hari",
+          "Lebih merawat barangnya",
+          "Menolak pertukaran"
+        ],
+        "why": "Ia ingin pemakai berikutnya tetap bisa menggunakan barang itu."
+      }
+    ],
+    "review": {
+      "prompt": "Mana yang menandai kebiasaan berlanjut dalam 自从入学以来，他一直住校？",
+      "key": "一直",
+      "options": [
+        "一直",
+        "入学",
+        "住校"
+      ],
+      "why": "一直 menandai kesinambungan, sedangkan 入学 adalah titik awal."
+    },
+    "finalCheck": {
+      "prompt": "自从开通地铁以来，路上的汽车少了。Peristiwa mana menjadi titik awal?",
+      "key": "Metro mulai beroperasi",
+      "options": [
+        "Metro mulai beroperasi",
+        "Mobil bertambah",
+        "Jalan diperlebar"
+      ],
+      "why": "开通地铁 merupakan peristiwa setelah 自从."
+    },
+    "pinyin": {
+      "text": "nǐ zěnme tūrán kāishǐ xué huàhuà le？ zìcóng bān dào hǎibiān yǐlái， wǒ jiù yìzhí xiǎng bǎ měitiān kàn dào de jǐngsè huà xiàlái。",
+      "reading": "zìcóng shèqū bàn qǐ jiùwù jiāohuàn huódòng yǐlái， wǒ jiā hěnshǎo zài mǎi xīn wánjù。 háizimen měi ge yuè xuǎnchū liǎng jiàn bù cháng wán de wánjù， dài qù hé bié rén jiāohuàn。 zuì ràng wǒ yìwài de shì， nǚ’ér xiànzài tèbié àihù zìjǐ de dōngxi， yīnwèi tā xīwàng xià yí ge háizi yě néng yòng。",
+      "dictation": "zìcóng bìyè yǐlái， wǒmen yìzhí bǎochí liánxì。",
+      "example": "zìcóng huàn le gōngzuò yǐlái， wǒ yìzhí qíchē shàngbān。",
+      "fixed": "zìcóng bìyè yǐlái， wǒmen yìzhí bǎochí liánxì。",
+      "model": "zìcóng bān dào zhèlǐ yǐlái， wǒ yìzhí zǒulù shàngbān， yě hěnshǎo zài wàimiàn chīfàn le。"
+    }
+  },
+  {
+    "title": "Menyiapkan rencana cadangan",
+    "goal": "Mengantisipasi kemungkinan yang tidak diharapkan.",
+    "rule": "万一 + risiko，就 + respons",
+    "note": "万一 menekankan kemungkinan yang mungkin kecil tetapi perlu diantisipasi. Dalam pertanyaan, 怎么办 meminta solusi. Dalam jawaban, berikan langkah yang bisa dilakukan.",
+    "example": "万一找不到路，就给我打电话。",
+    "exampleMeaning": "Kalau sampai tersesat, telepon saya.",
+    "wrong": "万一下雨，我们怎么办就？",
+    "fixed": "万一下雨，我们怎么办？",
+    "tip": "Gunakan 怎么办 untuk meminta solusi dan simpan 就 untuk jawaban.",
+    "task": "Tulis dua tindakan cadangan jika perjalanan terhambat.",
+    "model": "万一手机没电了，就看卡片上的地址。万一找不到酒店，就请人帮忙。",
+    "text": "活动要是改到室外，万一下雨怎么办？我们已经借好了附近的教室，到时候可以马上搬进去。",
+    "meaning": "Kalau acara dipindah ke luar, bagaimana bila tiba-tiba hujan? Kami sudah meminjam ruang kelas di dekat sana dan bisa langsung pindah ke dalam.",
+    "dictation": "万一有变化，请及时通知我。",
+    "reading": "出发前，领队给每个人发了一张卡片，上面写着酒店的地址和集合时间。他说，万一手机没电了，大家也能找到回去的路。他还特别提醒我们，不要把卡片和手机放在一起。",
+    "translation": "Sebelum berangkat, pemimpin rombongan membagikan kartu berisi alamat hotel dan waktu berkumpul. Katanya, jika ponsel kehabisan daya, kami masih bisa menemukan jalan pulang. Ia juga secara khusus mengingatkan kami agar menyimpan kartu dan ponsel secara terpisah.",
+    "id": "zh-hsk5-13",
+    "vocab": [
+      [
+        "万一",
+        "kalau kalau",
+        "wànyī"
+      ],
+      [
+        "室外",
+        "luar ruangan",
+        "shìwài"
+      ],
+      [
+        "教室",
+        "ruang kelas",
+        "jiàoshì"
+      ],
+      [
+        "变化",
+        "perubahan",
+        "biànhuà"
+      ],
+      [
+        "及时",
+        "tepat waktu",
+        "jíshí"
+      ],
+      [
+        "领队",
+        "pemimpin rombongan",
+        "lǐngduì"
+      ],
+      [
+        "卡片",
+        "kartu",
+        "kǎpiàn"
+      ],
+      [
+        "酒店",
+        "hotel",
+        "jiǔdiàn"
+      ],
+      [
+        "地址",
+        "alamat",
+        "dìzhǐ"
+      ],
+      [
+        "集合",
+        "berkumpul",
+        "jíhé"
+      ],
+      [
+        "没电",
+        "kehabisan daya",
+        "méidiàn"
+      ],
+      [
+        "特别",
+        "secara khusus",
+        "tèbié"
+      ],
+      [
+        "提醒",
+        "mengingatkan",
+        "tíxǐng"
+      ],
+      [
+        "手机",
+        "ponsel",
+        "shǒujī"
+      ],
+      [
+        "放",
+        "meletakkan",
+        "fàng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Cadangan apa yang telah disiapkan jika hujan?",
+        "key": "Ruang kelas dekat lokasi",
+        "options": [
+          "Tenda baru",
+          "Jadwal bulan depan",
+          "Ruang kelas dekat lokasi"
+        ],
+        "why": "已经借好了 menunjukkan kelas sudah dipinjam."
+      },
+      {
+        "prompt": "Antisipasi risiko • ___找不到酒店，就给我打电话。",
+        "key": "万一",
+        "options": [
+          "据",
+          "难怪",
+          "万一"
+        ],
+        "why": "万一 memperkenalkan risiko yang perlu diantisipasi."
+      },
+      {
+        "prompt": "Apa arti “万一” dalam konteks ini?",
+        "key": "kalau kalau",
+        "options": [
+          "kalau kalau",
+          "luar ruangan",
+          "ruang kelas"
+        ],
+        "why": "万一 (wànyī) berarti kalau kalau."
+      },
+      {
+        "prompt": "Informasi apa yang tertera pada kartu perjalanan?",
+        "key": "Alamat hotel dan waktu berkumpul",
+        "options": [
+          "Nomor ponsel semua peserta",
+          "Alamat hotel dan waktu berkumpul",
+          "Harga hotel dan nomor kamar"
+        ],
+        "why": "酒店的地址 dan 集合时间 merupakan dua rincian yang tertulis."
+      },
+      {
+        "prompt": "Apa fungsi kartu ketika baterai ponsel habis?",
+        "key": "Membantu menemukan jalan pulang",
+        "options": [
+          "Mengisi ulang baterai",
+          "Membantu menemukan jalan pulang",
+          "Menggantikan tiket perjalanan"
+        ],
+        "why": "大家也能找到回去的路 menjelaskan tujuan informasi tertulis itu."
+      }
+    ],
+    "review": {
+      "prompt": "万一车坏了，怎么办？Apa yang diminta penutur?",
+      "key": "Solusi cadangan",
+      "options": [
+        "Solusi cadangan",
+        "Harga mobil",
+        "Kepastian mobil rusak"
+      ],
+      "why": "怎么办 meminta tindakan jika risiko terjadi."
+    },
+    "finalCheck": {
+      "prompt": "万一老师不能到场，就由班长主持。Siapa yang akan memandu bila guru berhalangan?",
+      "key": "Ketua kelas",
+      "options": [
+        "Guru lain",
+        "Ketua kelas",
+        "Wali murid"
+      ],
+      "why": "班长 adalah pelaksana dalam rencana cadangan setelah 就由."
+    },
+    "pinyin": {
+      "text": "huódòng yàoshì gǎi dào shìwài， wànyī xiàyǔ zěnme bàn？ wǒmen yǐjīng jiè hǎo le fùjìn de jiàoshì， dào shí hòu kěyǐ mǎshàng bān jìnqù。",
+      "reading": "chūfā qián， lǐngduì gěi měi ge rén fā le yì zhāng kǎpiàn， shàngmiàn xiě zhe jiǔdiàn de dìzhǐ hé jíhé shíjiān。 tā shuō， wànyī shǒujī méidiàn le， dàjiā yě néng zhǎodào huíqù de lù。 tā hái tèbié tíxǐng wǒmen， bú yào bǎ kǎpiàn hé shǒujī fàng zài yìqǐ。",
+      "dictation": "wànyī yǒu biànhuà， qǐng jíshí tōngzhī wǒ。",
+      "example": "wànyī zhǎo bu dào lù， jiù gěi wǒ dǎdiànhuà。",
+      "fixed": "wànyī xiàyǔ， wǒmen zěnme bàn？",
+      "model": "wànyī shǒujī méidiàn le， jiù kàn kǎpiàn shàng de dìzhǐ。 wànyī zhǎo bu dào jiǔdiàn， jiù qǐng rén bāngmáng。"
+    }
+  },
+  {
+    "title": "Memanfaatkan kesempatan",
+    "goal": "Menyebut tindakan yang dilakukan selama kesempatan masih ada.",
+    "rule": "趁 + keadaan sementara，tindakan",
+    "note": "还 menandakan keadaan belum berubah. Dengan 趁, penutur menilai keadaan itu sebagai kesempatan untuk bertindak sebelum terlambat.",
+    "example": "趁大家都在，我们拍张照片吧。",
+    "exampleMeaning": "Selagi semua masih di sini, mari berfoto.",
+    "wrong": "趁我们拍照，大家还在吧。",
+    "fixed": "趁大家还在，我们拍照吧。",
+    "tip": "Pisahkan kesempatan yang tersedia dari tindakan yang dipilih.",
+    "task": "Ceritakan satu hal yang ingin kamu dokumentasikan selagi sumbernya tersedia.",
+    "model": "我想趁奶奶身体还好，记录她年轻时的故事，再把录音整理成文字。",
+    "text": "你的文章什么时候交？我打算趁老师还在学校，先请她帮我看看开头。",
+    "meaning": "Kapan tulisanmu diserahkan? Selagi guru masih di sekolah, saya akan meminta beliau memeriksa bagian pembuka dahulu.",
+    "dictation": "趁天气还好，我们出发吧。",
+    "reading": "外公年轻时在火车站工作。去年暑假，我趁他身体还不错，请他讲了讲过去的经历。我一边听一边录音，后来把录音整理成文字，做成了一本小书，作为生日礼物送给他。",
+    "translation": "Kakek dari pihak ibu bekerja di stasiun semasa muda. Liburan musim panas lalu, selagi beliau masih cukup sehat, saya memintanya menceritakan pengalaman masa lalu. Saya merekam sambil menyimak, lalu menyusun hasil rekaman menjadi tulisan dan membuat buku kecil sebagai hadiah ulang tahunnya.",
+    "id": "zh-hsk5-14",
+    "vocab": [
+      [
+        "趁",
+        "selagi",
+        "chèn"
+      ],
+      [
+        "文章",
+        "tulisan",
+        "wénzhāng"
+      ],
+      [
+        "打算",
+        "berencana",
+        "dǎsuàn"
+      ],
+      [
+        "开头",
+        "pembuka",
+        "kāitóu"
+      ],
+      [
+        "外公",
+        "kakek dari ibu",
+        "wàigōng"
+      ],
+      [
+        "年轻",
+        "muda",
+        "niánqīng"
+      ],
+      [
+        "暑假",
+        "liburan musim panas",
+        "shǔjià"
+      ],
+      [
+        "身体",
+        "kondisi tubuh",
+        "shēntǐ"
+      ],
+      [
+        "过去",
+        "masa lalu",
+        "guòqù"
+      ],
+      [
+        "录音",
+        "merekam suara",
+        "lùyīn"
+      ],
+      [
+        "整理",
+        "menyusun",
+        "zhěnglǐ"
+      ],
+      [
+        "文字",
+        "teks",
+        "wénzì"
+      ],
+      [
+        "作为",
+        "sebagai",
+        "zuòwéi"
+      ],
+      [
+        "生日",
+        "ulang tahun",
+        "shēngrì"
+      ],
+      [
+        "礼物",
+        "hadiah",
+        "lǐwù"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagian tulisan mana yang ingin diperiksa lebih dahulu?",
+        "key": "Pembuka",
+        "options": [
+          "Daftar pustaka",
+          "Pembuka",
+          "Kesimpulan"
+        ],
+        "why": "开头 merujuk bagian awal yang akan diperlihatkan kepada guru."
+      },
+      {
+        "prompt": "Selagi ada kesempatan • ___老师还在，快去问吧。",
+        "key": "趁",
+        "options": [
+          "从而",
+          "趁",
+          "以及"
+        ],
+        "why": "趁 mengajak bertindak sebelum keadaan berubah."
+      },
+      {
+        "prompt": "Apa arti “趁” dalam konteks ini?",
+        "key": "selagi",
+        "options": [
+          "selagi",
+          "tulisan",
+          "berencana"
+        ],
+        "why": "趁 (chèn) berarti selagi."
+      },
+      {
+        "prompt": "Mengapa liburan musim panas itu dianggap kesempatan baik?",
+        "key": "Kakek masih cukup sehat untuk bercerita",
+        "options": [
+          "Kakek baru mulai bekerja",
+          "Kakek masih cukup sehat untuk bercerita",
+          "Stasiun akan dibongkar"
+        ],
+        "why": "趁他身体还不错 menjelaskan kondisi sementara yang dimanfaatkan."
+      },
+      {
+        "prompt": "Bagaimana rekaman diolah menjadi hadiah?",
+        "key": "Diubah menjadi teks lalu buku kecil",
+        "options": [
+          "Dibuat film bioskop",
+          "Dikirim langsung sebagai pesan suara",
+          "Diubah menjadi teks lalu buku kecil"
+        ],
+        "why": "整理成文字 mendahului 做成了一本小书."
+      }
+    ],
+    "review": {
+      "prompt": "趁热吃吧。Kapan sebaiknya dimakan?",
+      "key": "Saat masih panas",
+      "options": [
+        "Saat masih panas",
+        "Sebelum dimasak",
+        "Sesudah dingin"
+      ],
+      "why": "热 menunjukkan kondisi sementara yang sebaiknya dimanfaatkan."
+    },
+    "finalCheck": {
+      "prompt": "趁票还没卖完，赶快订吧。Mengapa perlu segera memesan?",
+      "key": "Tiket masih ada dan bisa habis",
+      "options": [
+        "Tiket sudah habis",
+        "Tiket masih ada dan bisa habis",
+        "Harga pasti turun besok"
+      ],
+      "why": "还没卖完 menandai ketersediaan yang mungkin segera berakhir."
+    },
+    "pinyin": {
+      "text": "nǐ de wénzhāng shénme shíhou jiāo？ wǒ dǎsuàn chèn lǎoshī hái zài xuéxiào， xiān qǐng tā bāng wǒ kànkan kāitóu。",
+      "reading": "wàigōng niánqīng shí zài huǒchē zhàn gōngzuò。 qùnián shǔjià， wǒ chèn tā shēntǐ hái búcuò， qǐng tā jiǎng le jiǎng guòqù de jīnglì。 wǒ yìbiān tīng yìbiān lùyīn， hòulái bǎ lùyīn zhěnglǐ chéng wénzì， zuò chéng le yì běn xiǎo shū， zuòwéi shēngrì lǐwù sòng gěi tā。",
+      "dictation": "chèn tiānqì hái hǎo， wǒmen chūfā ba。",
+      "example": "chèn dàjiā dōu zài， wǒmen pāi zhāng zhàopiān ba。",
+      "fixed": "chèn dàjiā hái zài， wǒmen pāizhào ba。",
+      "model": "wǒ xiǎng chèn nǎinai shēntǐ hái hǎo， jìlù tā niánqīng shí de gùshi， zài bǎ lùyīn zhěnglǐ chéng wénzì。"
+    }
+  },
+  {
+    "title": "Menemukan inti masalah",
+    "goal": "Membedakan hasil yang terukur dari penjelasan yang diajukan.",
+    "rule": "关键在于 + faktor penentu",
+    "note": "在于 menghubungkan pokok masalah dengan hal yang dinilai menentukan. Jika penyebab belum diuji terpisah, gunakan 我认为 untuk menandai bahwa penjelasan masih berupa penilaian.",
+    "example": "我认为关键在于给大家更多选择。",
+    "exampleMeaning": "Menurut saya kuncinya adalah memberi orang lebih banyak pilihan.",
+    "wrong": "关键于在了解需求。",
+    "fixed": "关键在于了解需求。",
+    "tip": "在于 adalah satu kesatuan dan diikuti hal yang dinilai penting.",
+    "task": "Laporkan satu hasil pengamatan lalu berikan tafsiran tanpa menganggapnya fakta pasti.",
+    "model": "小份午餐推出以后，剩饭少了。我认为关键在于学生可以自己选择分量。",
+    "text": "你认为减少浪费的关键是什么？关键在于让大家知道每天到底浪费了多少食物。",
+    "meaning": "Apa kunci mengurangi pemborosan menurutmu? Kuncinya ialah membuat semua orang mengetahui berapa banyak makanan yang benar-benar terbuang setiap hari.",
+    "dictation": "问题在于缺少具体的例子。",
+    "reading": "学校食堂曾经贴出不少节约粮食的标语，效果却不明显。后来食堂每天公布前一天剩下的饭菜有多重，还提供小份的午餐。一个月后，剩饭减少了三成。负责人认为，关键在于让学生有更多选择。",
+    "translation": "Kantin sekolah pernah memasang banyak slogan hemat pangan, tetapi hasilnya kurang terlihat. Kemudian setiap hari kantin mengumumkan berat sisa makanan hari sebelumnya dan menyediakan makan siang porsi kecil. Sebulan kemudian sisa makanan berkurang 30 persen. Menurut pengelola, kuncinya memberi siswa lebih banyak pilihan.",
+    "id": "zh-hsk5-15",
+    "vocab": [
+      [
+        "关键",
+        "kunci",
+        "guānjiàn"
+      ],
+      [
+        "浪费",
+        "pemborosan",
+        "làngfèi"
+      ],
+      [
+        "到底",
+        "sebenarnya",
+        "dàodǐ"
+      ],
+      [
+        "食物",
+        "makanan",
+        "shíwù"
+      ],
+      [
+        "缺少",
+        "kekurangan",
+        "quēshǎo"
+      ],
+      [
+        "食堂",
+        "kantin",
+        "shítáng"
+      ],
+      [
+        "曾经",
+        "pernah",
+        "céngjīng"
+      ],
+      [
+        "节约",
+        "menghemat sumber daya",
+        "jiéyuē"
+      ],
+      [
+        "粮食",
+        "bahan pangan",
+        "liángshí"
+      ],
+      [
+        "标语",
+        "slogan",
+        "biāoyǔ"
+      ],
+      [
+        "效果",
+        "hasil",
+        "xiàoguǒ"
+      ],
+      [
+        "明显",
+        "kentara",
+        "míngxiǎn"
+      ],
+      [
+        "公布",
+        "mengumumkan",
+        "gōngbù"
+      ],
+      [
+        "剩饭",
+        "nasi tersisa",
+        "shèngfàn"
+      ],
+      [
+        "选择",
+        "pilihan",
+        "xuǎnzé"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa kunci yang ditekankan penutur untuk mengurangi pemborosan?",
+        "key": "Mengetahui jumlah makanan terbuang",
+        "options": [
+          "Menambah jam makan",
+          "Mengetahui jumlah makanan terbuang",
+          "Menaikkan harga"
+        ],
+        "why": "到底浪费了多少食物 menunjukkan perlunya mengetahui besaran sebenarnya."
+      },
+      {
+        "prompt": "Kunci ada pada kerja sama • 关键___合作。",
+        "key": "在于",
+        "options": [
+          "至于",
+          "以至于",
+          "在于"
+        ],
+        "why": "在于 menghubungkan kunci persoalan dengan kerja sama."
+      },
+      {
+        "prompt": "Apa arti “关键” dalam konteks ini?",
+        "key": "kunci",
+        "options": [
+          "kunci",
+          "pemborosan",
+          "sebenarnya"
+        ],
+        "why": "关键 (guānjiàn) berarti kunci."
+      },
+      {
+        "prompt": "Berapa persen penurunan sisa makanan setelah sebulan?",
+        "key": "30 persen",
+        "options": [
+          "3 persen",
+          "30 persen",
+          "70 persen"
+        ],
+        "why": "三成 berarti tiga per sepuluh dari jumlah awal."
+      },
+      {
+        "prompt": "Menurut pengelola, apa faktor penentu keberhasilan?",
+        "key": "Siswa mendapat lebih banyak pilihan",
+        "options": [
+          "Jumlah slogan bertambah",
+          "Siswa mendapat lebih banyak pilihan",
+          "Semua porsi diperbesar"
+        ],
+        "why": "负责人认为 menandai penilaian pengelola tentang pilihan porsi."
+      }
+    ],
+    "review": {
+      "prompt": "问题在于时间不够。Apa inti masalah?",
+      "key": "Kekurangan waktu",
+      "options": [
+        "Kelebihan peserta",
+        "Biaya tinggi",
+        "Kekurangan waktu"
+      ],
+      "why": "时间不够 setelah 在于 menjelaskan pokok persoalan."
+    },
+    "finalCheck": {
+      "prompt": "改善服务的关键在于听取顾客的意见。Apa langkah prioritas?",
+      "key": "Menyimak masukan pelanggan",
+      "options": [
+        "Menyimak masukan pelanggan",
+        "Menambah stok",
+        "Mengganti nama toko"
+      ],
+      "why": "听取顾客的意见 menyebut tindakan yang dinilai menentukan."
+    },
+    "pinyin": {
+      "text": "nǐ rènwéi jiǎnshǎo làngfèi de guānjiàn shì shénme？ guānjiàn zàiyú ràng dàjiā zhīdào měitiān dàodǐ làngfèi le duōshao shíwù。",
+      "reading": "xuéxiào shítáng céngjīng tiē chū bùshǎo jiéyuē liángshí de biāoyǔ， xiàoguǒ què bù míngxiǎn。 hòulái shítáng měitiān gōngbù qián yì tiān shèng xià de fàn cài yǒu duō zhòng， hái tígōng xiǎo fèn de wǔ cān。 yí ge yuè hòu， shèngfàn jiǎnshǎo le sān chéng。 fùzérén rènwéi， guānjiàn zàiyú ràng xuésheng yǒu gèng duō xuǎnzé。",
+      "dictation": "wèntí zàiyú quēshǎo jùtǐ de lìzi。",
+      "example": "wǒ rènwéi guānjiàn zàiyú gěi dàjiā gèng duō xuǎnzé。",
+      "fixed": "guānjiàn zàiyú liǎojiě xūqiú。",
+      "model": "xiǎo fèn wǔ cān tuī chū yǐhòu， shèngfàn shǎo le。 wǒ rènwéi guānjiàn zàiyú xuésheng kěyǐ zìjǐ xuǎnzé fènliang。"
+    }
+  },
+  {
+    "title": "Menimbang pilihan karier",
+    "goal": "Menghubungkan perbandingan dengan prioritas pribadi.",
+    "rule": "situasi A。相比之下，situasi B",
+    "note": "Pastikan A sudah disebut agar pembaca mengetahui acuannya. Bandingkan aspek yang sama, lalu jelaskan bobotnya bagi keputusan akhir.",
+    "example": "第一份工作离家远。相比之下，第二份更方便。",
+    "exampleMeaning": "Pekerjaan pertama jauh dari rumah. Dibandingkan dengan itu, pekerjaan kedua lebih praktis.",
+    "wrong": "相比下之，第二份更灵活。",
+    "fixed": "相比之下，第二份更灵活。",
+    "tip": "Ingat urutan tetap 相比之下 di awal perbandingan kedua.",
+    "task": "Bandingkan dua pekerjaan dengan dua kriteria lalu nyatakan prioritasmu.",
+    "model": "第一份工作工资高，路程却很长。相比之下，第二份离家近。我更重视陪家人的时间，所以选第二份。",
+    "text": "这两份工作，你准备选哪一份？相比之下，第二份工资低一些，但更符合我的长期目标。",
+    "meaning": "Dari dua pekerjaan ini, mana yang akan kamu pilih? Sebagai perbandingan, gaji pekerjaan kedua sedikit lebih rendah tetapi lebih sesuai dengan tujuan jangka panjang saya.",
+    "dictation": "相比之下，第二种方法更灵活。",
+    "reading": "第一家公司的工资高，每天却要花两个小时在路上。相比之下，第二家公司离家只有十分钟的路程，还允许每周在家工作一天。小林希望晚上有时间照顾父母，最后接受了第二家公司的邀请。",
+    "translation": "Gaji di perusahaan pertama tinggi, tetapi perjalanan menghabiskan dua jam setiap hari. Sebagai perbandingan, perusahaan kedua hanya sepuluh menit dari rumah dan mengizinkan bekerja dari rumah sehari seminggu. Xiaolin ingin punya waktu merawat orang tuanya pada malam hari sehingga menerima tawaran perusahaan kedua.",
+    "id": "zh-hsk5-16",
+    "vocab": [
+      [
+        "相比之下",
+        "sebagai perbandingan",
+        "xiāngbǐ zhī xià"
+      ],
+      [
+        "工资",
+        "gaji",
+        "gōngzī"
+      ],
+      [
+        "符合",
+        "sesuai dengan",
+        "fúhé"
+      ],
+      [
+        "长期",
+        "jangka panjang",
+        "chángqī"
+      ],
+      [
+        "目标",
+        "tujuan",
+        "mùbiāo"
+      ],
+      [
+        "方法",
+        "metode",
+        "fāngfǎ"
+      ],
+      [
+        "灵活",
+        "fleksibel",
+        "línghuó"
+      ],
+      [
+        "公司",
+        "perusahaan",
+        "gōngsī"
+      ],
+      [
+        "路程",
+        "jarak perjalanan",
+        "lùchéng"
+      ],
+      [
+        "允许",
+        "mengizinkan",
+        "yǔnxǔ"
+      ],
+      [
+        "每周",
+        "setiap pekan",
+        "měizhōu"
+      ],
+      [
+        "照顾",
+        "merawat orang",
+        "zhàogù"
+      ],
+      [
+        "父母",
+        "orang tua",
+        "fùmǔ"
+      ],
+      [
+        "邀请函",
+        "surat undangan",
+        "yāoqǐnghán"
+      ],
+      [
+        "工作",
+        "pekerjaan",
+        "gōngzuò"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pekerjaan kedua menarik meskipun gajinya lebih rendah?",
+        "key": "Lebih sesuai dengan tujuan jangka panjang",
+        "options": [
+          "Bebas tugas",
+          "Lebih sesuai dengan tujuan jangka panjang",
+          "Menawarkan bonus terbesar"
+        ],
+        "why": "更符合我的长期目标 menunjukkan dasar penilaian pribadi."
+      },
+      {
+        "prompt": "Sebagai perbandingan • 相比___，这家更便宜。",
+        "key": "之下",
+        "options": [
+          "以便",
+          "以来",
+          "之下"
+        ],
+        "why": "相比之下 membuka penilaian alternatif berikutnya."
+      },
+      {
+        "prompt": "Apa arti “相比之下” dalam konteks ini?",
+        "key": "sebagai perbandingan",
+        "options": [
+          "sebagai perbandingan",
+          "sesuai dengan",
+          "gaji"
+        ],
+        "why": "相比之下 (xiāngbǐ zhī xià) berarti sebagai perbandingan."
+      },
+      {
+        "prompt": "Seberapa sering perusahaan kedua mengizinkan bekerja di rumah?",
+        "key": "Satu hari seminggu",
+        "options": [
+          "Satu hari sebulan",
+          "Setiap hari",
+          "Satu hari seminggu"
+        ],
+        "why": "每周在家工作一天 berarti sehari dalam setiap minggu."
+      },
+      {
+        "prompt": "Apa prioritas yang menentukan keputusan Xiaolin?",
+        "key": "Waktu merawat orang tua",
+        "options": [
+          "Gaji tertinggi",
+          "Perjalanan paling panjang",
+          "Waktu merawat orang tua"
+        ],
+        "why": "希望晚上有时间照顾父母 mengaitkan kedekatan rumah dengan tanggung jawab keluarga."
+      }
+    ],
+    "review": {
+      "prompt": "Apa yang diperlukan agar 相比之下 jelas bagi pembaca?",
+      "key": "Acuan perbandingan",
+      "options": [
+        "Jumlah uang",
+        "Acuan perbandingan",
+        "Tanggal pasti"
+      ],
+      "why": "之 mengacu pada situasi pembanding yang sudah diketahui."
+    },
+    "finalCheck": {
+      "prompt": "甲每月两千元。相比之下，乙便宜五百元。Berapa harga bulanan 乙?",
+      "key": "1500 yuan",
+      "options": [
+        "2500 yuan",
+        "500 yuan",
+        "1500 yuan"
+      ],
+      "why": "Dua ribu dikurangi selisih lima ratus menghasilkan seribu lima ratus."
+    },
+    "pinyin": {
+      "text": "zhè liǎng fèn gōngzuò， nǐ zhǔnbèi xuǎn nǎ yí fèn？ xiāngbǐ zhī xià， dìèr fèn gōngzī dī yìxiē， dàn gèng fúhé wǒ de chángqī mùbiāo。",
+      "reading": "dì yī jiā gōngsī de gōngzī gāo， měitiān què yào huā liǎng ge xiǎoshí zài lùshàng。 xiāngbǐ zhī xià， dìèr jiā gōngsī lí jiā zhǐyǒu shí fēnzhōng de lùchéng， hái yǔnxǔ měizhōu zàijiā gōngzuò yì tiān。 Xiǎolín xīwàng wǎnshang yǒu shíjiān zhàogù fùmǔ， zuìhòu jiēshòu le dìèr jiā gōngsī de yāoqǐng。",
+      "dictation": "xiāngbǐ zhī xià， dìèr zhǒng fāngfǎ gèng línghuó。",
+      "example": "dì yī fèn gōngzuò lí jiā yuǎn。 xiāngbǐ zhī xià， dìèr fèn gèng fāngbiàn。",
+      "fixed": "xiāngbǐ zhī xià， dìèr fèn gèng línghuó。",
+      "model": "dì yī fèn gōngzuò gōngzī gāo， lùchéng què hěn zhǎng。 xiāngbǐ zhī xià， dìèr fèn lí jiā jìn。 wǒ gèng zhòngshì péi jiā rén de shíjiān， suǒyǐ xuǎn dìèr fèn。"
+    }
+  },
+  {
+    "title": "Melihat manfaat tak terduga",
+    "goal": "Mengungkapkan perubahan penilaian setelah sebuah kejadian.",
+    "rule": "subjek + 倒 + predikat",
+    "note": "倒 dibaca dào dalam fungsi ini. Kata ini menandai hasil atau sudut pandang yang berbeda dari perkiraan, sering dengan nada lebih ringan daripada 反而.",
+    "example": "这次意外倒给了我一个机会。",
+    "exampleMeaning": "Kejadian tak terduga ini justru memberi saya kesempatan.",
+    "wrong": "我觉得这倒次失败很有用。",
+    "fixed": "我觉得这次失败倒很有用。",
+    "tip": "Biarkan frasa subjek 这次失败 utuh sebelum 倒.",
+    "task": "Tulis kendala yang ternyata membuka peluang, lalu jelaskan tindak lanjutnya.",
+    "model": "那天导游没来，我只好自己介绍。这次经历倒让我发现自己喜欢讲故事。后来我参加了培训。",
+    "text": "最近工作顺利吗？任务多了，压力自然也大了。不过，这倒让我学会了安排时间。",
+    "meaning": "Bagaimana pekerjaan belakangan ini? Tugas bertambah dan tekanan tentu meningkat. Namun justru ini membuat saya belajar mengatur waktu.",
+    "dictation": "这次失败倒让我看清了问题。",
+    "reading": "小陈第一次带团时，原来安排的导游生病了。他只好自己介绍这座城市，没想到游客倒很喜欢他讲的生活小事。回去以后，他把这些故事整理起来，设计了一条以普通居民的生活为主题的路线。",
+    "translation": "Saat Xiaochen pertama kali memimpin rombongan, pemandu yang dijadwalkan sakit. Ia terpaksa memperkenalkan kota sendiri. Di luar dugaan, wisatawan justru menyukai kisah kesehariannya. Sepulangnya ia menyusun cerita itu dan merancang rute bertema kehidupan warga biasa.",
+    "id": "zh-hsk5-17",
+    "vocab": [
+      [
+        "压力",
+        "tekanan",
+        "yālì"
+      ],
+      [
+        "顺利",
+        "lancar",
+        "shùnlì"
+      ],
+      [
+        "自然",
+        "dengan sendirinya",
+        "zìrán"
+      ],
+      [
+        "安排",
+        "mengatur",
+        "ānpái"
+      ],
+      [
+        "失败",
+        "kegagalan",
+        "shībài"
+      ],
+      [
+        "看清",
+        "melihat dengan jelas",
+        "kànqīng"
+      ],
+      [
+        "带团",
+        "memimpin rombongan",
+        "dàituán"
+      ],
+      [
+        "导游",
+        "pemandu wisata",
+        "dǎoyóu"
+      ],
+      [
+        "只好",
+        "terpaksa",
+        "zhǐhǎo"
+      ],
+      [
+        "游客",
+        "wisatawan",
+        "yóukè"
+      ],
+      [
+        "生活",
+        "kehidupan",
+        "shēnghuó"
+      ],
+      [
+        "小事",
+        "hal sepele",
+        "xiǎoshì"
+      ],
+      [
+        "设计",
+        "merancang",
+        "shèjì"
+      ],
+      [
+        "主题",
+        "tema",
+        "zhǔtí"
+      ],
+      [
+        "路线",
+        "rute",
+        "lùxiàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa manfaat tak terduga dari tekanan kerja?",
+        "key": "Belajar mengatur waktu",
+        "options": [
+          "Jumlah pekerjaan berkurang",
+          "Gaji bertambah",
+          "Belajar mengatur waktu"
+        ],
+        "why": "倒 memperkenalkan manfaat berupa 学会了安排时间."
+      },
+      {
+        "prompt": "Justru menemukan kesempatan • 这次失败___给了我新的机会。",
+        "key": "倒",
+        "options": [
+          "从而却",
+          "倒",
+          "以及"
+        ],
+        "why": "倒 menandai manfaat yang tidak diduga dari kegagalan."
+      },
+      {
+        "prompt": "Apa arti “压力” dalam konteks ini?",
+        "key": "tekanan",
+        "options": [
+          "dengan sendirinya",
+          "lancar",
+          "tekanan"
+        ],
+        "why": "压力 (yālì) berarti tekanan."
+      },
+      {
+        "prompt": "Apa yang memaksa Xiaochen memperkenalkan kota sendiri?",
+        "key": "Pemandu sakit",
+        "options": [
+          "Pemandu sakit",
+          "Pemandu kehilangan peta",
+          "Rombongan terlambat"
+        ],
+        "why": "导游生病了 menjelaskan mengapa ia harus menggantikan pemandu."
+      },
+      {
+        "prompt": "Apa tindak lanjut atas respons positif wisatawan?",
+        "key": "Merancang rute kehidupan warga",
+        "options": [
+          "Merancang rute kehidupan warga",
+          "Membatalkan wisata",
+          "Membuka toko suvenir"
+        ],
+        "why": "设计了一条…路线 menunjukkan cerita sehari-hari diubah menjadi tema rute."
+      }
+    ],
+    "review": {
+      "prompt": "Bagaimana membaca 倒 dalam 这倒是个好办法？",
+      "key": "dào",
+      "options": [
+        "dǎo",
+        "dāo",
+        "dào"
+      ],
+      "why": "Sebagai penanda penilaian yang agak tak terduga, 倒 bernada empat."
+    },
+    "finalCheck": {
+      "prompt": "他没能参加比赛，倒认识了几位新朋友。Apa manfaat tak terduga?",
+      "key": "Mendapat kenalan baru",
+      "options": [
+        "Mendapat kenalan baru",
+        "Menerima hadiah lomba",
+        "Menjadi juara"
+      ],
+      "why": "倒 mengantar perkenalan baru walaupun ia gagal ikut lomba."
+    },
+    "pinyin": {
+      "text": "zuìjìn gōngzuò shùnlì ma？ rènwù duō le， yālì zìrán yě dà le。 bùguò， zhè dào ràng wǒ xuéhuì le ānpái shíjiān。",
+      "reading": "Xiǎo Chén dì yī cì dàituán shí， yuánlái ānpái de dǎoyóu shēngbìng le。 tā zhǐhǎo zìjǐ jièshào zhè zuò chéng shì， méi xiǎngdào yóukè dào hěn xǐhuan tā jiǎng de shēnghuó xiǎoshì。 huíqù yǐhòu， tā bǎ zhè xiē gùshi zhěnglǐ qǐlái， shèjì le yì tiáo yǐ pǔtōng jūmín de shēnghuó wéi zhǔtí de lùxiàn。",
+      "dictation": "zhècì shībài dào ràng wǒ kànqīng le wèntí。",
+      "example": "zhècì yìwài dào gěi le wǒ yí ge jīhuì。",
+      "fixed": "wǒ juéde zhècì shībài dào hěn yǒu yòng。",
+      "model": "nà tiān dǎoyóu méi lái， wǒ zhǐhǎo zìjǐ jièshào。 zhècì jīnglì dào ràng wǒ fāxiàn zìjǐ xǐhuan jiǎng gùshi。 hòulái wǒ cānjiā le péixùn。"
+    }
+  },
+  {
+    "title": "Memahami petunjuk yang baru terjawab",
+    "goal": "Menafsirkan sebuah pengamatan setelah mendapat informasi baru.",
+    "rule": "alasan yang baru diketahui，难怪 + pengamatan",
+    "note": "难怪 menyatakan sesuatu kini masuk akal bagi penutur. Letakkan hal yang semula membingungkan sesudahnya. 原来 dapat mengantar penemuan penyebab.",
+    "example": "原来他在开会，难怪没接电话。",
+    "exampleMeaning": "Ternyata ia sedang rapat, pantas tidak menjawab telepon.",
+    "wrong": "原来开会他在，难怪没接电话。",
+    "fixed": "原来他在开会，难怪没接电话。",
+    "tip": "Sesudah 原来 gunakan urutan subjek lalu kegiatan yang sedang berlangsung.",
+    "task": "Ceritakan petunjuk yang kamu amati dan fakta yang menjelaskannya.",
+    "model": "我看见门口有很多箱子。原来他们明天要搬家，难怪今天这么忙。",
+    "text": "他们明天就要搬走了，你知道吗？难怪我今天看见门口放着那么多箱子。",
+    "meaning": "Mereka akan pindah besok, kamu tahu? Pantas saja hari ini saya melihat begitu banyak kotak di depan pintu.",
+    "dictation": "难怪他一直没接电话。",
+    "reading": "每次经过那条小路，我总能看见一位老人拿着本子记东西。后来才知道，他在记录不同季节来这里的鸟。难怪他总是天刚亮就出门，还随身带着一副望远镜。",
+    "translation": "Setiap melewati jalan kecil itu, saya selalu melihat seorang lansia mencatat sesuatu. Belakangan saya tahu ia mencatat burung yang datang pada musim berbeda. Pantas saja ia selalu keluar saat fajar dan membawa teropong.",
+    "id": "zh-hsk5-18",
+    "vocab": [
+      [
+        "难怪",
+        "pantas saja",
+        "nánguài"
+      ],
+      [
+        "搬走",
+        "pindah pergi",
+        "bānzǒu"
+      ],
+      [
+        "门口",
+        "depan pintu",
+        "ménkǒu"
+      ],
+      [
+        "箱子",
+        "kotak",
+        "xiāngzi"
+      ],
+      [
+        "一直",
+        "terus",
+        "yìzhí"
+      ],
+      [
+        "接电话",
+        "menjawab telepon",
+        "jiē diànhuà"
+      ],
+      [
+        "经过",
+        "melewati",
+        "jīngguò"
+      ],
+      [
+        "小路",
+        "jalan kecil",
+        "xiǎolù"
+      ],
+      [
+        "老人",
+        "lansia",
+        "lǎorén"
+      ],
+      [
+        "本子",
+        "buku catatan",
+        "běnzi"
+      ],
+      [
+        "不同",
+        "berbeda",
+        "bùtóng"
+      ],
+      [
+        "季节",
+        "musim",
+        "jìjié"
+      ],
+      [
+        "天亮",
+        "fajar",
+        "tiānliàng"
+      ],
+      [
+        "随身",
+        "dibawa serta",
+        "suíshēn"
+      ],
+      [
+        "望远镜",
+        "teropong",
+        "wàngyuǎnjìng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa kotak-kotak di depan pintu kini terasa masuk akal?",
+        "key": "Penghuni akan pindah besok",
+        "options": [
+          "Penghuni akan pindah besok",
+          "Ada pameran buku",
+          "Pintu sedang diperbaiki"
+        ],
+        "why": "明天就要搬走了 memberi penjelasan baru atas pengamatan penutur."
+      },
+      {
+        "prompt": "Pantas saja • 原来他生病了，___没来。",
+        "key": "难怪",
+        "options": [
+          "难怪",
+          "万一",
+          "否则"
+        ],
+        "why": "难怪 menunjukkan ketidakhadiran kini bisa dipahami."
+      },
+      {
+        "prompt": "Apa arti “难怪” dalam konteks ini?",
+        "key": "pantas saja",
+        "options": [
+          "pantas saja",
+          "pindah pergi",
+          "depan pintu"
+        ],
+        "why": "难怪 (nánguài) berarti pantas saja."
+      },
+      {
+        "prompt": "Apa yang dicatat lansia itu?",
+        "key": "Burung yang datang pada musim berbeda",
+        "options": [
+          "Harga teropong",
+          "Burung yang datang pada musim berbeda",
+          "Jumlah orang lewat"
+        ],
+        "why": "记录不同季节来这里的鸟 menyebut objek pengamatan dan variasi musim."
+      },
+      {
+        "prompt": "Perilaku mana menjadi jelas setelah kegiatan lansia diketahui?",
+        "key": "Keluar saat fajar membawa teropong",
+        "options": [
+          "Berjalan hanya malam hari",
+          "Berjualan di pasar",
+          "Keluar saat fajar membawa teropong"
+        ],
+        "why": "难怪 mengantar dua petunjuk berupa 天刚亮 dan 望远镜."
+      }
+    ],
+    "review": {
+      "prompt": "难怪你这么高兴 setelah mendengar kabar baik menunjukkan apa?",
+      "key": "Penutur kini memahami kegembiraan itu",
+      "options": [
+        "Penutur menolak berita",
+        "Penutur kini memahami kegembiraan itu",
+        "Penutur meminta maaf"
+      ],
+      "why": "难怪 mengungkap pemahaman setelah tahu alasannya."
+    },
+    "finalCheck": {
+      "prompt": "原来昨天是节日，难怪街上这么热闹。Pengamatan mana yang kini terjelaskan?",
+      "key": "Jalan ramai",
+      "options": [
+        "Toko tutup semua",
+        "Jalan ramai",
+        "Jalan kosong"
+      ],
+      "why": "Sesudah 难怪 terdapat pengamatan 街上这么热闹."
+    },
+    "pinyin": {
+      "text": "tāmen míngtiān jiùyào bānzǒu le， nǐ zhīdào ma？ nánguài wǒ jīntiān kànjiàn ménkǒu fàng zhe nàme duō xiāngzi。",
+      "reading": "měi cì jīngguò nà tiáo xiǎolù， wǒ zǒng néng kànjiàn yí wèi lǎorén ná zhe běnzi jì dōngxi。 hòulái cái zhīdào， tā zài jìlù bùtóng jìjié lái zhèlǐ de niǎo。 nánguài tā zǒng shì tiān gāng liàng jiù chūmén， hái suíshēn dài zhe yí fù wàngyuǎnjìng。",
+      "dictation": "nánguài tā yìzhí méi jiē diànhuà。",
+      "example": "yuánlái tā zài kāihuì， nánguài méi jiē diànhuà。",
+      "fixed": "yuánlái tā zài kāihuì， nánguài méi jiē diànhuà。",
+      "model": "wǒ kànjiàn ménkǒu yǒu hěn duō xiāngzi。 yuánlái tāmen míngtiān yào bānjiā， nánguài jīntiān zhème máng。"
+    }
+  },
+  {
+    "title": "Merinci proposal kegiatan",
+    "goal": "Menghubungkan unsur yang setara dan menjelaskan tujuan pelaksanaan.",
+    "rule": "A、B 以及 C / tindakan，以便 + tujuan",
+    "note": "以及 menyatukan unsur sejenis dalam daftar tertulis. 以便 menjelaskan apa yang menjadi lebih mudah atau mungkin setelah tindakan dilakukan.",
+    "example": "请说明活动的时间、地点以及费用。",
+    "exampleMeaning": "Mohon jelaskan waktu, lokasi, serta biaya kegiatan.",
+    "wrong": "请说明以及时间、地点费用。",
+    "fixed": "请说明时间、地点以及费用。",
+    "tip": "Tempatkan 以及 sebelum unsur terakhir dari daftar.",
+    "task": "Ajukan program bersama dengan dua kebutuhan, satu risiko, dan solusi praktis.",
+    "model": "我们需要书架以及志愿者。为了保护课本，建议把书架放在楼内，以便大家下雨时也能来换书。",
+    "text": "你觉得这份建议书还缺什么？除了说明好处以外，还应该指出可能遇到的困难以及解决办法。",
+    "meaning": "Menurutmu apa yang masih kurang dalam proposal ini? Selain menerangkan manfaat, sebaiknya jelaskan juga kesulitan yang mungkin muncul serta solusinya.",
+    "dictation": "我们需要考虑成本以及风险。",
+    "reading": "学生会建议在校园里设置旧书架，以便同学们自由交换课本。老师支持这个想法，同时也提出了两个问题，谁来整理书架，以及下雨时怎样保护这些书。学生会随后决定把书架放在楼内，并安排志愿者轮流管理。",
+    "translation": "Organisasi siswa mengusulkan rak buku bekas di kampus agar siswa bebas bertukar buku pelajaran. Guru mendukung gagasan itu sambil mengajukan dua pertanyaan, yaitu siapa yang menata rak serta bagaimana melindungi buku saat hujan. Organisasi siswa lalu memilih menaruh rak di dalam gedung dan menugaskan relawan bergiliran mengelolanya.",
+    "id": "zh-hsk5-19",
+    "vocab": [
+      [
+        "以及",
+        "serta",
+        "yǐjí"
+      ],
+      [
+        "建议书",
+        "proposal",
+        "jiànyìshū"
+      ],
+      [
+        "指出",
+        "mengemukakan",
+        "zhǐchū"
+      ],
+      [
+        "困难",
+        "kesulitan",
+        "kùnnán"
+      ],
+      [
+        "成本",
+        "biaya produksi",
+        "chéngběn"
+      ],
+      [
+        "风险",
+        "risiko",
+        "fēngxiǎn"
+      ],
+      [
+        "学生会",
+        "organisasi siswa",
+        "xuéshēnghuì"
+      ],
+      [
+        "校园",
+        "kampus",
+        "xiàoyuán"
+      ],
+      [
+        "设置",
+        "menyediakan",
+        "shèzhì"
+      ],
+      [
+        "以便",
+        "agar",
+        "yǐbiàn"
+      ],
+      [
+        "自由",
+        "bebas",
+        "zìyóu"
+      ],
+      [
+        "课本",
+        "buku pelajaran",
+        "kèběn"
+      ],
+      [
+        "保护",
+        "melindungi",
+        "bǎohù"
+      ],
+      [
+        "随后",
+        "sesudahnya",
+        "suíhòu"
+      ],
+      [
+        "志愿者",
+        "relawan",
+        "zhìyuànzhě"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang perlu ditambahkan selain manfaat dalam proposal?",
+        "key": "Potensi kesulitan dan solusi",
+        "options": [
+          "Potensi kesulitan dan solusi",
+          "Riwayat semua anggota",
+          "Daftar undangan"
+        ],
+        "why": "困难以及解决办法 memasangkan masalah dengan cara mengatasinya."
+      },
+      {
+        "prompt": "Lengkapi daftar formal • 请列出时间、地点___参加人数。",
+        "key": "以及",
+        "options": [
+          "以及",
+          "从而",
+          "以免"
+        ],
+        "why": "以及 menyambungkan unsur terakhir yang setara."
+      },
+      {
+        "prompt": "Apa arti “以及” dalam konteks ini?",
+        "key": "serta",
+        "options": [
+          "serta",
+          "proposal",
+          "mengemukakan"
+        ],
+        "why": "以及 (yǐjí) berarti serta."
+      },
+      {
+        "prompt": "Mengapa rak akhirnya ditempatkan di dalam gedung?",
+        "key": "Melindungi buku dari hujan",
+        "options": [
+          "Melindungi buku dari hujan",
+          "Membatasi pertukaran",
+          "Menghindari relawan"
+        ],
+        "why": "Keputusan lokasi menjawab pertanyaan 怎样保护这些书 saat hujan."
+      },
+      {
+        "prompt": "Bagaimana persoalan pengelolaan rak ditangani?",
+        "key": "Relawan bergiliran",
+        "options": [
+          "Relawan bergiliran",
+          "Setiap buku disimpan terkunci",
+          "Guru membayar petugas luar"
+        ],
+        "why": "安排志愿者轮流管理 menjelaskan pembagian tanggung jawab."
+      }
+    ],
+    "review": {
+      "prompt": "Mana pasangan dua unsur setara?",
+      "key": "成本以及风险",
+      "options": [
+        "虽然以及但是",
+        "因为以及所以",
+        "成本以及风险"
+      ],
+      "why": "Biaya dan risiko sama-sama nomina yang dapat didaftar."
+    },
+    "finalCheck": {
+      "prompt": "请带好护照、机票以及酒店地址。Mana yang masih kurang jika paspor dan tiket sudah dibawa?",
+      "key": "Alamat hotel",
+      "options": [
+        "Kamera",
+        "Surat undangan",
+        "Alamat hotel"
+      ],
+      "why": "酒店地址 menutup daftar tiga benda atau informasi yang diperlukan."
+    },
+    "pinyin": {
+      "text": "nǐ juéde zhè fèn jiànyìshū hái quē shénme？ chúle shuō míng hǎochu yǐwài， hái yīnggāi zhǐchū kěnéng yùdào de kùnnán yǐjí jiějué bànfǎ。",
+      "reading": "xuéshēnghuì jiànyì zài xiàoyuán lǐ shèzhì jiù shūjià， yǐbiàn tóngxuémen zìyóu jiāohuàn kèběn。 lǎoshī zhī chí zhè ge xiǎng fǎ， tóngshí yě tíchū le liǎng ge wèntí， shéi lái zhěnglǐ shūjià， yǐjí xiàyǔ shí zěn yàng bǎohù zhè xiē shū。 xuéshēnghuì suíhòu juédìng bǎ shūjià fàng zài lóu nèi， bìng ānpái zhìyuànzhě lúnliú guǎn lǐ。",
+      "dictation": "wǒmen xūyào kǎolǜ chéngběn yǐjí fēngxiǎn。",
+      "example": "qǐng shuō míng huódòng de shíjiān、 dìdiǎn yǐjí fèiyòng。",
+      "fixed": "qǐng shuō míng shíjiān、 dìdiǎn yǐjí fèiyòng。",
+      "model": "wǒmen xūyào shūjià yǐjí zhìyuànzhě。 wèile bǎohù kèběn， jiànyì bǎ shūjià fàng zài lóu nèi， yǐbiàn dàjiā xiàyǔ shí yě néng lái huàn shū。"
+    }
+  },
+  {
+    "title": "Proyek akhir • Menilai uji coba",
+    "goal": "Menulis rekomendasi yang mempertimbangkan manfaat, keterbatasan data, dan langkah berikutnya.",
+    "rule": "总体来看 + penilaian。尽管…却…。因此，建议…",
+    "note": "Pisahkan data dari interpretasi. Sebutkan siapa yang menjawab survei, hitung tanggapan yang tersisa, dan jelaskan pendapat siapa yang belum terwakili. Usulkan ukuran keberhasilan untuk tahap berikutnya.",
+    "example": "总体来看，计划有一定效果，但样本有限。",
+    "exampleMeaning": "Secara keseluruhan program ini cukup berhasil, tetapi sampelnya terbatas.",
+    "wrong": "总体来，效果看不错。",
+    "fixed": "总体来看，效果不错。",
+    "tip": "Gunakan frasa lengkap 总体来看 sebelum ringkasan penilaian.",
+    "task": "Tulis memo 160–220 Hanzi dari data berbagi sepeda dalam bacaan. Cantumkan hasil tiga kelompok, keterbatasan sampel, usulan, dan ukuran keberhasilan. Sampaikan juga rekomendasimu secara lisan.",
+    "model": "学校在两栋宿舍楼试行了一个月的自行车共享计划。八十名参加者中，六十人认为上课更方便了，十二人觉得没有变化，其余八人反映早上经常借不到车。总体来看，这项计划给多数参加者带来了方便。不过，调查没有包括未参加的同学，因此还不能判断全校的需求。我建议先了解他们没有参加的原因，同时在早上增加车辆。一个月后，我们可以比较调整前后借不到车的人数，再决定是否扩大规模。",
+    "text": "试验结束了，你赞成继续吗？总体来看，效果值得肯定。不过，在扩大规模之前，还需要了解没有参加的人的意见。",
+    "meaning": "Uji coba sudah berakhir, apakah kamu mendukung kelanjutannya? Secara umum, hasilnya patut diapresiasi. Namun sebelum memperluas cakupan, kita masih perlu mengetahui pendapat orang yang tidak ikut.",
+    "dictation": "总体来看，这项措施值得保留。",
+    "reading": "学校在两栋宿舍楼试行了一个月的自行车共享计划。参加的八十人中，六十人认为上课更方便了，十二人觉得没有变化，其余的人反映早上经常借不到车。由于调查只包括参加者，学生会建议先了解其他同学的需求，再决定是否把计划推广到全校。",
+    "translation": "Sekolah menguji program berbagi sepeda di dua gedung asrama selama sebulan. Dari 80 peserta, 60 merasa pergi ke kelas lebih mudah, 12 merasa tidak ada perubahan, dan sisanya melaporkan sering tidak kebagian sepeda pada pagi hari. Karena survei hanya mencakup peserta, organisasi siswa menyarankan meninjau kebutuhan siswa lain sebelum memutuskan perluasan ke seluruh sekolah.",
+    "id": "zh-hsk5-20",
+    "vocab": [
+      [
+        "总体来看",
+        "secara keseluruhan",
+        "zǒngtǐ lái kàn"
+      ],
+      [
+        "试验",
+        "uji coba",
+        "shìyàn"
+      ],
+      [
+        "赞成",
+        "mendukung",
+        "zànchéng"
+      ],
+      [
+        "值得",
+        "layak",
+        "zhíde"
+      ],
+      [
+        "肯定",
+        "pengakuan",
+        "kěndìng"
+      ],
+      [
+        "扩大",
+        "memperluas",
+        "kuòdà"
+      ],
+      [
+        "规模",
+        "skala",
+        "guīmó"
+      ],
+      [
+        "措施",
+        "langkah kebijakan",
+        "cuòshī"
+      ],
+      [
+        "宿舍",
+        "asrama",
+        "sùshè"
+      ],
+      [
+        "试行",
+        "menguji penerapan",
+        "shìxíng"
+      ],
+      [
+        "共享",
+        "berbagi pemakaian",
+        "gòngxiǎng"
+      ],
+      [
+        "其余",
+        "sisanya",
+        "qíyú"
+      ],
+      [
+        "反映",
+        "melaporkan",
+        "fǎnyìng"
+      ],
+      [
+        "包括",
+        "mencakup",
+        "bāokuò"
+      ],
+      [
+        "全校",
+        "seluruh sekolah",
+        "quánxiào"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Pendapat siapa yang masih diperlukan sebelum memperluas program?",
+        "key": "Orang yang belum ikut",
+        "options": [
+          "Hanya penyelenggara",
+          "Orang yang belum ikut",
+          "Hanya peserta yang puas"
+        ],
+        "why": "没有参加的人 adalah kelompok yang ingin didengar penutur."
+      },
+      {
+        "prompt": "Tandai penilaian umum • ___，这次试验很成功。",
+        "key": "总体来看",
+        "options": [
+          "总体来看",
+          "以免",
+          "尽管"
+        ],
+        "why": "总体来看 mengantar penilaian keseluruhan."
+      },
+      {
+        "prompt": "Apa arti “总体来看” dalam konteks ini?",
+        "key": "secara keseluruhan",
+        "options": [
+          "mendukung",
+          "secara keseluruhan",
+          "uji coba"
+        ],
+        "why": "总体来看 (zǒngtǐ lái kàn) berarti secara keseluruhan."
+      },
+      {
+        "prompt": "Berapa peserta sering tidak kebagian sepeda pada pagi hari?",
+        "key": "8",
+        "options": [
+          "20",
+          "12",
+          "8"
+        ],
+        "why": "Dari 80 peserta, 60 merasakan kemudahan dan 12 tidak merasakan perubahan. Sisanya 8."
+      },
+      {
+        "prompt": "Mengapa perluasan ke seluruh sekolah belum langsung disarankan?",
+        "key": "Survei hanya mencakup peserta",
+        "options": [
+          "Tidak ada yang merasa terbantu",
+          "Semua peserta menolak",
+          "Survei hanya mencakup peserta"
+        ],
+        "why": "只包括参加者 berarti kebutuhan siswa lain belum terwakili."
+      }
+    ],
+    "review": {
+      "prompt": "Apa kalimat yang membatasi generalisasi hasil survei?",
+      "key": "调查只包括参加者。",
+      "options": [
+        "效果一定很好。",
+        "所有人都同意。",
+        "调查只包括参加者。"
+      ],
+      "why": "只 membatasi siapa yang terwakili dalam data."
+    },
+    "finalCheck": {
+      "prompt": "收回九十份问卷，五十四人支持，十八人反对，其余人没表态。Berapa persen responden tidak menyatakan sikap?",
+      "key": "20 persen",
+      "options": [
+        "40 persen",
+        "60 persen",
+        "20 persen"
+      ],
+      "why": "Sisa 18 dari 90 responden setara dengan 20 persen."
+    },
+    "pinyin": {
+      "text": "shìyàn jiéshù le， nǐ zànchéng jìxù ma？ zǒngtǐ lái kàn， xiàoguǒ zhíde kěndìng。 bùguò， zài kuòdà guīmó zhīqián， hái xūyào liǎojiě méiyǒu cānjiā de rén de yìjiàn。",
+      "reading": "xuéxiào zài liǎng dòng sùshè lóu shìxíng le yí ge yuè de zìxíngchē gòngxiǎng jìhuà。 cānjiā de bā shí rén zhōng， liù shí rén rènwéi shàngkè gèng fāngbiàn le， shí’èr rén juéde méiyǒu biànhuà， qíyú de rén fǎnyìng zǎoshang jīngcháng jiè bu dào chē。 yóuyú diàochá zhǐ bāokuò cānjiāzhě， xuéshēnghuì jiànyì xiān liǎojiě qítā tóngxué de xūqiú， zài juédìng shìfǒu bǎ jìhuà tuīguǎng dào quánxiào。",
+      "dictation": "zǒngtǐ lái kàn， zhè xiàng cuòshī zhíde bǎoliú。",
+      "example": "zǒngtǐ lái kàn， jìhuà yǒu yídìng xiàoguǒ， dàn yàngběn yǒuxiàn。",
+      "fixed": "zǒngtǐ lái kàn， xiàoguǒ búcuò。",
+      "model": "xuéxiào zài liǎng dòng sùshè lóu shìxíng le yí ge yuè de zìxíngchē gòngxiǎng jìhuà。 bā shí míng cānjiāzhě zhōng， liù shí rén rènwéi shàngkè gèng fāngbiàn le， shí’èr rén juéde méiyǒu biànhuà， qíyú bā rén fǎnyìng zǎoshang jīngcháng jiè bu dào chē。 zǒngtǐ lái kàn， zhè xiàng jìhuà gěi duōshù cānjiāzhě dài lái le fāngbiàn。 bùguò， diàochá méiyǒu bāokuò wèi cānjiā de tóngxué， yīncǐ hái bù néng pànduàn quánxiào de xūqiú。 wǒ jiànyì xiān liǎojiě tāmen méiyǒu cānjiā de yuányīn， tóngshí zài zǎoshang zēngjiā chēliàng。 yí ge yuè hòu， wǒmen kěyǐ bǐjiào tiáozhěng qiánhòu jiè bu dào chē de rénshù， zài juédìng shìfǒu kuòdà guīmó。"
+    }
+  }
+]

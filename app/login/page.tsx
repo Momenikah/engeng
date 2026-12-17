@@ -4,7 +4,7 @@ import { getCurrentUser } from "@/lib/auth";
 import LoginForm from "./LoginForm";
 
 const HIGHLIGHTS = [
-  { icon: "🎬", title: "Video Pelajaran", desc: "Video belajar per bahasa — Inggris, Mandarin, Arab, Jepang, Korea." },
+  { icon: "📚", title: "Materi", desc: "Pelajari bahasa Inggris dari level A1 dengan audio, contoh, dan latihan." },
   { icon: "✍️", title: "Latihan Soal", desc: "Dinilai otomatis, lengkap dengan pembahasan tiap soal." },
   { icon: "📈", title: "Riwayat Nilai", desc: "Pantau rata-rata dan progres belajarmu." },
 ];
@@ -33,7 +33,7 @@ export default async function LoginPage() {
             Podcast Bahasa
           </h1>
           <p className="mt-3 max-w-sm text-white/80">
-            Dengarkan, pahami, dan latih kemampuan bahasamu melalui video pelajaran serta latihan listening dan soal
+            Dengarkan, pahami, dan latih kemampuan bahasamu melalui materi serta latihan listening dan soal
             berpenilaian otomatis, dalam satu tempat.
           </p>
         </div>
@@ -65,7 +65,7 @@ export default async function LoginPage() {
             </div>
             <h1 className="mt-3 text-2xl font-bold">Podcast Bahasa</h1>
             <p className="muted mt-1 text-sm">
-              Video pelajaran &amp; latihan soal banyak bahasa.
+              Materi &amp; latihan soal banyak bahasa.
             </p>
           </div>
 

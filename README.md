@@ -159,7 +159,7 @@ dipertahankan sebagai fondasi untuk **membuat audio listening pada ujian online*
 - `lib/voicestudio.ts` — adapter API VoiceStudio (sintesis suara, daftar suara).
 - `lib/audio-storage.ts` + tabel `learning_audio` — penyimpanan MP3 beserta metadata.
 - `POST /api/speech` dan `GET /api/speech/voices` — **khusus admin**; membuat dan
-  menyimpan MP3 (bahasa: Inggris, Mandarin, Jepang, Arab, Korea).
+  menyimpan MP3 (bahasa: Inggris, Mandarin, Jepang, Arab, Korea, Jerman, Belanda).
 - `GET /api/speech/[id]` — memutar/mengunduh audio tersimpan (cek sesi & izin,
   mendukung Range untuk pemutar audio). `DELETE` hanya untuk pemiliknya.
 
@@ -194,7 +194,7 @@ container (localhost mengarah ke container itu sendiri); set URL host yang sesua
 Untuk komputer tanpa GPU khusus, proses CPU bisa lambat. API membatasi teks ke
 1.000 karakter, hasil ke 20 MiB, 100 audio per pemilik, 5 permintaan/menit, dan satu
 pembuatan audio pada satu waktu. Batas waktu penyedia 5 menit. Model multibahasa
-harus dipasang dan kualitas kelima bahasa perlu diuji pada model/suara terpilih.
+harus dipasang dan kualitas ketujuh bahasa perlu diuji pada model/suara terpilih.
 Periksa lisensi model sebelum memakai hasil untuk materi komersial.
 
 Validasi: `node --test scripts/speech.test.cjs scripts/auth-security.test.cjs` dan

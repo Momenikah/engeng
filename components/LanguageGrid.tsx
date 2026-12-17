@@ -3,7 +3,7 @@ import { LANGUAGES, type LanguageCode } from "@/lib/catalog-public";
 
 /**
  * Kartu pemilihan bahasa — level pertama dari "menu tree" (Bahasa → item).
- * Dipakai di Video Pelajaran dan Latihan Soal.
+ * Dipakai di Materi dan Latihan Soal.
  */
 export default function LanguageGrid({
   basePath,
@@ -22,6 +22,9 @@ export default function LanguageGrid({
     zh: "#dc2626",
     ar: "#059669",
     ja: "#db2777",
+    nl: "#ea580c",
+    tr: "#dc2626",
+    de: "#b45309",
     ko: "#0ea5e9",
   };
 

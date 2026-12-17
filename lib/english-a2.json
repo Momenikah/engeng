@@ -1,0 +1,3062 @@
+[
+  {
+    "title": "Rutinitas yang berubah",
+    "goal": "Membedakan kebiasaan dari keadaan sementara.",
+    "rule": "Simple present dan present continuous",
+    "note": "Untuk kebiasaan, gunakan kata kerja dasar atau tambahkan -s setelah he, she, it. Untuk kegiatan sementara, gunakan am, is, atau are dan kata kerja berakhiran -ing. Perhatikan penanda waktu seperti usually dan this week.",
+    "example": "I usually cook, but today I’m eating out.",
+    "exampleMeaning": "Saya biasanya memasak, tetapi hari ini saya makan di luar.",
+    "wrong": "She is take the bus today.",
+    "fixed": "She is taking the bus today.",
+    "tip": "Setelah is, kegiatan yang sedang berlangsung memakai bentuk -ing.",
+    "task": "Ceritakan kebiasaan perjalananmu dan perubahan minggu ini beserta alasannya.",
+    "model": "I usually walk to school. This week I’m going by car because my foot hurts.",
+    "text": "I usually cycle to work, but this week I'm taking the bus. My bike is at the repair shop.",
+    "meaning": "Saya biasanya bersepeda ke kantor, tetapi minggu ini saya naik bus. Sepeda saya sedang di bengkel.",
+    "dictation": "The bus is running late.",
+    "reading": "On weekdays, Nora leaves her flat at seven. She normally has coffee at the station before work. Today the café is closed, so she is buying a drink from a machine. Her train is already on the platform. She has just two minutes to catch it.",
+    "translation": "Pada hari kerja Nora keluar dari apartemen pukul tujuh. Biasanya ia minum kopi di stasiun sebelum bekerja. Hari ini kafe tutup, jadi ia membeli minuman dari mesin. Keretanya sudah di peron. Ia hanya punya dua menit untuk mengejarnya.",
+    "id": "en-a2-1",
+    "vocab": [
+      [
+        "cycle",
+        "bersepeda"
+      ],
+      [
+        "repair shop",
+        "bengkel"
+      ],
+      [
+        "normally",
+        "biasanya"
+      ],
+      [
+        "this week",
+        "minggu ini"
+      ],
+      [
+        "machine",
+        "mesin"
+      ],
+      [
+        "catch a train",
+        "mengejar kereta"
+      ],
+      [
+        "already",
+        "sudah"
+      ],
+      [
+        "at present",
+        "saat ini"
+      ],
+      [
+        "run late",
+        "terlambat"
+      ],
+      [
+        "platform",
+        "peron"
+      ],
+      [
+        "closed",
+        "tutup"
+      ],
+      [
+        "on weekdays",
+        "pada hari kerja"
+      ],
+      [
+        "temporary",
+        "sementara"
+      ],
+      [
+        "commute",
+        "bepergian rutin ke tempat kerja"
+      ],
+      [
+        "habit",
+        "kebiasaan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pembicara naik bus minggu ini?",
+        "options": [
+          "Stasiun tutup",
+          "Sepedanya sedang diperbaiki",
+          "Ia pindah rumah"
+        ],
+        "key": "Sepedanya sedang diperbaiki",
+        "why": "At the repair shop berarti sedang di bengkel."
+      },
+      {
+        "prompt": "I normally ___ to work, but today I’m driving.",
+        "options": [
+          "walks",
+          "walking",
+          "walk"
+        ],
+        "key": "walk",
+        "why": "Normally menandai rutinitas dengan subjek I."
+      },
+      {
+        "prompt": "Apa arti “cycle” dalam topik ini?",
+        "options": [
+          "bersepeda",
+          "mesin",
+          "mengejar kereta"
+        ],
+        "key": "bersepeda",
+        "why": "Dalam konteks rutinitas yang berubah, “cycle” berarti bersepeda."
+      },
+      {
+        "prompt": "Mengapa Nora memakai mesin minuman?",
+        "options": [
+          "Uangnya habis",
+          "Ia tidak suka kopi",
+          "Kafe tutup"
+        ],
+        "key": "Kafe tutup",
+        "why": "The café is closed menjelaskan perubahan kebiasaan."
+      },
+      {
+        "prompt": "Berapa waktu tersisa untuk mengejar kereta?",
+        "options": [
+          "Dua menit",
+          "Dua jam",
+          "Tujuh menit"
+        ],
+        "key": "Dua menit",
+        "why": "Just two minutes berarti hanya dua menit."
+      }
+    ],
+    "review": {
+      "prompt": "Look! The children ___ across the road.",
+      "options": [
+        "is running",
+        "are running",
+        "runs"
+      ],
+      "key": "are running",
+      "why": "Look mengarahkan perhatian pada kegiatan saat ini. Children adalah bentuk jamak."
+    },
+    "finalCheck": {
+      "prompt": "Ben usually plays football. This month he ___ tennis instead.",
+      "options": [
+        "playing",
+        "play",
+        "is playing"
+      ],
+      "key": "is playing",
+      "why": "This month menunjukkan pengganti sementara. Gunakan is dan playing."
+    }
+  },
+  {
+    "title": "Seberapa sering?",
+    "goal": "Menjelaskan frekuensi kegiatan dan durasinya.",
+    "rule": "Adverbs of frequency",
+    "note": "Letakkan usually dan hardly ever sebelum kata kerja utama, tetapi sesudah be. Untuk frekuensi pasti, gunakan once, twice atau angka ditambah times dan periode. For menunjukkan durasi.",
+    "example": "He is rarely late. He runs twice a week.",
+    "exampleMeaning": "Ia jarang terlambat. Ia berlari dua kali seminggu.",
+    "wrong": "I go swimming two time a week.",
+    "fixed": "I go swimming twice a week.",
+    "tip": "Gunakan twice atau two times untuk dua kali. Bedakan dengan for two hours yang menunjukkan lama kegiatan.",
+    "task": "Tulis jadwal latihan, frekuensi, dan durasi. Lalu tanyakan kebiasaan teman.",
+    "model": "I practise English three times a week for twenty minutes. How often do you practise?",
+    "text": "How often do you go to the gym? Twice a week, usually on Tuesdays and Fridays. I hardly ever go at weekends.",
+    "meaning": "Seberapa sering kamu ke pusat kebugaran? Dua kali seminggu, biasanya Selasa dan Jumat. Saya hampir tidak pernah pergi pada akhir pekan.",
+    "dictation": "We practise every Wednesday.",
+    "reading": "Our walking group meets three times a week. On Monday and Thursday we walk along the river for half an hour. On Saturday we take a longer route through the woods. Beginners are welcome on all three days. There is no fee, but please bring your own water.",
+    "translation": "Kelompok jalan kaki kami bertemu tiga kali seminggu. Senin dan Kamis kami menyusuri sungai selama setengah jam. Sabtu kami menempuh rute lebih panjang melalui hutan. Pemula boleh ikut setiap hari kegiatan. Gratis, tetapi bawalah air sendiri.",
+    "id": "en-a2-2",
+    "vocab": [
+      [
+        "twice",
+        "dua kali"
+      ],
+      [
+        "once",
+        "sekali"
+      ],
+      [
+        "hardly ever",
+        "hampir tidak pernah"
+      ],
+      [
+        "route",
+        "rute"
+      ],
+      [
+        "along",
+        "sepanjang"
+      ],
+      [
+        "through",
+        "melalui"
+      ],
+      [
+        "woods",
+        "hutan kecil"
+      ],
+      [
+        "beginner",
+        "pemula"
+      ],
+      [
+        "fee",
+        "biaya"
+      ],
+      [
+        "own",
+        "milik sendiri"
+      ],
+      [
+        "gym",
+        "pusat kebugaran"
+      ],
+      [
+        "half an hour",
+        "setengah jam"
+      ],
+      [
+        "weekly",
+        "mingguan"
+      ],
+      [
+        "regularly",
+        "secara teratur"
+      ],
+      [
+        "how often",
+        "seberapa sering"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa kali pembicara pergi ke pusat kebugaran tiap minggu?",
+        "options": [
+          "Tiga kali",
+          "Setiap hari",
+          "Dua kali"
+        ],
+        "key": "Dua kali",
+        "why": "Twice a week berarti dua kali seminggu."
+      },
+      {
+        "prompt": "She ___ late for lessons. (jarang)",
+        "options": [
+          "is rarely",
+          "rarely does",
+          "rarely be"
+        ],
+        "key": "is rarely",
+        "why": "Keterangan frekuensi biasanya sesudah is."
+      },
+      {
+        "prompt": "Apa arti “twice” dalam topik ini?",
+        "options": [
+          "dua kali",
+          "rute",
+          "melalui"
+        ],
+        "key": "dua kali",
+        "why": "Dalam konteks seberapa sering?, “twice” berarti dua kali."
+      },
+      {
+        "prompt": "Kapan kelompok mengambil rute yang lebih panjang?",
+        "options": [
+          "Kamis",
+          "Sabtu",
+          "Senin"
+        ],
+        "key": "Sabtu",
+        "why": "On Saturday mendahului keterangan longer route."
+      },
+      {
+        "prompt": "Apa yang wajib dibawa peserta jalan kaki?",
+        "options": [
+          "Uang pendaftaran",
+          "Peta",
+          "Air minum sendiri"
+        ],
+        "key": "Air minum sendiri",
+        "why": "Bring your own water meminta peserta membawa air."
+      }
+    ],
+    "review": {
+      "prompt": "Mira hardly ever eats out. Seberapa sering ia makan di luar?",
+      "options": [
+        "Tiga kali seminggu",
+        "Setiap malam",
+        "Hampir tidak pernah"
+      ],
+      "key": "Hampir tidak pernah",
+      "why": "Hardly ever menunjukkan frekuensi yang sangat rendah."
+    },
+    "finalCheck": {
+      "prompt": "I visit my aunt once every two weeks. Berapa kali dalam empat minggu penuh?",
+      "options": [
+        "Dua kali",
+        "Delapan kali",
+        "Empat kali"
+      ],
+      "key": "Dua kali",
+      "why": "Setiap dua minggu ada satu kunjungan."
+    }
+  },
+  {
+    "title": "Memilih tempat tinggal",
+    "goal": "Membandingkan dua pilihan dan menjelaskan keputusan.",
+    "rule": "Comparatives",
+    "note": "Tambahkan -er pada kata sifat pendek seperti small. Happy menjadi happier. Untuk kata panjang seperti expensive, tambahkan more di depan. Gunakan than sebelum pembanding. Good berubah menjadi better.",
+    "example": "This flat is more comfortable than our old one.",
+    "exampleMeaning": "Apartemen ini lebih nyaman daripada apartemen lama kami.",
+    "wrong": "This room is more cheaper.",
+    "fixed": "This room is cheaper.",
+    "tip": "Gunakan satu penanda perbandingan. Much cheaper berarti jauh lebih murah.",
+    "task": "Bandingkan dua kamar berdasarkan harga dan ukuran. Pilih satu dan beri alasan.",
+    "model": "Room A is cheaper than room B, but room B is bigger. I prefer room B because I need a desk.",
+    "text": "The room upstairs is brighter than this one, but it costs more. Let's take the smaller room and save some money.",
+    "meaning": "Kamar di atas lebih terang daripada yang ini, tetapi lebih mahal. Mari ambil kamar yang lebih kecil dan berhemat.",
+    "dictation": "This street is much quieter.",
+    "reading": "We saw two flats yesterday. The first was closer to the centre, but the bedroom faced a busy road. The second was farther from the shops. It had a balcony and a larger kitchen. We chose the second because we both love cooking and need space for a big table.",
+    "translation": "Kemarin kami melihat dua apartemen. Yang pertama lebih dekat ke pusat kota, tetapi kamar tidurnya menghadap jalan ramai. Yang kedua lebih jauh dari toko. Ada balkon dan dapur yang lebih luas. Kami memilih yang kedua karena kami suka memasak dan perlu ruang untuk meja besar.",
+    "id": "en-a2-3",
+    "vocab": [
+      [
+        "upstairs",
+        "di lantai atas"
+      ],
+      [
+        "brighter",
+        "lebih terang"
+      ],
+      [
+        "save",
+        "berhemat"
+      ],
+      [
+        "smaller",
+        "lebih kecil"
+      ],
+      [
+        "face",
+        "menghadap"
+      ],
+      [
+        "balcony",
+        "balkon"
+      ],
+      [
+        "farther",
+        "lebih jauh"
+      ],
+      [
+        "space",
+        "ruang"
+      ],
+      [
+        "quieter",
+        "lebih tenang"
+      ],
+      [
+        "rent",
+        "biaya sewa"
+      ],
+      [
+        "centre",
+        "pusat"
+      ],
+      [
+        "closer",
+        "lebih dekat"
+      ],
+      [
+        "larger",
+        "lebih luas"
+      ],
+      [
+        "than",
+        "daripada"
+      ],
+      [
+        "cost",
+        "berharga"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kamar mana yang disarankan untuk menghemat uang?",
+        "options": [
+          "Kamar kecil",
+          "Kamar atas yang terang",
+          "Kamar paling mahal"
+        ],
+        "key": "Kamar kecil",
+        "why": "Let’s take the smaller room adalah usul akhir."
+      },
+      {
+        "prompt": "My new desk is ___ than my old desk. (besar)",
+        "options": [
+          "more big",
+          "biggest",
+          "bigger"
+        ],
+        "key": "bigger",
+        "why": "Gandakan g sebelum menambah -er pada big."
+      },
+      {
+        "prompt": "Apa arti “upstairs” dalam topik ini?",
+        "options": [
+          "di lantai atas",
+          "lebih tenang",
+          "lebih kecil"
+        ],
+        "key": "di lantai atas",
+        "why": "Dalam konteks memilih tempat tinggal, “upstairs” berarti di lantai atas."
+      },
+      {
+        "prompt": "Apa kekurangan kamar tidur di apartemen pertama?",
+        "options": [
+          "Tidak berjendela",
+          "Menghadap jalan ramai",
+          "Terlalu jauh dari pusat"
+        ],
+        "key": "Menghadap jalan ramai",
+        "why": "Faced a busy road berarti menghadap jalan yang ramai."
+      },
+      {
+        "prompt": "Mengapa mereka memilih apartemen kedua?",
+        "options": [
+          "Dapurnya lebih luas",
+          "Lebih dekat ke pusat",
+          "Tidak memiliki balkon"
+        ],
+        "key": "Dapurnya lebih luas",
+        "why": "Mereka suka memasak dan perlu tempat untuk meja besar."
+      }
+    ],
+    "review": {
+      "prompt": "This box weighs six kilos. That one weighs four. Which statement is true?",
+      "options": [
+        "This box is heavier.",
+        "That box is heavier.",
+        "Both weigh the same."
+      ],
+      "key": "This box is heavier.",
+      "why": "Enam kilogram lebih berat daripada empat. Heavy berubah menjadi heavier."
+    },
+    "finalCheck": {
+      "prompt": "The train is ___ than the taxi. (lebih murah)",
+      "options": [
+        "as expensive",
+        "less expensive",
+        "least expensive"
+      ],
+      "key": "less expensive",
+      "why": "Less diikuti kata sifat dan than berarti lebih rendah dalam sifat itu."
+    }
+  },
+  {
+    "title": "Tempat terbaik di kota",
+    "goal": "Memilih yang paling sesuai dari tiga pilihan.",
+    "rule": "Superlatives",
+    "note": "Gunakan the dan bentuk -est untuk kata pendek, seperti the tallest. Big menjadi biggest. Kata panjang memakai the most. Bentuk khusus good dan bad adalah best dan worst. In menunjukkan wilayah perbandingan.",
+    "example": "This is the most beautiful park in town.",
+    "exampleMeaning": "Ini taman terindah di kota.",
+    "wrong": "It is the goodest café here.",
+    "fixed": "It is the best café here.",
+    "tip": "Good tidak memakai -est. Urutannya good, better, best.",
+    "task": "Rekomendasikan satu dari tiga tempat di kotamu menggunakan dua bentuk superlatif.",
+    "model": "Of the three beaches, Blue Beach is the cleanest. It also has the best food.",
+    "text": "The fastest way to the museum is by underground. The cheapest is on foot. We've got plenty of time, so let's walk.",
+    "meaning": "Cara tercepat ke museum adalah naik kereta bawah tanah. Yang termurah adalah berjalan kaki. Waktu kita banyak, jadi mari berjalan.",
+    "dictation": "It is the oldest building here.",
+    "reading": "There are three parks in our town. Hill Park is the largest and has the best views. Lake Park is the most popular with families because it has a playground. West Park is the smallest, but it is the only one where visitors can bring dogs.",
+    "translation": "Kota kami memiliki tiga taman. Hill Park paling luas dan pemandangannya terbaik. Lake Park paling populer di kalangan keluarga karena ada tempat bermain. West Park paling kecil, tetapi hanya di sana pengunjung boleh membawa anjing.",
+    "id": "en-a2-4",
+    "vocab": [
+      [
+        "fastest",
+        "tercepat"
+      ],
+      [
+        "cheapest",
+        "termurah"
+      ],
+      [
+        "underground",
+        "kereta bawah tanah"
+      ],
+      [
+        "plenty of",
+        "banyak"
+      ],
+      [
+        "view",
+        "pemandangan"
+      ],
+      [
+        "playground",
+        "tempat bermain"
+      ],
+      [
+        "popular",
+        "populer"
+      ],
+      [
+        "visitor",
+        "pengunjung"
+      ],
+      [
+        "oldest",
+        "tertua"
+      ],
+      [
+        "largest",
+        "terluas"
+      ],
+      [
+        "smallest",
+        "terkecil"
+      ],
+      [
+        "best",
+        "terbaik"
+      ],
+      [
+        "worst",
+        "terburuk"
+      ],
+      [
+        "only",
+        "satu-satunya"
+      ],
+      [
+        "town",
+        "kota kecil"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa mereka memilih berjalan ke museum?",
+        "options": [
+          "Waktu mereka banyak",
+          "Berjalan paling cepat",
+          "Kereta tidak beroperasi"
+        ],
+        "key": "Waktu mereka banyak",
+        "why": "Plenty of time membuat mereka bisa memilih cara termurah."
+      },
+      {
+        "prompt": "Of the three roads, this is ___ one. (pendek)",
+        "options": [
+          "the shortest",
+          "short",
+          "the shorter"
+        ],
+        "key": "the shortest",
+        "why": "Perbandingan ketiga jalan memakai bentuk superlatif."
+      },
+      {
+        "prompt": "Apa arti “fastest” dalam topik ini?",
+        "options": [
+          "tercepat",
+          "termurah",
+          "terluas"
+        ],
+        "key": "tercepat",
+        "why": "Dalam konteks tempat terbaik di kota, “fastest” berarti tercepat."
+      },
+      {
+        "prompt": "Taman mana yang cocok untuk membawa anjing?",
+        "options": [
+          "Hill Park",
+          "West Park",
+          "Lake Park"
+        ],
+        "key": "West Park",
+        "why": "The only one membatasi izin pada West Park."
+      },
+      {
+        "prompt": "Mengapa keluarga menyukai Lake Park?",
+        "options": [
+          "Paling luas",
+          "Ada area bermain",
+          "Boleh membawa anjing"
+        ],
+        "key": "Ada area bermain",
+        "why": "Playground adalah tempat bermain anak."
+      }
+    ],
+    "review": {
+      "prompt": "A costs £7, B costs £9, and C costs £5. Which is the cheapest?",
+      "options": [
+        "B",
+        "C",
+        "A"
+      ],
+      "key": "C",
+      "why": "Cheapest berarti yang harganya paling rendah, yaitu lima paun."
+    },
+    "finalCheck": {
+      "prompt": "This is ___ film I have ever seen. (paling menarik)",
+      "options": [
+        "the interestingest",
+        "more interesting",
+        "the most interesting"
+      ],
+      "key": "the most interesting",
+      "why": "Interesting memakai the most untuk tingkat tertinggi."
+    }
+  },
+  {
+    "title": "Akhir pekan yang tak terduga",
+    "goal": "Menceritakan peristiwa lampau secara berurutan.",
+    "rule": "Simple past dan irregular verbs",
+    "note": "Kata kerja beraturan mendapat -ed. Bentuk tak beraturan perlu dipelajari berpasangan seperti take dan took, find dan found. Dalam pertanyaan serta penyangkalan, did membawa penanda lampau sehingga kata kerja kembali ke bentuk dasar.",
+    "example": "Did you find your wallet? Yes, I found it.",
+    "exampleMeaning": "Apakah kamu menemukan dompetmu? Ya, saya menemukannya.",
+    "wrong": "I didn’t caught the train.",
+    "fixed": "I didn’t catch the train.",
+    "tip": "Sesudah didn’t gunakan catch. Bentuk positifnya I caught the train.",
+    "task": "Ceritakan tiga kejadian akhir pekan lalu. Sertakan satu hal yang tidak kamu lakukan.",
+    "model": "I took a bus to town and met my aunt. We ate together. I didn’t buy anything.",
+    "text": "We missed the last ferry last night. Luckily, a friend drove us home. We got back just before midnight.",
+    "meaning": "Kami ketinggalan feri terakhir tadi malam. Untungnya teman mengantar kami pulang dengan mobil. Kami tiba tepat sebelum tengah malam.",
+    "dictation": "They caught the early train.",
+    "reading": "Last Sunday I took my nephew to a farm. We fed the goats and picked fresh apples. At lunchtime, I left my wallet on a bench. A little girl found it and gave it to the farmer. I went back for it before we left.",
+    "translation": "Minggu lalu saya mengajak keponakan laki-laki saya ke peternakan. Kami memberi makan kambing dan memetik apel segar. Saat makan siang dompet saya tertinggal di bangku. Seorang anak perempuan menemukannya dan menyerahkannya kepada petani. Saya kembali mengambilnya sebelum kami pergi.",
+    "id": "en-a2-5",
+    "vocab": [
+      [
+        "miss",
+        "ketinggalan"
+      ],
+      [
+        "ferry",
+        "kapal feri"
+      ],
+      [
+        "luckily",
+        "untungnya"
+      ],
+      [
+        "drove",
+        "mengantar dengan mobil (lampau)"
+      ],
+      [
+        "nephew",
+        "keponakan laki-laki"
+      ],
+      [
+        "goat",
+        "kambing"
+      ],
+      [
+        "wallet",
+        "dompet"
+      ],
+      [
+        "bench",
+        "bangku panjang"
+      ],
+      [
+        "fed",
+        "memberi makan (lampau)"
+      ],
+      [
+        "picked",
+        "memetik (lampau)"
+      ],
+      [
+        "found",
+        "menemukan (lampau)"
+      ],
+      [
+        "gave",
+        "memberikan (lampau)"
+      ],
+      [
+        "caught",
+        "berhasil naik (lampau)"
+      ],
+      [
+        "left",
+        "meninggalkan (lampau)"
+      ],
+      [
+        "got back",
+        "tiba kembali"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana pembicara akhirnya pulang setelah ketinggalan feri?",
+        "options": [
+          "Naik feri berikutnya",
+          "Diantar teman dengan mobil",
+          "Berjalan kaki"
+        ],
+        "key": "Diantar teman dengan mobil",
+        "why": "A friend drove us home berarti teman menyetir mengantar mereka."
+      },
+      {
+        "prompt": "We ___ fresh apples on Sunday. (memetik)",
+        "options": [
+          "pick",
+          "picked",
+          "picking"
+        ],
+        "key": "picked",
+        "why": "Kegiatan selesai dalam cerita lampau menggunakan picked."
+      },
+      {
+        "prompt": "Apa arti “miss” dalam topik ini?",
+        "options": [
+          "ketinggalan",
+          "mengantar dengan mobil (lampau)",
+          "dompet"
+        ],
+        "key": "ketinggalan",
+        "why": "Dalam konteks akhir pekan yang tak terduga, “miss” berarti ketinggalan."
+      },
+      {
+        "prompt": "Di mana dompet tertinggal saat makan siang?",
+        "options": [
+          "Di rumah",
+          "Di mobil",
+          "Di bangku"
+        ],
+        "key": "Di bangku",
+        "why": "On a bench berarti di atas bangku."
+      },
+      {
+        "prompt": "Siapa yang pertama menemukan dompet?",
+        "options": [
+          "Anak perempuan",
+          "Keponakan",
+          "Petani"
+        ],
+        "key": "Anak perempuan",
+        "why": "Anak itu menemukan dompet lalu menyerahkannya kepada petani."
+      }
+    ],
+    "review": {
+      "prompt": "Last Saturday, Joko ___ the bus to town.",
+      "options": [
+        "takes",
+        "took",
+        "taken"
+      ],
+      "key": "took",
+      "why": "Take berubah menjadi took dalam simple past. Taken adalah bentuk ketiga."
+    },
+    "finalCheck": {
+      "prompt": "Did Tina ___ her umbrella at the café?",
+      "options": [
+        "leaves",
+        "left",
+        "leave"
+      ],
+      "key": "leave",
+      "why": "Did memerlukan leave dalam bentuk dasar."
+    }
+  },
+  {
+    "title": "Saat sesuatu terjadi",
+    "goal": "Menghubungkan kegiatan yang sedang berlangsung dengan kejadian singkat di masa lalu.",
+    "rule": "Past continuous",
+    "note": "Bentuk was atau were ditambah kata kerja -ing memberi latar kejadian. Gunakan simple past untuk kejadian singkat yang menyelanya. While biasanya mengawali kegiatan yang sedang berlangsung.",
+    "example": "While I was walking home, my phone rang.",
+    "exampleMeaning": "Saat saya sedang berjalan pulang, ponsel saya berdering.",
+    "wrong": "We was waiting outside.",
+    "fixed": "We were waiting outside.",
+    "tip": "Gunakan were bersama we, you, they dan was bersama I, he, she, it.",
+    "task": "Tulis kegiatanmu kemarin sore dan satu kejadian yang menyela. Gunakan when atau while.",
+    "model": "I was reading when my friend called. While we were talking, the doorbell rang.",
+    "text": "I was washing the dishes when the lights went out. My brother was reading in his room. We found a torch in the kitchen.",
+    "meaning": "Saya sedang mencuci piring ketika lampu padam. Saudara laki-laki saya sedang membaca di kamarnya. Kami menemukan senter di dapur.",
+    "dictation": "It was raining when we left.",
+    "reading": "At six yesterday evening, I was waiting for a bus outside the theatre. A woman was looking for her dog. While we were talking, I heard a noise under a parked car. The dog was sleeping there. I missed my bus, but the woman was very happy.",
+    "translation": "Kemarin pukul enam sore saya sedang menunggu bus di luar teater. Seorang perempuan sedang mencari anjingnya. Saat kami berbicara, saya mendengar suara di bawah mobil yang diparkir. Anjing itu sedang tidur di sana. Saya ketinggalan bus, tetapi perempuan itu sangat senang.",
+    "id": "en-a2-6",
+    "vocab": [
+      [
+        "wash the dishes",
+        "mencuci piring"
+      ],
+      [
+        "go out",
+        "padam (lampu)"
+      ],
+      [
+        "torch",
+        "senter"
+      ],
+      [
+        "while",
+        "selagi"
+      ],
+      [
+        "theatre",
+        "teater"
+      ],
+      [
+        "look for",
+        "mencari"
+      ],
+      [
+        "noise",
+        "bunyi"
+      ],
+      [
+        "parked",
+        "terparkir"
+      ],
+      [
+        "hear",
+        "mendengar"
+      ],
+      [
+        "sleep",
+        "tidur"
+      ],
+      [
+        "outside",
+        "di luar"
+      ],
+      [
+        "suddenly",
+        "tiba-tiba"
+      ],
+      [
+        "when",
+        "ketika"
+      ],
+      [
+        "light",
+        "lampu"
+      ],
+      [
+        "interrupt",
+        "menyela"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang dilakukan pembicara ketika lampu padam?",
+        "options": [
+          "Membaca",
+          "Memperbaiki senter",
+          "Mencuci piring"
+        ],
+        "key": "Mencuci piring",
+        "why": "Was washing menunjukkan kegiatan yang berlangsung saat itu."
+      },
+      {
+        "prompt": "They ___ dinner when the bell rang.",
+        "options": [
+          "were having",
+          "was having",
+          "are having"
+        ],
+        "key": "were having",
+        "why": "They memakai were untuk kegiatan yang berlangsung di masa lalu."
+      },
+      {
+        "prompt": "Apa arti “wash the dishes” dalam topik ini?",
+        "options": [
+          "mencuci piring",
+          "lampu",
+          "senter"
+        ],
+        "key": "mencuci piring",
+        "why": "Dalam konteks saat sesuatu terjadi, “wash the dishes” berarti mencuci piring."
+      },
+      {
+        "prompt": "Di mana anjing itu ditemukan?",
+        "options": [
+          "Di dalam teater",
+          "Di dalam bus",
+          "Di bawah mobil"
+        ],
+        "key": "Di bawah mobil",
+        "why": "Under a parked car adalah lokasi bunyi dan anjing tidur."
+      },
+      {
+        "prompt": "Apa akibat membantu mencari anjing?",
+        "options": [
+          "Mobil rusak",
+          "Pertunjukan dibatalkan",
+          "Narator ketinggalan bus"
+        ],
+        "key": "Narator ketinggalan bus",
+        "why": "I missed my bus menyebut akibat bagi narator."
+      }
+    ],
+    "review": {
+      "prompt": "What were you doing at eight last night?",
+      "options": [
+        "I was having dinner.",
+        "I have dinner every day.",
+        "I am having dinner."
+      ],
+      "key": "I was having dinner.",
+      "why": "Pertanyaan menanyakan kegiatan yang berlangsung pada satu titik di masa lalu."
+    },
+    "finalCheck": {
+      "prompt": "While Ana was cooking, the phone ___ once.",
+      "options": [
+        "rings",
+        "rang",
+        "ringing"
+      ],
+      "key": "rang",
+      "why": "Kejadian tunggal di masa lampau memakai rang."
+    }
+  },
+  {
+    "title": "Pengalaman pertama",
+    "goal": "Menanyakan pengalaman tanpa menentukan kapan terjadinya.",
+    "rule": "Present perfect dengan ever dan never",
+    "note": "Gunakan have atau has dan bentuk ketiga kata kerja untuk pengalaman hingga sekarang. Ever lazim dalam pertanyaan, never menyatakan belum pernah. Saat menyebut waktu lampau yang sudah selesai, beralihlah ke simple past.",
+    "example": "Have you ever flown? Yes, I flew to Bali last year.",
+    "exampleMeaning": "Pernah naik pesawat? Ya, tahun lalu saya terbang ke Bali.",
+    "wrong": "He has never went camping.",
+    "fixed": "He has never gone camping.",
+    "tip": "Bentuk ketiga go adalah gone. Went digunakan dalam simple past.",
+    "task": "Tulis pertanyaan pengalaman, jawaban dan satu detail waktu. Tambahkan hal yang belum pernah kamu coba.",
+    "model": "Have you ever been to a concert? Yes, I went to one in May. I’ve never played on stage.",
+    "text": "Have you ever slept in a tent? Yes, I have. I went camping with my cousins last summer, but I've never camped alone.",
+    "meaning": "Pernahkah kamu tidur di tenda? Ya. Musim panas lalu saya berkemah bersama para sepupu, tetapi saya belum pernah berkemah sendiri.",
+    "dictation": "She has never seen snow.",
+    "reading": "My sister and I have tried several water sports. We have both been kayaking, but only my sister has tried surfing. She took her first lesson in June. I want to try it too, but I need to learn to swim better first.",
+    "translation": "Saya dan saudara perempuan saya sudah mencoba beberapa olahraga air. Kami berdua pernah bermain kayak, tetapi hanya ia yang pernah berselancar. Pelajaran pertamanya pada bulan Juni. Saya juga ingin mencoba, tetapi harus belajar berenang lebih baik dulu.",
+    "id": "en-a2-7",
+    "vocab": [
+      [
+        "ever",
+        "pernah"
+      ],
+      [
+        "never",
+        "belum pernah"
+      ],
+      [
+        "tent",
+        "tenda"
+      ],
+      [
+        "camping",
+        "berkemah"
+      ],
+      [
+        "several",
+        "beberapa"
+      ],
+      [
+        "kayaking",
+        "bermain kayak"
+      ],
+      [
+        "surfing",
+        "berselancar"
+      ],
+      [
+        "both",
+        "keduanya"
+      ],
+      [
+        "alone",
+        "sendirian"
+      ],
+      [
+        "tried",
+        "mencoba (bentuk lampau)"
+      ],
+      [
+        "seen",
+        "melihat (bentuk ketiga)"
+      ],
+      [
+        "been to",
+        "pernah ke"
+      ],
+      [
+        "experience",
+        "pengalaman"
+      ],
+      [
+        "summer",
+        "musim panas"
+      ],
+      [
+        "better",
+        "lebih baik"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Pengalaman apa yang belum pernah dilakukan pembicara?",
+        "options": [
+          "Berkemah sendiri",
+          "Tidur di tenda",
+          "Berkemah dengan sepupu"
+        ],
+        "key": "Berkemah sendiri",
+        "why": "Never camped alone membatasi hal yang belum pernah dicoba."
+      },
+      {
+        "prompt": "___ you ever eaten sushi?",
+        "options": [
+          "Have",
+          "Has",
+          "Did"
+        ],
+        "key": "Have",
+        "why": "Ever eaten memerlukan have dengan subjek you."
+      },
+      {
+        "prompt": "Apa arti “ever” dalam topik ini?",
+        "options": [
+          "pengalaman",
+          "pernah ke",
+          "pernah"
+        ],
+        "key": "pernah",
+        "why": "Dalam konteks pengalaman pertama, “ever” berarti pernah."
+      },
+      {
+        "prompt": "Olahraga air apa yang sudah dicoba kedua saudara?",
+        "options": [
+          "Selancar",
+          "Menyelam",
+          "Kayak"
+        ],
+        "key": "Kayak",
+        "why": "Both been kayaking menunjukkan pengalaman bersama."
+      },
+      {
+        "prompt": "Apa yang ingin diperbaiki narator sebelum berselancar?",
+        "options": [
+          "Kemampuan menyelam",
+          "Kemampuan berenang",
+          "Teknik mendayung"
+        ],
+        "key": "Kemampuan berenang",
+        "why": "Swim better first menunjukkan persiapan sebelum mencoba."
+      }
+    ],
+    "review": {
+      "prompt": "Has Ana ever been to Japan? No, ___.",
+      "options": [
+        "she doesn’t",
+        "she wasn’t",
+        "she hasn’t"
+      ],
+      "key": "she hasn’t",
+      "why": "Jawaban singkat mengikuti has pada pertanyaan pengalaman."
+    },
+    "finalCheck": {
+      "prompt": "I ___ my first concert in 2022.",
+      "options": [
+        "attend",
+        "attended",
+        "have attended"
+      ],
+      "key": "attended",
+      "why": "Tahun yang sudah selesai memerlukan simple past."
+    }
+  },
+  {
+    "title": "Persiapan perjalanan",
+    "goal": "Memberi kabar tentang tugas yang sudah dan belum selesai.",
+    "rule": "Just, already dan yet",
+    "note": "Just berarti baru saja dan already berarti sudah. Keduanya biasanya berada di antara have atau has dan bentuk ketiga. Letakkan yet di akhir pertanyaan atau kalimat negatif untuk pekerjaan yang ditunggu.",
+    "example": "I’ve just paid, but I haven’t received the tickets yet.",
+    "exampleMeaning": "Saya baru membayar, tetapi belum menerima tiketnya.",
+    "wrong": "Have you finish yet?",
+    "fixed": "Have you finished yet?",
+    "tip": "Pilih finished sebagai bentuk ketiga sesudah have.",
+    "task": "Beri kabar tentang tiga persiapan dengan just, already, dan yet.",
+    "model": "I’ve just packed my shoes. I’ve already booked a taxi. I haven’t called the hotel yet.",
+    "text": "Have you packed your suitcase yet? I've already packed my clothes. I've just found my passport, but I haven't printed my ticket yet.",
+    "meaning": "Apakah kopermu sudah dikemas? Pakaian saya sudah dikemas. Saya baru saja menemukan paspor, tetapi belum mencetak tiket.",
+    "dictation": "We have already booked a room.",
+    "reading": "Hi Jo, I've just arrived at the hotel. The receptionist has given me a map, and I've already found a nice place for dinner. I haven't checked the bus times yet. Could you do that before you leave home? Our tour starts at nine tomorrow.",
+    "translation": "Hai Jo, saya baru tiba di hotel. Resepsionis sudah memberi saya peta dan saya sudah menemukan tempat makan malam yang bagus. Saya belum memeriksa jadwal bus. Bisa kamu periksa sebelum berangkat? Tur kita mulai pukul sembilan besok.",
+    "id": "en-a2-8",
+    "vocab": [
+      [
+        "pack",
+        "mengemas"
+      ],
+      [
+        "suitcase",
+        "koper"
+      ],
+      [
+        "yet",
+        "sudah atau belum"
+      ],
+      [
+        "just",
+        "baru saja"
+      ],
+      [
+        "receptionist",
+        "resepsionis"
+      ],
+      [
+        "map",
+        "peta"
+      ],
+      [
+        "tour",
+        "tur"
+      ],
+      [
+        "check",
+        "memeriksa"
+      ],
+      [
+        "passport",
+        "paspor"
+      ],
+      [
+        "print",
+        "mencetak"
+      ],
+      [
+        "book a room",
+        "memesan kamar"
+      ],
+      [
+        "arrive",
+        "tiba"
+      ],
+      [
+        "hotel",
+        "hotel"
+      ],
+      [
+        "clothes",
+        "pakaian"
+      ],
+      [
+        "before",
+        "sebelum"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang belum dilakukan setelah mengemas pakaian?",
+        "options": [
+          "Menemukan paspor",
+          "Membeli koper",
+          "Mencetak tiket"
+        ],
+        "key": "Mencetak tiket",
+        "why": "Haven’t printed my ticket yet berarti tiket belum dicetak."
+      },
+      {
+        "prompt": "He hasn’t called me ___. (belum)",
+        "options": [
+          "ago",
+          "yet",
+          "ever since"
+        ],
+        "key": "yet",
+        "why": "Yet pada akhir kalimat negatif berarti belum."
+      },
+      {
+        "prompt": "Apa arti “pack” dalam topik ini?",
+        "options": [
+          "baru saja",
+          "mengemas",
+          "hotel"
+        ],
+        "key": "mengemas",
+        "why": "Dalam konteks persiapan perjalanan, “pack” berarti mengemas."
+      },
+      {
+        "prompt": "Apa yang sudah ditemukan pengirim untuk malam nanti?",
+        "options": [
+          "Tempat makan",
+          "Halte bus",
+          "Tempat parkir"
+        ],
+        "key": "Tempat makan",
+        "why": "A nice place for dinner berarti tempat untuk makan malam."
+      },
+      {
+        "prompt": "Apa bantuan yang diminta dari Jo?",
+        "options": [
+          "Memesan kamar",
+          "Mengambil peta",
+          "Memeriksa jadwal bus"
+        ],
+        "key": "Memeriksa jadwal bus",
+        "why": "Do that merujuk pada check the bus times."
+      }
+    ],
+    "review": {
+      "prompt": "The room is ready. We have ___ cleaned it. (sudah)",
+      "options": [
+        "already",
+        "yet",
+        "last week"
+      ],
+      "key": "already",
+      "why": "Already berada di antara have dan cleaned untuk menyatakan pekerjaan sudah selesai."
+    },
+    "finalCheck": {
+      "prompt": "The train has ___ arrived. It came in a minute ago. (baru saja)",
+      "options": [
+        "just",
+        "yet",
+        "tomorrow"
+      ],
+      "key": "just",
+      "why": "Just menandai kejadian yang sangat baru."
+    }
+  },
+  {
+    "title": "Rencana yang sudah diatur",
+    "goal": "Membedakan niat dan janji yang sudah dibuat.",
+    "rule": "Going to dan present continuous",
+    "note": "Gunakan be going to dan kata kerja dasar untuk menyebut niat. Present continuous dengan waktu masa depan sering dipakai untuk janji yang sudah disepakati. Kedua bentuk bisa bertumpang tindih.",
+    "example": "I’m going to study art. I’m visiting the college on Friday.",
+    "exampleMeaning": "Saya berniat belajar seni. Saya akan mengunjungi kampus hari Jumat.",
+    "wrong": "She going to help us.",
+    "fixed": "She is going to help us.",
+    "tip": "Going to membutuhkan bentuk be yang sesuai dengan subjek.",
+    "task": "Jelaskan satu target tahun ini dan satu janji yang sudah diatur untuk mencapainya.",
+    "model": "I’m going to learn French. I’m meeting my new teacher at the café tomorrow.",
+    "text": "I'm going to learn to drive this year. I'm meeting my instructor outside the library on Monday at ten.",
+    "meaning": "Saya berencana belajar mengemudi tahun ini. Saya sudah berjanji bertemu instruktur di luar perpustakaan hari Senin pukul sepuluh.",
+    "dictation": "We are meeting at the station.",
+    "reading": "Our class is going to raise money for an animal shelter. We are selling homemade cakes at the school gate on Friday. Nina is bringing the tables and I am collecting the money. We still need someone to make a sign with the prices.",
+    "translation": "Kelas kami akan menggalang dana untuk penampungan hewan. Jumat nanti kami menjual kue buatan sendiri di gerbang sekolah. Nina membawa meja dan saya mengumpulkan uang. Kami masih membutuhkan orang untuk membuat papan harga.",
+    "id": "en-a2-9",
+    "vocab": [
+      [
+        "instructor",
+        "instruktur"
+      ],
+      [
+        "plan",
+        "rencana"
+      ],
+      [
+        "meeting",
+        "pertemuan"
+      ],
+      [
+        "raise money",
+        "menggalang dana"
+      ],
+      [
+        "shelter",
+        "penampungan"
+      ],
+      [
+        "homemade",
+        "buatan sendiri"
+      ],
+      [
+        "collect",
+        "mengumpulkan"
+      ],
+      [
+        "sign",
+        "papan informasi"
+      ],
+      [
+        "price",
+        "harga"
+      ],
+      [
+        "school gate",
+        "gerbang sekolah"
+      ],
+      [
+        "learn",
+        "belajar"
+      ],
+      [
+        "bring",
+        "membawa"
+      ],
+      [
+        "still",
+        "masih"
+      ],
+      [
+        "arrangement",
+        "janji yang sudah diatur"
+      ],
+      [
+        "this year",
+        "tahun ini"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Di mana janji temu dengan instruktur?",
+        "options": [
+          "Di sekolah",
+          "Di luar perpustakaan",
+          "Di stasiun"
+        ],
+        "key": "Di luar perpustakaan",
+        "why": "Outside the library berarti di luar perpustakaan."
+      },
+      {
+        "prompt": "We are going to ___ our grandparents.",
+        "options": [
+          "visiting",
+          "visit",
+          "visited"
+        ],
+        "key": "visit",
+        "why": "Setelah going to gunakan kata kerja dasar."
+      },
+      {
+        "prompt": "Apa arti “instructor” dalam topik ini?",
+        "options": [
+          "membawa",
+          "instruktur",
+          "belajar"
+        ],
+        "key": "instruktur",
+        "why": "Dalam konteks rencana yang sudah diatur, “instructor” berarti instruktur."
+      },
+      {
+        "prompt": "Untuk siapa hasil penjualan kue dikumpulkan?",
+        "options": [
+          "Perpustakaan",
+          "Penampungan hewan",
+          "Klub seni"
+        ],
+        "key": "Penampungan hewan",
+        "why": "For an animal shelter menjelaskan tujuan penggalangan dana."
+      },
+      {
+        "prompt": "Tugas apa yang masih membutuhkan relawan?",
+        "options": [
+          "Membawa meja",
+          "Membuat papan harga",
+          "Mengumpulkan uang"
+        ],
+        "key": "Membuat papan harga",
+        "why": "Still need someone menunjukkan tugas yang belum diambil."
+      }
+    ],
+    "review": {
+      "prompt": "Which sentence describes a confirmed appointment?",
+      "options": [
+        "I’m meeting Jo at ten tomorrow.",
+        "I sometimes meet Jo.",
+        "I met Jo yesterday."
+      ],
+      "key": "I’m meeting Jo at ten tomorrow.",
+      "why": "Present continuous dengan waktu besok menunjukkan pertemuan yang sudah diatur."
+    },
+    "finalCheck": {
+      "prompt": "I ___ my dentist at four tomorrow. The appointment is confirmed.",
+      "options": [
+        "am seeing",
+        "am see",
+        "seeing"
+      ],
+      "key": "am seeing",
+      "why": "Present continuous menandai janji yang telah disepakati."
+    }
+  },
+  {
+    "title": "Tawaran dan perkiraan",
+    "goal": "Menawarkan bantuan spontan dan menyampaikan prediksi.",
+    "rule": "Will dan won’t",
+    "note": "Gunakan will ditambah kata kerja dasar untuk keputusan saat berbicara atau perkiraan. I’ll adalah singkatan I will. Untuk negatif gunakan will not atau won’t. I think dan probably menunjukkan tingkat keyakinan.",
+    "example": "I’ll open the window. I think it will help.",
+    "exampleMeaning": "Saya akan membuka jendela. Saya rasa itu akan membantu.",
+    "wrong": "I will to carry it.",
+    "fixed": "I will carry it.",
+    "tip": "Will langsung diikuti bentuk dasar tanpa to.",
+    "task": "Tawarkan bantuan kepada teman dan buat prediksi tentang hasilnya.",
+    "model": "I’ll help you with the poster. I think we’ll finish it before dinner.",
+    "text": "Those bags look heavy. I'll carry the blue one for you. Thanks! I think the lift will be here in a minute.",
+    "meaning": "Tas itu terlihat berat. Saya akan membawakan yang biru. Terima kasih! Saya rasa lift akan tiba sebentar lagi.",
+    "dictation": "I will call you tonight.",
+    "reading": "I think our team will win tomorrow. Our best player is back and the weather will probably be fine. The game starts at three. If you need a seat, call me now. I will keep one for you near the front.",
+    "translation": "Saya rasa tim kita akan menang besok. Pemain terbaik kita sudah kembali dan cuaca mungkin cerah. Pertandingan mulai pukul tiga. Jika perlu kursi, telepon saya sekarang. Saya akan menyisakan satu untukmu di dekat depan.",
+    "id": "en-a2-10",
+    "vocab": [
+      [
+        "heavy",
+        "berat"
+      ],
+      [
+        "lift",
+        "lift"
+      ],
+      [
+        "probably",
+        "kemungkinan besar"
+      ],
+      [
+        "team",
+        "tim"
+      ],
+      [
+        "player",
+        "pemain"
+      ],
+      [
+        "seat",
+        "tempat duduk"
+      ],
+      [
+        "front",
+        "bagian depan"
+      ],
+      [
+        "win",
+        "menang"
+      ],
+      [
+        "keep",
+        "menyisihkan"
+      ],
+      [
+        "offer",
+        "tawaran"
+      ],
+      [
+        "prediction",
+        "prediksi"
+      ],
+      [
+        "fine",
+        "cerah (cuaca)"
+      ],
+      [
+        "tonight",
+        "malam ini"
+      ],
+      [
+        "in a minute",
+        "sebentar lagi"
+      ],
+      [
+        "carry",
+        "membawakan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Tas mana yang ditawarkan untuk dibawa?",
+        "options": [
+          "Biru",
+          "Hitam",
+          "Merah"
+        ],
+        "key": "Biru",
+        "why": "The blue one merujuk pada tas biru."
+      },
+      {
+        "prompt": "I think we ___ win tomorrow.",
+        "options": [
+          "are",
+          "did",
+          "will"
+        ],
+        "key": "will",
+        "why": "Will diikuti bentuk dasar untuk prediksi."
+      },
+      {
+        "prompt": "Apa arti “heavy” dalam topik ini?",
+        "options": [
+          "lift",
+          "berat",
+          "tawaran"
+        ],
+        "key": "berat",
+        "why": "Dalam konteks tawaran dan perkiraan, “heavy” berarti berat."
+      },
+      {
+        "prompt": "Mengapa peluang tim dianggap baik?",
+        "options": [
+          "Pertandingan ditunda",
+          "Lawan tidak datang",
+          "Pemain terbaik sudah kembali"
+        ],
+        "key": "Pemain terbaik sudah kembali",
+        "why": "Our best player is back mendukung prediksi kemenangan."
+      },
+      {
+        "prompt": "Apa yang ditawarkan kepada pembaca yang menelepon?",
+        "options": [
+          "Tempat duduk di depan",
+          "Tumpangan pulang",
+          "Tiket gratis"
+        ],
+        "key": "Tempat duduk di depan",
+        "why": "Keep one mengacu pada a seat near the front."
+      }
+    ],
+    "review": {
+      "prompt": "I can’t reach the shelf. Pilih tawaran bantuan spontan.",
+      "options": [
+        "I got the book yesterday.",
+        "I never read books.",
+        "I’ll get the book for you."
+      ],
+      "key": "I’ll get the book for you.",
+      "why": "I’ll get menyatakan keputusan spontan untuk membantu."
+    },
+    "finalCheck": {
+      "prompt": "The doorbell is ringing. ___ answer it! (tawaran spontan)",
+      "options": [
+        "I’ll",
+        "I’ve",
+        "I was"
+      ],
+      "key": "I’ll",
+      "why": "I’ll menunjukkan keputusan untuk bertindak saat itu."
+    }
+  },
+  {
+    "title": "Jika rencana berubah",
+    "goal": "Menjelaskan kemungkinan nyata dan akibatnya.",
+    "rule": "First conditional",
+    "note": "Untuk kondisi yang mungkin terjadi, gunakan if dan simple present. Pada bagian hasil gunakan will ditambah kata kerja dasar. Jika kondisi ditulis lebih dahulu, pisahkan dengan koma.",
+    "example": "If the bus is full, we’ll take a taxi.",
+    "exampleMeaning": "Jika bus penuh, kita akan naik taksi.",
+    "wrong": "If it will rain, we’ll stay home.",
+    "fixed": "If it rains, we’ll stay home.",
+    "tip": "Dalam pola ini will menandai hasil, sedangkan kondisi memakai rains.",
+    "task": "Buat dua rencana untuk acara di luar ruangan jika cuaca cerah atau hujan.",
+    "model": "If it is sunny, we’ll play outside. If it rains, we’ll play cards indoors.",
+    "text": "If the weather is warm tomorrow, we'll have lunch outside. If it rains, we'll eat in the school hall instead.",
+    "meaning": "Jika besok hangat, kita akan makan siang di luar. Jika hujan, kita akan makan di aula sekolah.",
+    "dictation": "If you hurry you will catch it.",
+    "reading": "The bike tour begins at eight. If you arrive before half past seven, you will get a free breakfast. If you need a bike, we will lend you one. Please tell us your height when you book, so we can find the right size.",
+    "translation": "Tur sepeda dimulai pukul delapan. Jika tiba sebelum setengah delapan, kamu akan mendapat sarapan gratis. Jika perlu sepeda, kami akan meminjamkannya. Beri tahu tinggi badanmu saat memesan agar kami bisa memilih ukuran yang tepat.",
+    "id": "en-a2-11",
+    "vocab": [
+      [
+        "if",
+        "jika"
+      ],
+      [
+        "warm",
+        "hangat"
+      ],
+      [
+        "hall",
+        "aula"
+      ],
+      [
+        "instead",
+        "sebagai gantinya"
+      ],
+      [
+        "lend",
+        "meminjamkan"
+      ],
+      [
+        "height",
+        "tinggi badan"
+      ],
+      [
+        "right size",
+        "ukuran yang tepat"
+      ],
+      [
+        "free breakfast",
+        "sarapan gratis"
+      ],
+      [
+        "hurry",
+        "bergegas"
+      ],
+      [
+        "outdoors",
+        "di luar ruangan"
+      ],
+      [
+        "need",
+        "memerlukan"
+      ],
+      [
+        "begin",
+        "mulai"
+      ],
+      [
+        "early",
+        "lebih awal"
+      ],
+      [
+        "condition",
+        "syarat"
+      ],
+      [
+        "result",
+        "hasil"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Di mana makan siang jika hujan?",
+        "options": [
+          "Halaman",
+          "Restoran",
+          "Aula sekolah"
+        ],
+        "key": "Aula sekolah",
+        "why": "If it rains memperkenalkan syarat untuk makan di aula."
+      },
+      {
+        "prompt": "If Leo ___ early, we’ll have breakfast together.",
+        "options": [
+          "will arrive",
+          "arrives",
+          "arrive"
+        ],
+        "key": "arrives",
+        "why": "Gunakan simple present dengan Leo pada bagian if."
+      },
+      {
+        "prompt": "Apa arti “if” dalam topik ini?",
+        "options": [
+          "jika",
+          "memerlukan",
+          "tinggi badan"
+        ],
+        "key": "jika",
+        "why": "Dalam konteks jika rencana berubah, “if” berarti jika."
+      },
+      {
+        "prompt": "Siapa yang memenuhi syarat sarapan gratis?",
+        "options": [
+          "Peserta yang tiba 07.40",
+          "Peserta yang tiba 07.20",
+          "Peserta yang tiba 08.00"
+        ],
+        "key": "Peserta yang tiba 07.20",
+        "why": "Before half past seven berarti sebelum pukul 07.30."
+      },
+      {
+        "prompt": "Mengapa peserta harus menyebutkan tinggi badan?",
+        "options": [
+          "Untuk memilih ukuran sepeda",
+          "Untuk menentukan waktu",
+          "Untuk menghitung harga"
+        ],
+        "key": "Untuk memilih ukuran sepeda",
+        "why": "Right size berarti ukuran yang sesuai."
+      }
+    ],
+    "review": {
+      "prompt": "If you send me the address, I ___ you there.",
+      "options": [
+        "will meet",
+        "meeting",
+        "met"
+      ],
+      "key": "will meet",
+      "why": "Hasil yang mungkin terjadi di masa depan memakai will dan kata kerja dasar."
+    },
+    "finalCheck": {
+      "prompt": "We’ll miss the train if we ___ now. (tidak berangkat)",
+      "options": [
+        "don’t leave",
+        "won’t leave",
+        "didn’t leave"
+      ],
+      "key": "don’t leave",
+      "why": "Bagian kondisi tetap memakai simple present meski ada di akhir."
+    }
+  },
+  {
+    "title": "Mengubah jadwal dengan sopan",
+    "goal": "Menolak undangan dan mengusulkan waktu pengganti.",
+    "rule": "Could we dan how about",
+    "note": "Gunakan Could we ditambah kata kerja dasar untuk mengusulkan perubahan. How about dapat diikuti waktu atau bentuk -ing. Setelah Would you like gunakan to dan kata kerja dasar untuk mengajak.",
+    "example": "How about meeting after lunch?",
+    "exampleMeaning": "Bagaimana kalau bertemu setelah makan siang?",
+    "wrong": "How about meet on Friday?",
+    "fixed": "How about meeting on Friday?",
+    "tip": "Setelah about, kegiatan dinyatakan dengan bentuk -ing.",
+    "task": "Balas undangan makan malam. Sampaikan alasan tidak bisa hadir dan usulkan waktu lain.",
+    "model": "Thanks for inviting me. I’m afraid I’m working on Friday. Could we meet on Sunday instead?",
+    "text": "Could we move our meeting to Thursday? I'm afraid I'm busy then. How about Friday morning? That works for me.",
+    "meaning": "Bisakah kita memindahkan pertemuan ke Kamis? Maaf, saat itu saya sibuk. Bagaimana kalau Jumat pagi? Saya bisa.",
+    "dictation": "Would you like to join us?",
+    "reading": "Dear Ali, thanks for inviting me to dinner on Wednesday. I have an evening class that day, so I cannot come. Would you like to meet for lunch on Saturday instead? There is a new noodle shop opposite the cinema. Let me know by Friday.",
+    "translation": "Ali, terima kasih atas undangan makan malam Rabu. Hari itu saya ada kelas malam sehingga tidak bisa datang. Maukah kamu bertemu untuk makan siang Sabtu? Ada kedai mi baru di seberang bioskop. Kabari saya paling lambat Jumat.",
+    "id": "en-a2-12",
+    "vocab": [
+      [
+        "move a meeting",
+        "mengubah jadwal pertemuan"
+      ],
+      [
+        "I’m afraid",
+        "maaf (sebelum kabar kurang baik)"
+      ],
+      [
+        "how about",
+        "bagaimana kalau"
+      ],
+      [
+        "that works for me",
+        "saya bisa pada waktu itu"
+      ],
+      [
+        "invite",
+        "mengundang"
+      ],
+      [
+        "noodle shop",
+        "kedai mi"
+      ],
+      [
+        "opposite",
+        "di seberang"
+      ],
+      [
+        "by Friday",
+        "paling lambat Jumat"
+      ],
+      [
+        "let me know",
+        "kabari saya"
+      ],
+      [
+        "accept",
+        "menerima"
+      ],
+      [
+        "decline",
+        "menolak dengan sopan"
+      ],
+      [
+        "available",
+        "luang"
+      ],
+      [
+        "reschedule",
+        "menjadwalkan ulang"
+      ],
+      [
+        "evening class",
+        "kelas malam"
+      ],
+      [
+        "suggest",
+        "mengusulkan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Waktu apa yang akhirnya disepakati untuk pertemuan?",
+        "options": [
+          "Kamis pagi",
+          "Jumat malam",
+          "Jumat pagi"
+        ],
+        "key": "Jumat pagi",
+        "why": "That works for me menyetujui Friday morning."
+      },
+      {
+        "prompt": "Would you like ___ us for lunch?",
+        "options": [
+          "joining",
+          "to join",
+          "joined"
+        ],
+        "key": "to join",
+        "why": "Would like diikuti to dan kata kerja dasar."
+      },
+      {
+        "prompt": "Apa arti “move a meeting” dalam topik ini?",
+        "options": [
+          "mengundang",
+          "mengubah jadwal pertemuan",
+          "bagaimana kalau"
+        ],
+        "key": "mengubah jadwal pertemuan",
+        "why": "Dalam konteks mengubah jadwal dengan sopan, “move a meeting” berarti mengubah jadwal pertemuan."
+      },
+      {
+        "prompt": "Mengapa penulis tidak bisa makan malam Rabu?",
+        "options": [
+          "Sedang di luar kota",
+          "Mengikuti kelas malam",
+          "Bekerja di bioskop"
+        ],
+        "key": "Mengikuti kelas malam",
+        "why": "An evening class adalah kegiatan yang bertabrakan dengan undangan."
+      },
+      {
+        "prompt": "Kapan Ali perlu memberi kepastian paling lambat?",
+        "options": [
+          "Jumat",
+          "Minggu",
+          "Sabtu"
+        ],
+        "key": "Jumat",
+        "why": "By Friday menjadikan Jumat sebagai batas waktu."
+      }
+    ],
+    "review": {
+      "prompt": "A colleague asks to meet on Monday. Pilih usul waktu pengganti.",
+      "options": [
+        "How about Tuesday afternoon?",
+        "Monday is fine.",
+        "See you on Monday."
+      ],
+      "key": "How about Tuesday afternoon?",
+      "why": "How about memperkenalkan alternatif waktu."
+    },
+    "finalCheck": {
+      "prompt": "Could we ___ the call to next Tuesday?",
+      "options": [
+        "moving",
+        "move",
+        "to move"
+      ],
+      "key": "move",
+      "why": "Setelah could dan subjek gunakan bentuk dasar."
+    }
+  },
+  {
+    "title": "Takaran di dapur",
+    "goal": "Memilih kata jumlah untuk bahan yang bisa dan tidak bisa dihitung.",
+    "rule": "A few, a little, too dan enough",
+    "note": "Gunakan a few dengan benda jamak yang bisa dihitung dan a little dengan benda tak terhitung. Too many dan too much berarti berlebihan. Letakkan enough sebelum benda tetapi sesudah kata sifat.",
+    "example": "We have enough apples, but the tea isn’t sweet enough.",
+    "exampleMeaning": "Apel kita cukup, tetapi tehnya kurang manis.",
+    "wrong": "Add a few milk.",
+    "fixed": "Add a little milk.",
+    "tip": "Milk tidak dihitung langsung. A few bottles of milk benar karena bottles dapat dihitung.",
+    "task": "Tulis tiga langkah membuat camilan. Gunakan a few dan a little.",
+    "model": "Cut a few strawberries. Add a little yoghurt. Mix everything in a bowl.",
+    "text": "Do we have enough tomatoes for the soup? We've got a few, but there's only a little oil left. I'll buy some.",
+    "meaning": "Apakah tomat untuk sup cukup? Ada beberapa, tetapi minyak tersisa sedikit. Saya akan membelinya.",
+    "dictation": "There is too much sugar.",
+    "reading": "For the fruit salad, cut two apples and a banana into small pieces. Add a few grapes and a little lemon juice. If the fruit is sweet enough, you do not need any honey. Put the bowl in the fridge for twenty minutes before serving.",
+    "translation": "Untuk salad buah, potong kecil dua apel dan satu pisang. Tambahkan beberapa anggur dan sedikit perasan lemon. Jika buah sudah cukup manis, kamu tidak perlu madu. Masukkan mangkuk ke kulkas selama dua puluh menit sebelum disajikan.",
+    "id": "en-a2-13",
+    "vocab": [
+      [
+        "a few",
+        "beberapa"
+      ],
+      [
+        "a little",
+        "sedikit"
+      ],
+      [
+        "oil",
+        "minyak"
+      ],
+      [
+        "left over",
+        "tersisa"
+      ],
+      [
+        "grapes",
+        "anggur"
+      ],
+      [
+        "honey",
+        "madu"
+      ],
+      [
+        "bowl",
+        "mangkuk"
+      ],
+      [
+        "fridge",
+        "kulkas"
+      ],
+      [
+        "lemon juice",
+        "perasan lemon"
+      ],
+      [
+        "add",
+        "menambahkan"
+      ],
+      [
+        "piece",
+        "potongan"
+      ],
+      [
+        "serve",
+        "menyajikan"
+      ],
+      [
+        "sweet",
+        "manis"
+      ],
+      [
+        "too much",
+        "terlalu banyak"
+      ],
+      [
+        "enough",
+        "cukup"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bahan apa yang hampir habis dalam rekaman?",
+        "options": [
+          "Sup",
+          "Tomat",
+          "Minyak"
+        ],
+        "key": "Minyak",
+        "why": "Only a little oil left berarti hanya sedikit minyak tersisa."
+      },
+      {
+        "prompt": "Please add ___ grapes to the bowl. (beberapa)",
+        "options": [
+          "much",
+          "a few",
+          "a little"
+        ],
+        "key": "a few",
+        "why": "Grapes berbentuk jamak dan dapat dihitung."
+      },
+      {
+        "prompt": "Apa arti “a few” dalam topik ini?",
+        "options": [
+          "cukup",
+          "sedikit",
+          "beberapa"
+        ],
+        "key": "beberapa",
+        "why": "Dalam konteks takaran di dapur, “a few” berarti beberapa."
+      },
+      {
+        "prompt": "Kapan madu boleh dilewatkan?",
+        "options": [
+          "Jika buah cukup manis",
+          "Jika tidak ada lemon",
+          "Jika buah dingin"
+        ],
+        "key": "Jika buah cukup manis",
+        "why": "Sweet enough berarti sudah cukup manis."
+      },
+      {
+        "prompt": "Berapa lama salad didinginkan?",
+        "options": [
+          "1 jam",
+          "20 menit",
+          "2 menit"
+        ],
+        "key": "20 menit",
+        "why": "For twenty minutes menunjukkan durasi pendinginan."
+      }
+    ],
+    "review": {
+      "prompt": "We have ___ time before the bus comes. (sedikit)",
+      "options": [
+        "a little",
+        "many",
+        "a few"
+      ],
+      "key": "a little",
+      "why": "Time untuk durasi adalah benda tak terhitung."
+    },
+    "finalCheck": {
+      "prompt": "There are ___ chairs in this tiny room. (terlalu banyak)",
+      "options": [
+        "too much",
+        "a little",
+        "too many"
+      ],
+      "key": "too many",
+      "why": "Gunakan too many untuk benda yang bisa dihitung."
+    }
+  },
+  {
+    "title": "Penukaran dan pengembalian barang",
+    "goal": "Meminta solusi untuk barang yang tidak sesuai.",
+    "rule": "Could I dan could you",
+    "note": "Could I meminta izin melakukan sesuatu. Could you meminta orang lain melakukan sesuatu. Gunakan too diikuti kata sifat untuk menjelaskan masalah dan not diikuti kata sifat serta enough untuk kekurangan.",
+    "example": "Could you help me? These shoes aren’t wide enough.",
+    "exampleMeaning": "Bisakah Anda membantu? Sepatu ini kurang lebar.",
+    "wrong": "Could I to return this?",
+    "fixed": "Could I return this?",
+    "tip": "Setelah could dan subjek gunakan kata kerja dasar tanpa to.",
+    "task": "Tulis percakapan singkat yang menjelaskan masalah, permintaan, dan tanggapan petugas.",
+    "model": "Could I exchange this coat? It’s too big. Of course. Could you show me your receipt?",
+    "text": "Could I exchange this sweater, please? It's too tight. Of course. Have you got the receipt? Yes, here it is.",
+    "meaning": "Bolehkah saya menukar sweter ini? Terlalu ketat. Tentu. Apakah ada struknya? Ya, ini.",
+    "dictation": "Could you show me another colour?",
+    "reading": "You can return unused clothes within fourteen days. Please bring the receipt and keep the label on the item. We can give you a refund or a different size. For online orders, send us an email first. Delivery costs are not included in the refund.",
+    "translation": "Pakaian yang belum dipakai bisa dikembalikan dalam 14 hari. Bawa struk dan biarkan label terpasang. Kami bisa mengembalikan uang atau mengganti ukuran. Untuk pesanan daring, kirim surel dahulu. Ongkos kirim tidak ikut dikembalikan.",
+    "id": "en-a2-14",
+    "vocab": [
+      [
+        "exchange",
+        "menukar"
+      ],
+      [
+        "sweater",
+        "sweter"
+      ],
+      [
+        "tight",
+        "ketat"
+      ],
+      [
+        "receipt",
+        "struk"
+      ],
+      [
+        "unused",
+        "belum dipakai"
+      ],
+      [
+        "label",
+        "label"
+      ],
+      [
+        "refund",
+        "pengembalian uang"
+      ],
+      [
+        "delivery",
+        "pengiriman"
+      ],
+      [
+        "within",
+        "dalam jangka waktu"
+      ],
+      [
+        "return",
+        "mengembalikan"
+      ],
+      [
+        "order",
+        "pesanan"
+      ],
+      [
+        "item",
+        "barang"
+      ],
+      [
+        "loose",
+        "longgar"
+      ],
+      [
+        "include",
+        "mencakup"
+      ],
+      [
+        "another",
+        "yang lain"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pelanggan ingin menukar sweter?",
+        "options": [
+          "Warnanya salah",
+          "Ada lubang",
+          "Terlalu ketat"
+        ],
+        "key": "Terlalu ketat",
+        "why": "Too tight menyatakan ukuran yang terlalu ketat."
+      },
+      {
+        "prompt": "Could you ___ me a larger size?",
+        "options": [
+          "showing",
+          "showed",
+          "show"
+        ],
+        "key": "show",
+        "why": "Could you diikuti bentuk dasar show."
+      },
+      {
+        "prompt": "Apa arti “exchange” dalam topik ini?",
+        "options": [
+          "belum dipakai",
+          "menukar",
+          "barang"
+        ],
+        "key": "menukar",
+        "why": "Dalam konteks penukaran dan pengembalian barang, “exchange” berarti menukar."
+      },
+      {
+        "prompt": "Apa langkah awal pengembalian pesanan daring?",
+        "options": [
+          "Kirim surel",
+          "Lepas label",
+          "Buang struk"
+        ],
+        "key": "Kirim surel",
+        "why": "Send us an email first menyatakan langkah pertama."
+      },
+      {
+        "prompt": "Biaya apa yang tidak dikembalikan?",
+        "options": [
+          "Seluruh pembayaran",
+          "Harga pakaian",
+          "Ongkos kirim"
+        ],
+        "key": "Ongkos kirim",
+        "why": "Delivery costs are not included mengecualikan biaya pengiriman."
+      }
+    ],
+    "review": {
+      "prompt": "Permintaan mana yang meminta petugas membantu melakukan sesuatu?",
+      "options": [
+        "Could I sit here?",
+        "Can I pay in cash?",
+        "Could you check the price?"
+      ],
+      "key": "Could you check the price?",
+      "why": "Could you meminta orang lain bertindak. Could I meminta izin bagi diri sendiri."
+    },
+    "finalCheck": {
+      "prompt": "These trousers are not ___ for me. (cukup panjang)",
+      "options": [
+        "enough long",
+        "too enough",
+        "long enough"
+      ],
+      "key": "long enough",
+      "why": "Enough diletakkan setelah kata sifat long."
+    }
+  },
+  {
+    "title": "Aturan dan pilihan",
+    "goal": "Membedakan kewajiban, larangan, dan hal yang boleh dilewati.",
+    "rule": "Must, have to dan don’t have to",
+    "note": "Must dan have to menyatakan kewajiban. Mustn’t berarti tidak boleh. Don’t have to berarti tidak wajib, tetapi tetap boleh. Untuk he atau she gunakan has to, sedangkan pertanyaannya memakai Does dan have to.",
+    "example": "You mustn’t run, but you don’t have to sit down.",
+    "exampleMeaning": "Kamu dilarang berlari, tetapi tidak wajib duduk.",
+    "wrong": "He have to sign in.",
+    "fixed": "He has to sign in.",
+    "tip": "Have berubah menjadi has dalam pernyataan positif dengan he.",
+    "task": "Buat tiga aturan untuk ruang belajar. Tuliskan satu kewajiban, satu larangan, dan satu pilihan.",
+    "model": "You must keep the room clean. You mustn’t shout. You don’t have to bring a laptop.",
+    "text": "Do I have to wear a uniform? No, you don't have to. But you must wear your name badge and you mustn't use your phone in class.",
+    "meaning": "Apakah saya wajib memakai seragam? Tidak wajib. Namun kamu harus memakai tanda nama dan tidak boleh menggunakan ponsel di kelas.",
+    "dictation": "You must keep the door closed.",
+    "reading": "Welcome to the art studio. Everyone has to sign in at the desk. You must not take food into the painting room. You can use our brushes, so you do not have to bring your own. Please wash them before you leave.",
+    "translation": "Selamat datang di studio seni. Semua orang wajib mengisi daftar hadir di meja depan. Makanan dilarang dibawa ke ruang melukis. Kamu boleh menggunakan kuas kami sehingga tidak wajib membawa sendiri. Cuci kuas sebelum pergi.",
+    "id": "en-a2-15",
+    "vocab": [
+      [
+        "uniform",
+        "seragam"
+      ],
+      [
+        "badge",
+        "tanda pengenal"
+      ],
+      [
+        "have to",
+        "harus"
+      ],
+      [
+        "must not",
+        "dilarang"
+      ],
+      [
+        "sign in",
+        "mengisi daftar hadir"
+      ],
+      [
+        "studio",
+        "studio"
+      ],
+      [
+        "brush",
+        "kuas"
+      ],
+      [
+        "wash",
+        "mencuci"
+      ],
+      [
+        "everyone",
+        "semua orang"
+      ],
+      [
+        "wear",
+        "mengenakan"
+      ],
+      [
+        "allowed",
+        "diizinkan"
+      ],
+      [
+        "rule",
+        "peraturan"
+      ],
+      [
+        "optional",
+        "tidak wajib"
+      ],
+      [
+        "required",
+        "diwajibkan"
+      ],
+      [
+        "own",
+        "sendiri"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang wajib dikenakan meski seragam tidak wajib?",
+        "options": [
+          "Topi",
+          "Jaket",
+          "Tanda nama"
+        ],
+        "key": "Tanda nama",
+        "why": "Must wear your name badge menunjukkan kewajiban."
+      },
+      {
+        "prompt": "Visitors ___ touch the paintings. (dilarang)",
+        "options": [
+          "can",
+          "mustn’t",
+          "don’t have to"
+        ],
+        "key": "mustn’t",
+        "why": "Mustn’t menyatakan larangan tegas."
+      },
+      {
+        "prompt": "Apa arti “uniform” dalam topik ini?",
+        "options": [
+          "kuas",
+          "mengisi daftar hadir",
+          "seragam"
+        ],
+        "key": "seragam",
+        "why": "Dalam konteks aturan dan pilihan, “uniform” berarti seragam."
+      },
+      {
+        "prompt": "Apa yang dilarang masuk ruang melukis?",
+        "options": [
+          "Buku",
+          "Kuas sendiri",
+          "Makanan"
+        ],
+        "key": "Makanan",
+        "why": "Must not take food berarti larangan membawa makanan."
+      },
+      {
+        "prompt": "Mengapa peserta tidak wajib membawa kuas?",
+        "options": [
+          "Tidak ada kegiatan melukis",
+          "Studio menyediakan kuas",
+          "Kuas tidak boleh digunakan"
+        ],
+        "key": "Studio menyediakan kuas",
+        "why": "You can use our brushes menunjukkan alat tersedia."
+      }
+    ],
+    "review": {
+      "prompt": "Wearing a hat is optional. What does that mean?",
+      "options": [
+        "You must wear one.",
+        "You mustn’t wear one.",
+        "You don’t have to wear one."
+      ],
+      "key": "You don’t have to wear one.",
+      "why": "Optional berarti boleh memakai atau tidak."
+    },
+    "finalCheck": {
+      "prompt": "Tickets are free for children. They ___ pay.",
+      "options": [
+        "don’t have to",
+        "must",
+        "have to"
+      ],
+      "key": "don’t have to",
+      "why": "Tidak perlu membayar berarti tidak ada kewajiban."
+    }
+  },
+  {
+    "title": "Memberi saran belajar",
+    "goal": "Meminta dan memberi saran yang dapat dilakukan.",
+    "rule": "Should dan shouldn’t",
+    "note": "Gunakan should ditambah kata kerja dasar untuk saran. Shouldn’t menyarankan agar sesuatu dihindari. Untuk meminta saran letakkan should sebelum subjek, misalnya What should we practise?",
+    "example": "You should speak a little every day.",
+    "exampleMeaning": "Sebaiknya kamu berbicara sedikit setiap hari.",
+    "wrong": "She should studies more.",
+    "fixed": "She should study more.",
+    "tip": "Sesudah should, bentuk kata kerja tidak berubah meskipun subjeknya she.",
+    "task": "Berikan dua saran positif dan satu hal yang sebaiknya dihindari sebelum presentasi.",
+    "model": "You should practise aloud. You should time your talk. You shouldn’t write every word on your slides.",
+    "text": "I keep forgetting new words. What should I do? You should write them in short sentences. You shouldn't try to learn fifty words at once.",
+    "meaning": "Saya sering lupa kata baru. Apa yang sebaiknya saya lakukan? Tulislah kata itu dalam kalimat pendek. Sebaiknya jangan mencoba menghafal lima puluh kata sekaligus.",
+    "dictation": "You should ask for help.",
+    "reading": "When you give a short talk in English, you should choose a topic you know well. Write a few key words on a card. You should not read every sentence. Practise with a friend and ask which part is difficult to understand.",
+    "translation": "Saat memberikan presentasi singkat dalam bahasa Inggris, sebaiknya pilih topik yang kamu kuasai. Tulis beberapa kata kunci pada kartu. Jangan membaca setiap kalimat. Berlatihlah dengan teman dan tanyakan bagian mana yang sulit dipahami.",
+    "id": "en-a2-16",
+    "vocab": [
+      [
+        "forget",
+        "lupa"
+      ],
+      [
+        "should",
+        "sebaiknya"
+      ],
+      [
+        "at once",
+        "sekaligus"
+      ],
+      [
+        "sentence",
+        "kalimat"
+      ],
+      [
+        "topic",
+        "topik"
+      ],
+      [
+        "key word",
+        "kata kunci"
+      ],
+      [
+        "talk",
+        "presentasi singkat"
+      ],
+      [
+        "understand",
+        "memahami"
+      ],
+      [
+        "practise",
+        "berlatih"
+      ],
+      [
+        "advice",
+        "saran"
+      ],
+      [
+        "difficult",
+        "sulit"
+      ],
+      [
+        "choose",
+        "memilih"
+      ],
+      [
+        "card",
+        "kartu"
+      ],
+      [
+        "remember",
+        "mengingat"
+      ],
+      [
+        "improve",
+        "meningkatkan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa saran untuk mengingat kata baru?",
+        "options": [
+          "Hafalkan 50 sekaligus",
+          "Gunakan dalam kalimat pendek",
+          "Hindari menulis"
+        ],
+        "key": "Gunakan dalam kalimat pendek",
+        "why": "Write them in short sentences adalah saran utama."
+      },
+      {
+        "prompt": "You ___ read every word from your slides. (sebaiknya tidak)",
+        "options": [
+          "shouldn’t",
+          "must always",
+          "should"
+        ],
+        "key": "shouldn’t",
+        "why": "Shouldn’t menyarankan agar sesuatu dihindari."
+      },
+      {
+        "prompt": "Apa arti “forget” dalam topik ini?",
+        "options": [
+          "lupa",
+          "sebaiknya",
+          "sulit"
+        ],
+        "key": "lupa",
+        "why": "Dalam konteks memberi saran belajar, “forget” berarti lupa."
+      },
+      {
+        "prompt": "Topik seperti apa yang disarankan untuk presentasi?",
+        "options": [
+          "Topik terpanjang",
+          "Topik yang belum dikenal",
+          "Topik yang dikuasai"
+        ],
+        "key": "Topik yang dikuasai",
+        "why": "Know well berarti memahami dengan baik."
+      },
+      {
+        "prompt": "Apa yang perlu ditanyakan kepada teman setelah berlatih?",
+        "options": [
+          "Bagian yang sulit dipahami",
+          "Harga kartu",
+          "Lokasi kelas"
+        ],
+        "key": "Bagian yang sulit dipahami",
+        "why": "Which part is difficult to understand meminta umpan balik."
+      }
+    ],
+    "review": {
+      "prompt": "A friend wants to learn new words. Pilih saran yang tepat secara tata bahasa.",
+      "options": [
+        "You should use flashcards.",
+        "You should using flashcards.",
+        "You should to use flashcards."
+      ],
+      "key": "You should use flashcards.",
+      "why": "Should langsung diikuti kata kerja dasar use."
+    },
+    "finalCheck": {
+      "prompt": "What should I ___ before the interview?",
+      "options": [
+        "practise",
+        "practised",
+        "practising"
+      ],
+      "key": "practise",
+      "why": "Pertanyaan dengan should menggunakan kata kerja dasar."
+    }
+  },
+  {
+    "title": "Menjelaskan orang dan tempat",
+    "goal": "Menambahkan informasi untuk memperjelas orang, tempat, atau benda.",
+    "rule": "Who, which, that dan where",
+    "note": "Gunakan who untuk orang, which untuk benda, dan where untuk tempat terjadinya kegiatan. That bisa menggantikan who atau which dalam klausa pembatas. Hindari menambahkan subjek kedua jika who sudah menjadi subjek.",
+    "example": "I need a guide who knows this area.",
+    "exampleMeaning": "Saya perlu pemandu yang mengenal daerah ini.",
+    "wrong": "She is a guide who she speaks English.",
+    "fixed": "She is a guide who speaks English.",
+    "tip": "Who sudah berfungsi sebagai subjek speaks sehingga she tidak perlu diulang.",
+    "task": "Deskripsikan seseorang, satu benda, dan satu tempat tanpa menyebut namanya.",
+    "model": "This is a person who teaches children. This is a tool that cuts paper. This is a place where we borrow books.",
+    "text": "I'm looking for someone who can fix my laptop. Try the shop that opened near the station. They fixed mine last week.",
+    "meaning": "Saya mencari orang yang bisa memperbaiki laptop. Coba toko yang baru buka dekat stasiun. Mereka memperbaiki laptop saya minggu lalu.",
+    "dictation": "This is the place where we met.",
+    "reading": "We need a volunteer who speaks English and Spanish. The visitor centre is a place where tourists can ask questions. You will use a computer that shows local bus routes. The job is on Saturday mornings, and we provide lunch.",
+    "translation": "Kami membutuhkan relawan yang bisa berbahasa Inggris dan Spanyol. Pusat informasi adalah tempat wisatawan bisa bertanya. Kamu akan menggunakan komputer yang menampilkan rute bus lokal. Kegiatannya Sabtu pagi dan kami menyediakan makan siang.",
+    "id": "en-a2-17",
+    "vocab": [
+      [
+        "fix",
+        "memperbaiki"
+      ],
+      [
+        "laptop",
+        "komputer jinjing"
+      ],
+      [
+        "someone",
+        "seseorang"
+      ],
+      [
+        "near",
+        "di dekat"
+      ],
+      [
+        "volunteer",
+        "relawan"
+      ],
+      [
+        "visitor centre",
+        "pusat informasi pengunjung"
+      ],
+      [
+        "tourist",
+        "wisatawan"
+      ],
+      [
+        "provide",
+        "menyediakan"
+      ],
+      [
+        "local",
+        "setempat"
+      ],
+      [
+        "route",
+        "jalur"
+      ],
+      [
+        "place",
+        "tempat"
+      ],
+      [
+        "job",
+        "pekerjaan"
+      ],
+      [
+        "language",
+        "bahasa"
+      ],
+      [
+        "speak",
+        "berbicara"
+      ],
+      [
+        "question",
+        "pertanyaan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Di mana toko perbaikan yang direkomendasikan?",
+        "options": [
+          "Di dalam sekolah",
+          "Dekat stasiun",
+          "Di pasar"
+        ],
+        "key": "Dekat stasiun",
+        "why": "Near the station menjelaskan lokasi toko."
+      },
+      {
+        "prompt": "A chef is someone ___ prepares food.",
+        "options": [
+          "where",
+          "when",
+          "who"
+        ],
+        "key": "who",
+        "why": "Who menjelaskan orang dan menjadi subjek prepares."
+      },
+      {
+        "prompt": "Apa arti “fix” dalam topik ini?",
+        "options": [
+          "memperbaiki",
+          "komputer jinjing",
+          "tempat"
+        ],
+        "key": "memperbaiki",
+        "why": "Dalam konteks menjelaskan orang dan tempat, “fix” berarti memperbaiki."
+      },
+      {
+        "prompt": "Bahasa apa yang dibutuhkan untuk menjadi relawan?",
+        "options": [
+          "Inggris dan Spanyol",
+          "Inggris dan Italia",
+          "Spanyol dan Jepang"
+        ],
+        "key": "Inggris dan Spanyol",
+        "why": "And berarti kedua bahasa diperlukan."
+      },
+      {
+        "prompt": "Apa informasi yang ditampilkan komputer?",
+        "options": [
+          "Jadwal relawan",
+          "Rute bus lokal",
+          "Harga makanan"
+        ],
+        "key": "Rute bus lokal",
+        "why": "Shows local bus routes menjelaskan fungsi komputer."
+      }
+    ],
+    "review": {
+      "prompt": "I found a website ___ lists free events.",
+      "options": [
+        "where",
+        "who",
+        "which"
+      ],
+      "key": "which",
+      "why": "Which menggantikan website sebagai subjek lists."
+    },
+    "finalCheck": {
+      "prompt": "This is the café ___ we first met.",
+      "options": [
+        "where",
+        "whose",
+        "who"
+      ],
+      "key": "where",
+      "why": "Where memperkenalkan tempat pertemuan."
+    }
+  },
+  {
+    "title": "Barang hilang dan kepemilikan",
+    "goal": "Menanyakan pemilik benda dan menjelaskan cirinya.",
+    "rule": "Possessive pronouns dan object pronouns",
+    "note": "My dan your harus diikuti benda. Mine dan yours dapat berdiri sendiri. Setelah kata kerja atau kata depan gunakan bentuk objek seperti me, him, her, us dan them. Gunakan whose untuk menanyakan kepemilikan.",
+    "example": "Whose scarf is this? It’s hers. Please give it to her.",
+    "exampleMeaning": "Ini syal siapa? Miliknya. Tolong berikan kepadanya.",
+    "wrong": "This is mine bag.",
+    "fixed": "This is my bag.",
+    "tip": "Gunakan my bag atau This bag is mine. Mine tidak langsung mendahului benda.",
+    "task": "Buat pesan tentang tas yang ditemukan. Tanyakan siapa pemiliknya dan minta ciri tambahan.",
+    "model": "I found a bag by the door. Is it yours? Please tell me what is inside it.",
+    "text": "Is this notebook yours? No, mine has a green cover. That one belongs to Kim. I'll give it to her after class.",
+    "meaning": "Apakah buku catatan ini milikmu? Bukan, milik saya bersampul hijau. Itu milik Kim. Saya akan memberikannya kepadanya setelah kelas.",
+    "dictation": "These keys are not mine.",
+    "reading": "Two visitors left bags at the sports centre. One bag is black and has a towel inside. The other is brown and has a pair of glasses in the front pocket. If one of these bags is yours, describe it to us at reception before six.",
+    "translation": "Dua pengunjung meninggalkan tas di pusat olahraga. Satu tas hitam berisi handuk. Yang lain cokelat dan ada kacamata di saku depan. Jika salah satunya milikmu, jelaskan cirinya kepada kami di resepsionis sebelum pukul enam.",
+    "id": "en-a2-18",
+    "vocab": [
+      [
+        "mine",
+        "milik saya"
+      ],
+      [
+        "yours",
+        "milikmu"
+      ],
+      [
+        "cover",
+        "sampul"
+      ],
+      [
+        "belong to",
+        "milik"
+      ],
+      [
+        "towel",
+        "handuk"
+      ],
+      [
+        "pocket",
+        "saku"
+      ],
+      [
+        "describe",
+        "mendeskripsikan"
+      ],
+      [
+        "reception",
+        "meja resepsionis"
+      ],
+      [
+        "pair",
+        "pasang"
+      ],
+      [
+        "glasses",
+        "kacamata"
+      ],
+      [
+        "hers",
+        "miliknya (perempuan)"
+      ],
+      [
+        "theirs",
+        "milik mereka"
+      ],
+      [
+        "ours",
+        "milik kami"
+      ],
+      [
+        "other",
+        "yang lain"
+      ],
+      [
+        "lost property",
+        "barang hilang"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa warna sampul buku milik pembicara yang menjawab?",
+        "options": [
+          "Merah",
+          "Biru",
+          "Hijau"
+        ],
+        "key": "Hijau",
+        "why": "Mine has a green cover menjelaskan buku miliknya."
+      },
+      {
+        "prompt": "This bag is not my bag. It is ___. (milik mereka)",
+        "options": [
+          "their",
+          "them",
+          "theirs"
+        ],
+        "key": "theirs",
+        "why": "Theirs berdiri sendiri tanpa kata benda."
+      },
+      {
+        "prompt": "Apa arti “mine” dalam topik ini?",
+        "options": [
+          "milik",
+          "milik saya",
+          "yang lain"
+        ],
+        "key": "milik saya",
+        "why": "Dalam konteks barang hilang dan kepemilikan, “mine” berarti milik saya."
+      },
+      {
+        "prompt": "Apa isi tas hitam?",
+        "options": [
+          "Handuk",
+          "Buku",
+          "Kacamata"
+        ],
+        "key": "Handuk",
+        "why": "The black bag has a towel inside."
+      },
+      {
+        "prompt": "Bagaimana pengunjung membuktikan kepemilikan tas?",
+        "options": [
+          "Menjelaskan ciri tas",
+          "Membayar biaya",
+          "Mengirim foto lewat pos"
+        ],
+        "key": "Menjelaskan ciri tas",
+        "why": "A towel inside berarti ada handuk di dalam tas yang berwarna hitam."
+      }
+    ],
+    "review": {
+      "prompt": "My sister owns these gloves. They are ___.",
+      "options": [
+        "her",
+        "hers",
+        "she"
+      ],
+      "key": "hers",
+      "why": "Hers menggantikan her gloves dan dapat berdiri sendiri."
+    },
+    "finalCheck": {
+      "prompt": "Those are our coats. Please give them to ___.",
+      "options": [
+        "ours",
+        "us",
+        "we"
+      ],
+      "key": "us",
+      "why": "Sesudah to diperlukan objek us."
+    }
+  },
+  {
+    "title": "Petunjuk layanan daring",
+    "goal": "Menyusun langkah berurutan agar pembaca dapat mengikuti instruksi.",
+    "rule": "Imperatives dan penanda urutan",
+    "note": "Awali instruksi dengan kata kerja dasar. Gunakan first, next, then, finally untuk mengatur urutan. Setelah before atau after tanpa subjek, gunakan bentuk -ing. Untuk larangan gunakan don’t dan kata kerja dasar.",
+    "example": "Check the date before booking a ticket.",
+    "exampleMeaning": "Periksa tanggal sebelum memesan tiket.",
+    "wrong": "After click the button, wait.",
+    "fixed": "After clicking the button, wait.",
+    "tip": "Sesudah after gunakan clicking atau klausa lengkap seperti after you click.",
+    "task": "Tulis empat langkah cara meminjam buku secara daring dengan penanda urutan.",
+    "model": "First, open the website. Next, sign in. Then, find the book. Finally, click the borrow button.",
+    "text": "First, download the app. Then enter your email address. After that, choose a password. Finally, check your inbox for a message.",
+    "meaning": "Pertama, unduh aplikasi. Lalu masukkan alamat surel. Setelah itu, pilih kata sandi. Terakhir, periksa pesan di kotak masuk.",
+    "dictation": "Please check the address before you send it.",
+    "reading": "To borrow a library book online, first open the library website and sign in. Next, search for the title. If the book is available, click the green button. You can read it for two weeks. After that, it returns automatically.",
+    "translation": "Untuk meminjam buku perpustakaan daring, pertama buka situs perpustakaan dan masuk. Berikutnya cari judul. Jika tersedia, klik tombol hijau. Kamu bisa membacanya selama dua minggu. Setelah itu buku dikembalikan otomatis.",
+    "id": "en-a2-19",
+    "vocab": [
+      [
+        "download",
+        "mengunduh"
+      ],
+      [
+        "enter",
+        "memasukkan"
+      ],
+      [
+        "password",
+        "kata sandi"
+      ],
+      [
+        "inbox",
+        "kotak masuk"
+      ],
+      [
+        "borrow",
+        "meminjam"
+      ],
+      [
+        "website",
+        "situs web"
+      ],
+      [
+        "search for",
+        "mencari"
+      ],
+      [
+        "button",
+        "tombol"
+      ],
+      [
+        "automatically",
+        "secara otomatis"
+      ],
+      [
+        "title",
+        "judul"
+      ],
+      [
+        "click",
+        "mengeklik"
+      ],
+      [
+        "online",
+        "daring"
+      ],
+      [
+        "next",
+        "berikutnya"
+      ],
+      [
+        "finally",
+        "akhirnya"
+      ],
+      [
+        "after that",
+        "setelah itu"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa langkah sesudah memasukkan alamat surel?",
+        "options": [
+          "Memilih kata sandi",
+          "Menghapus aplikasi",
+          "Memeriksa harga"
+        ],
+        "key": "Memilih kata sandi",
+        "why": "After that mengarahkan pengguna ke choose a password."
+      },
+      {
+        "prompt": "Before ___ the app, check the price.",
+        "options": [
+          "downloading",
+          "downloaded",
+          "download"
+        ],
+        "key": "downloading",
+        "why": "Sesudah before tanpa subjek gunakan bentuk -ing."
+      },
+      {
+        "prompt": "Apa arti “download” dalam topik ini?",
+        "options": [
+          "tombol",
+          "mengunduh",
+          "kata sandi"
+        ],
+        "key": "mengunduh",
+        "why": "Dalam konteks petunjuk layanan daring, “download” berarti mengunduh."
+      },
+      {
+        "prompt": "Apa yang perlu dicari setelah masuk situs perpustakaan?",
+        "options": [
+          "Alamat rumah",
+          "Nama petugas",
+          "Judul buku"
+        ],
+        "key": "Judul buku",
+        "why": "Search for the title berarti cari judulnya."
+      },
+      {
+        "prompt": "Apa yang terjadi setelah dua minggu?",
+        "options": [
+          "Buku kembali otomatis",
+          "Buku harus dicetak",
+          "Pinjaman menjadi permanen"
+        ],
+        "key": "Buku kembali otomatis",
+        "why": "Returns automatically berarti tidak perlu mengembalikan secara manual."
+      }
+    ],
+    "review": {
+      "prompt": "First wash the fruit. Then cut it. Finally serve it. Apa langkah kedua?",
+      "options": [
+        "Memotong buah",
+        "Menyajikan buah",
+        "Mencuci buah"
+      ],
+      "key": "Memotong buah",
+      "why": "Then memperkenalkan langkah setelah mencuci dan sebelum menyajikan."
+    },
+    "finalCheck": {
+      "prompt": "___ the green button to continue. (perintah)",
+      "options": [
+        "Clicking",
+        "Clicks",
+        "Click"
+      ],
+      "key": "Click",
+      "why": "Kalimat perintah diawali kata kerja dasar."
+    }
+  },
+  {
+    "title": "Proyek akhir • Merencanakan perjalanan",
+    "goal": "Menulis usulan perjalanan dengan pilihan, alasan, dan rencana cadangan.",
+    "rule": "Prefer dan would rather",
+    "note": "Gunakan prefer diikuti benda atau bentuk -ing dan to untuk membandingkan. Setelah would rather gunakan bentuk dasar dan than untuk pilihan kedua. Beri alasan dengan because dan tambahkan rencana alternatif dengan if.",
+    "example": "I prefer walking to cycling. I’d rather walk than take a taxi.",
+    "exampleMeaning": "Saya lebih suka berjalan daripada bersepeda. Saya lebih memilih berjalan daripada naik taksi.",
+    "wrong": "I’d rather to stay here.",
+    "fixed": "I’d rather stay here.",
+    "tip": "Would rather langsung diikuti kata kerja dasar. Bedakan dari would like to stay.",
+    "task": "Tulis pesan 50–70 kata. Bandingkan dua perjalanan, jelaskan pilihan, waktu keberangkatan, rencana jika hujan, dan tanyakan pendapat teman. Bacakan pesanmu.",
+    "model": "Hi Maya, the lake is closer than the coast, but I prefer the coast because I love the sea. We can take the train at nine and have lunch on the beach. If it rains, we’ll visit the small museum near the station. Would you like to come with me on Saturday?",
+    "text": "I'd rather visit the coast than stay in town. The beach is quieter, and we can get there by train in an hour.",
+    "meaning": "Saya lebih memilih berkunjung ke pesisir daripada tinggal di kota. Pantainya lebih tenang dan kita bisa ke sana dengan kereta dalam satu jam.",
+    "dictation": "I prefer travelling by train.",
+    "reading": "Hi Fran, I looked at two trips for our weekend away. The mountain tour is cheaper, but it starts at six and includes a long walk. I prefer the island trip because we can leave at nine and spend the afternoon on the beach. Shall I book two tickets tonight?",
+    "translation": "Hai Fran, saya membandingkan dua perjalanan akhir pekan. Tur gunung lebih murah, tetapi mulai pukul enam dan mencakup jalan kaki jauh. Saya lebih suka perjalanan ke pulau karena kita bisa berangkat pukul sembilan dan menghabiskan sore di pantai. Perlukah saya memesan dua tiket malam ini?",
+    "id": "en-a2-20",
+    "vocab": [
+      [
+        "would rather",
+        "lebih memilih"
+      ],
+      [
+        "coast",
+        "pesisir"
+      ],
+      [
+        "prefer",
+        "lebih suka"
+      ],
+      [
+        "stay",
+        "tinggal"
+      ],
+      [
+        "mountain",
+        "gunung"
+      ],
+      [
+        "island",
+        "pulau"
+      ],
+      [
+        "include",
+        "mencakup"
+      ],
+      [
+        "spend time",
+        "menghabiskan waktu"
+      ],
+      [
+        "trip",
+        "perjalanan"
+      ],
+      [
+        "beach",
+        "pantai"
+      ],
+      [
+        "cheaper",
+        "lebih murah"
+      ],
+      [
+        "book tickets",
+        "memesan tiket"
+      ],
+      [
+        "shall I",
+        "perlukah saya"
+      ],
+      [
+        "because",
+        "karena"
+      ],
+      [
+        "choice",
+        "pilihan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Berapa lama perjalanan dengan kereta ke pesisir?",
+        "options": [
+          "Satu jam",
+          "Setengah jam",
+          "Dua jam"
+        ],
+        "key": "Satu jam",
+        "why": "In an hour dalam konteks ini menyatakan durasi perjalanan."
+      },
+      {
+        "prompt": "I prefer cycling ___ driving.",
+        "options": [
+          "than",
+          "from",
+          "to"
+        ],
+        "key": "to",
+        "why": "Pola prefer A to B membandingkan dua kegiatan."
+      },
+      {
+        "prompt": "Apa arti “would rather” dalam topik ini?",
+        "options": [
+          "memesan tiket",
+          "lebih memilih",
+          "pantai"
+        ],
+        "key": "lebih memilih",
+        "why": "Dalam konteks proyek akhir • merencanakan perjalanan, “would rather” berarti lebih memilih."
+      },
+      {
+        "prompt": "Apa keunggulan tur gunung dibanding perjalanan pulau?",
+        "options": [
+          "Tidak perlu berjalan",
+          "Lebih murah",
+          "Berangkat lebih siang"
+        ],
+        "key": "Lebih murah",
+        "why": "Cheaper menyatakan harga yang lebih rendah."
+      },
+      {
+        "prompt": "Keputusan apa yang diminta dari Fran?",
+        "options": [
+          "Membawa bekal",
+          "Mengubah jam kereta",
+          "Memesan dua tiket malam ini"
+        ],
+        "key": "Memesan dua tiket malam ini",
+        "why": "Shall I book two tickets tonight meminta persetujuan untuk memesan."
+      }
+    ],
+    "review": {
+      "prompt": "I’d rather stay home ___ go out in the rain.",
+      "options": [
+        "to",
+        "that",
+        "than"
+      ],
+      "key": "than",
+      "why": "Would rather memakai than untuk menghubungkan dua pilihan."
+    },
+    "finalCheck": {
+      "prompt": "We’d rather ___ by bus than walk.",
+      "options": [
+        "travelling",
+        "to travel",
+        "travel"
+      ],
+      "key": "travel",
+      "why": "Would rather langsung diikuti kata kerja dasar."
+    }
+  }
+]

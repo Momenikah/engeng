@@ -1,0 +1,3602 @@
+[
+  {
+    "title": "Kunjungan kemarin",
+    "goal": "Menceritakan kunjungan dengan kata kerja lampau.",
+    "rule": "فَعَلْتُ",
+    "note": "Akhiran تُ menandai pelaku saya. Pada زَارَ dan عَادَ, vokal panjang berubah saat akhiran ini ditambahkan.",
+    "example": "أَنَا زُرْتُ جَدِّي.",
+    "exampleMeaning": "Saya mengunjungi kakek saya.",
+    "wrong": "أَنَا زَارَ جَدِّي.",
+    "fixed": "أَنَا زُرْتُ جَدِّي.",
+    "tip": "Pada عُدْتُ dan زُرْتُ, u pendek di akhir menandai saya.",
+    "task": "Ceritakan kunjungan kemarin. Sertakan siapa yang dikunjungi, kegiatan bersama, dan waktu pulang.",
+    "text": "أَيْنَ ذَهَبْتَ أَمْسِ؟ زُرْتُ جَدِّي فِي الْقَرْيَةِ. وَهَلْ عُدْتَ مُبَكِّرًا؟ لَا، عُدْتُ مَسَاءً.",
+    "meaning": "Kemarin kamu pergi ke mana? Aku mengunjungi kakek di desa. Pulang awal? Tidak, aku pulang malam.",
+    "dictation": "زُرْتُ جَدِّي فِي الْقَرْيَةِ.",
+    "reading": "ذَهَبَ عُمَرُ إِلَى الْقَرْيَةِ صَبَاحًا. سَاعَدَ جَدَّهُ فِي الْحَقْلِ، ثُمَّ تَنَاوَلَ الْغَدَاءَ مَعَهُ.",
+    "translation": "Umar pergi ke desa pagi hari. Ia membantu kakeknya di ladang lalu makan siang bersamanya.",
+    "model": "أَمْسِ زُرْتُ خَالَتِي فِي الْمَدِينَةِ. تَنَاوَلْتُ الْغَدَاءَ مَعَهَا وَعُدْتُ مَسَاءً.",
+    "id": "ar-level2-1",
+    "latinText": "Aina dzahabta amsi? Zurtu jaddī fil-qaryah. Wa hal ‘udta mubakkiran? Lā, ‘udtu masā’an.",
+    "latinDictation": "Zurtu jaddī fil-qaryah.",
+    "vocab": [
+      [
+        "قَرْيَة",
+        "desa",
+        "qaryah"
+      ],
+      [
+        "حَقْل",
+        "ladang",
+        "ḥaql"
+      ],
+      [
+        "زُرْتُ",
+        "aku mengunjungi",
+        "zurtu"
+      ],
+      [
+        "عُدْتُ",
+        "aku pulang",
+        "‘udtu"
+      ],
+      [
+        "مُبَكِّرًا",
+        "lebih awal",
+        "mubakkiran"
+      ],
+      [
+        "أَمْس",
+        "kemarin",
+        "ams"
+      ],
+      [
+        "سَاعَدَ",
+        "ia membantu",
+        "sā‘ada"
+      ],
+      [
+        "جَدّ",
+        "kakek",
+        "jadd"
+      ],
+      [
+        "خَالَة",
+        "bibi dari ibu",
+        "khālah"
+      ],
+      [
+        "عَمّ",
+        "paman dari ayah",
+        "‘amm"
+      ],
+      [
+        "مَزْرَعَة",
+        "pertanian",
+        "mazra‘ah"
+      ],
+      [
+        "حَصَاد",
+        "panen",
+        "ḥaṣād"
+      ],
+      [
+        "نَخْلَة",
+        "pohon kurma",
+        "nakhlah"
+      ],
+      [
+        "ضَيْف",
+        "tamu",
+        "ḍaif"
+      ],
+      [
+        "ضِيَافَة",
+        "jamuan",
+        "ḍiyāfah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Siapa yang dikunjungi dalam dialog?",
+        "key": "Kakek",
+        "options": [
+          "Bibi",
+          "Paman",
+          "Kakek"
+        ],
+        "why": "جَدِّي berarti kakek saya."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya mengunjungi kakek saya.”",
+        "key": "أَنَا زُرْتُ جَدِّي.",
+        "options": [
+          "أَنَا زُرْتُ جَدِّي.",
+          "زُرْتَ جَدِّي.",
+          "أَنَا زَارَ جَدِّي."
+        ],
+        "why": "Akhiran تُ menandai pelaku saya. Pada زَارَ dan عَادَ, vokal panjang berubah saat akhiran ini ditambahkan."
+      },
+      {
+        "prompt": "Apa arti “قَرْيَة” dalam konteks kunjungan kemarin?",
+        "key": "desa",
+        "options": [
+          "ladang",
+          "desa",
+          "aku mengunjungi"
+        ],
+        "why": "قَرْيَة (qaryah) berarti desa."
+      },
+      {
+        "prompt": "Kapan penutur pulang?",
+        "key": "Malam",
+        "options": [
+          "Malam",
+          "Siang",
+          "Pagi"
+        ],
+        "why": "مَسَاءً menunjukkan waktu malam."
+      },
+      {
+        "prompt": "Di mana Umar membantu kakek?",
+        "key": "Di ladang",
+        "options": [
+          "Di pasar",
+          "Di kota",
+          "Di ladang"
+        ],
+        "why": "فِي الْحَقْلِ berarti di ladang."
+      }
+    ],
+    "review": {
+      "prompt": "أَنَا … إِلَى الْبَيْتِ أَمْسِ.",
+      "key": "عُدْتُ",
+      "options": [
+        "عُدْتُ",
+        "عَادَ",
+        "عُدْتَ"
+      ],
+      "why": "Akhiran تُ menandai pelaku saya. Pada زَارَ dan عَادَ, vokal panjang berubah saat akhiran ini ditambahkan."
+    },
+    "finalCheck": {
+      "prompt": "ذَهَبَ عُمَرُ إِلَى الْقَرْيَةِ صَبَاحًا. سَاعَدَ جَدَّهُ فِي الْحَقْلِ، ثُمَّ تَنَاوَلَ الْغَدَاءَ مَعَهُ. — Apa yang Umar lakukan setelah membantu?",
+      "key": "Makan siang",
+      "options": [
+        "Tidur",
+        "Makan siang",
+        "Belanja"
+      ],
+      "why": "ثُمَّ menandai kegiatan berikutnya, yaitu تَنَاوَلَ الْغَدَاءَ."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan siapa yang dikunjungi.",
+        "Saya menyebutkan kegiatan bersama.",
+        "Saya menyebutkan waktu pulang."
+      ],
+      "audio": "/materials/ar-level2/model/1.mp3"
+    }
+  },
+  {
+    "title": "Surat untuk teman",
+    "goal": "Mengisahkan kegiatan seorang perempuan.",
+    "rule": "هِيَ + فَعَلَتْ",
+    "note": "Akhiran تْ menandai dia perempuan dalam bentuk lampau. Bedakan dari تُ untuk saya.",
+    "example": "هِيَ كَتَبَتْ رِسَالَةً.",
+    "exampleMeaning": "Dia perempuan menulis surat.",
+    "wrong": "هِيَ كَتَبَ رِسَالَةً.",
+    "fixed": "هِيَ كَتَبَتْ رِسَالَةً.",
+    "tip": "Dengarkan t di akhir كَتَبَتْ saat berhenti.",
+    "task": "Ceritakan seorang perempuan menulis surat. Sertakan lokasi, penerima surat, dan dua tindakan berakhiran تْ.",
+    "text": "مَاذَا فَعَلَتْ هِنْدٌ بَعْدَ الدَّرْسِ؟ كَتَبَتْ رِسَالَةً قَصِيرَةً. لِمَنْ؟ لِصَدِيقَتِهَا.",
+    "meaning": "Apa yang Hind lakukan setelah pelajaran? Dia menulis surat pendek. Untuk siapa? Untuk temannya.",
+    "dictation": "كَتَبَتْ رِسَالَةً قَصِيرَةً.",
+    "reading": "جَلَسَتْ هِنْدٌ قُرْبَ النَّافِذَةِ. قَرَأَتِ الرِّسَالَةَ مَرَّتَيْنِ ثُمَّ وَضَعَتْهَا فِي ظَرْفٍ أَزْرَقَ.",
+    "translation": "Hind duduk dekat jendela. Ia membaca surat itu dua kali lalu memasukkannya ke amplop biru.",
+    "model": "جَلَسَتْ أُخْتِي فِي غُرْفَتِهَا. كَتَبَتْ رِسَالَةً لِأُمِّي ثُمَّ قَرَأَتْهَا.",
+    "id": "ar-level2-2",
+    "latinText": "Mādzā fa‘alat Hindun ba‘dad-dars? Katabat risālatan qaṣīrah. Liman? Liṣadīqatihā.",
+    "latinDictation": "Katabat risālatan qaṣīrah.",
+    "vocab": [
+      [
+        "ظَرْف",
+        "amplop",
+        "ẓarf"
+      ],
+      [
+        "رِسَالَة",
+        "surat",
+        "risālah"
+      ],
+      [
+        "قَصِيرَة",
+        "pendek",
+        "qaṣīrah"
+      ],
+      [
+        "مَرَّتَيْن",
+        "dua kali",
+        "marratain"
+      ],
+      [
+        "وَضَعَتْ",
+        "ia perempuan meletakkan",
+        "waḍa‘at"
+      ],
+      [
+        "نَافِذَة",
+        "jendela",
+        "nāfidzah"
+      ],
+      [
+        "جَلَسَتْ",
+        "ia perempuan duduk",
+        "jalasat"
+      ],
+      [
+        "أَزْرَق",
+        "biru",
+        "azraq"
+      ],
+      [
+        "طَابَع",
+        "perangko",
+        "ṭābi‘"
+      ],
+      [
+        "بَرِيد",
+        "pos",
+        "barīd"
+      ],
+      [
+        "تَوْقِيع",
+        "tanda tangan",
+        "tauqī‘"
+      ],
+      [
+        "عُنْوَان",
+        "alamat",
+        "‘unwān"
+      ],
+      [
+        "مُرْسِل",
+        "pengirim",
+        "mursil"
+      ],
+      [
+        "مُسْتَلِم",
+        "penerima",
+        "mustalim"
+      ],
+      [
+        "وَرَقَة",
+        "lembar kertas",
+        "waraqah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kapan Hind menulis surat?",
+        "key": "Setelah pelajaran",
+        "options": [
+          "Saat sarapan",
+          "Setelah pelajaran",
+          "Sebelum kelas"
+        ],
+        "why": "بَعْدَ الدَّرْسِ berarti setelah pelajaran."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Dia perempuan menulis surat.”",
+        "key": "هِيَ كَتَبَتْ رِسَالَةً.",
+        "options": [
+          "هِيَ كَتَبَ رِسَالَةً.",
+          "هِيَ كَتَبْتُ رِسَالَةً.",
+          "هِيَ كَتَبَتْ رِسَالَةً."
+        ],
+        "why": "Akhiran تْ menandai dia perempuan dalam bentuk lampau. Bedakan dari تُ untuk saya."
+      },
+      {
+        "prompt": "Apa arti “ظَرْف” dalam konteks surat untuk teman?",
+        "key": "amplop",
+        "options": [
+          "surat",
+          "pendek",
+          "amplop"
+        ],
+        "why": "ظَرْف (ẓarf) berarti amplop."
+      },
+      {
+        "prompt": "Untuk siapa surat Hind?",
+        "key": "Teman perempuan",
+        "options": [
+          "Guru",
+          "Ibu",
+          "Teman perempuan"
+        ],
+        "why": "صَدِيقَتِهَا merujuk pada teman perempuannya."
+      },
+      {
+        "prompt": "Berapa kali Hind membaca surat?",
+        "key": "Dua kali",
+        "options": [
+          "Sekali",
+          "Tiga kali",
+          "Dua kali"
+        ],
+        "why": "مَرَّتَيْنِ menyatakan dua kali."
+      }
+    ],
+    "review": {
+      "prompt": "هِيَ … قُرْبَ النَّافِذَةِ.",
+      "key": "جَلَسَتْ",
+      "options": [
+        "جَلَسْتُ",
+        "جَلَسَتْ",
+        "جَلَسَ"
+      ],
+      "why": "Akhiran تْ menandai dia perempuan dalam bentuk lampau. Bedakan dari تُ untuk saya."
+    },
+    "finalCheck": {
+      "prompt": "جَلَسَتْ هِنْدٌ قُرْبَ النَّافِذَةِ. قَرَأَتِ الرِّسَالَةَ مَرَّتَيْنِ ثُمَّ وَضَعَتْهَا فِي ظَرْفٍ أَزْرَقَ. — Apa warna amplop Hind?",
+      "key": "Biru",
+      "options": [
+        "Putih",
+        "Hijau",
+        "Biru"
+      ],
+      "why": "أَزْرَقَ menerangkan warna amplop."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan lokasi.",
+        "Saya menyebutkan penerima surat.",
+        "Saya menyebutkan dua tindakan berakhiran تْ."
+      ],
+      "audio": "/materials/ar-level2/model/2.mp3"
+    }
+  },
+  {
+    "title": "Pertandingan yang terlewat",
+    "goal": "Menyatakan kegiatan yang tidak dilakukan.",
+    "rule": "لَمْ + فِعْل مُضَارِع مَجْزُوم",
+    "note": "Gunakan bentuk kini setelah لَمْ untuk menyangkal masa lalu. Pada kata kerja berakhiran konsonan biasa, bunyi akhir menjadi sukun.",
+    "example": "لَمْ أَذْهَبْ.",
+    "exampleMeaning": "Saya tidak pergi.",
+    "wrong": "لَمْ ذَهَبْتُ.",
+    "fixed": "لَمْ أَذْهَبْ.",
+    "tip": "Bandingkan ذَهَبْتُ dengan لَمْ أَذْهَبْ.",
+    "task": "Jelaskan mengapa kemarin kamu melewatkan kegiatan olahraga. Sertakan penyangkalan dengan لَمْ, alasan, dan kegiatan pengganti.",
+    "text": "هَلْ شَاهَدْتَ الْمُبَارَاةَ؟ لَمْ أُشَاهِدِ الْمُبَارَاةَ. لِمَاذَا؟ كُنْتُ مَشْغُولًا.",
+    "meaning": "Apakah kamu menonton pertandingan? Aku tidak menontonnya. Kenapa? Aku sibuk.",
+    "dictation": "لَمْ أُشَاهِدِ الْمُبَارَاةَ.",
+    "reading": "لَمْ يَلْعَبْ سَامِي مَعَ الْفَرِيقِ يَوْمَ الْجُمُعَةِ. كَانَ مَرِيضًا، فَسَمِعَ النَّتِيجَةَ فِي الْمِذْيَاعِ.",
+    "translation": "Sami tidak bermain bersama tim hari Jumat. Ia sakit sehingga mendengar hasilnya di radio.",
+    "model": "لَمْ أَذْهَبْ إِلَى الْمَلْعَبِ أَمْسِ. كُنْتُ مَرِيضًا فَبَقِيتُ فِي الْبَيْتِ.",
+    "id": "ar-level2-3",
+    "latinText": "Hal syāhadtal-mubārāh? Lam usyāhidil-mubārāh. Limādzā? Kuntu masyghūlan.",
+    "latinDictation": "Lam usyāhidil-mubārāh.",
+    "vocab": [
+      [
+        "مُبَارَاة",
+        "pertandingan",
+        "mubārāh"
+      ],
+      [
+        "فَرِيق",
+        "tim",
+        "farīq"
+      ],
+      [
+        "مِذْيَاع",
+        "radio",
+        "midzyā‘"
+      ],
+      [
+        "نَتِيجَة",
+        "hasil",
+        "natījah"
+      ],
+      [
+        "مَلْعَب",
+        "lapangan",
+        "mal‘ab"
+      ],
+      [
+        "مُدَرِّب",
+        "pelatih",
+        "mudarrib"
+      ],
+      [
+        "لَاعِب",
+        "pemain",
+        "lā‘ib"
+      ],
+      [
+        "هَدَف",
+        "gol",
+        "hadaf"
+      ],
+      [
+        "حَكَم",
+        "wasit",
+        "ḥakam"
+      ],
+      [
+        "فَوْز",
+        "kemenangan",
+        "fauz"
+      ],
+      [
+        "خَسَارَة",
+        "kekalahan",
+        "khasārah"
+      ],
+      [
+        "تَعَادُل",
+        "seri",
+        "ta‘ādul"
+      ],
+      [
+        "جُمْهُور",
+        "penonton",
+        "jumhūr"
+      ],
+      [
+        "شَوْط",
+        "babak",
+        "syauṭ"
+      ],
+      [
+        "حَارِس",
+        "penjaga",
+        "ḥāris"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa penutur tidak menonton pertandingan?",
+        "key": "Sibuk",
+        "options": [
+          "Lupa",
+          "Sakit",
+          "Sibuk"
+        ],
+        "why": "مَشْغُولًا menunjukkan kesibukan penutur."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya tidak pergi.”",
+        "key": "لَمْ أَذْهَبْ.",
+        "options": [
+          "لَمْ ذَهَبْتُ.",
+          "لَنْ أَذْهَبَ.",
+          "لَمْ أَذْهَبْ."
+        ],
+        "why": "Gunakan bentuk kini setelah لَمْ untuk menyangkal masa lalu. Pada kata kerja berakhiran konsonan biasa, bunyi akhir menjadi sukun."
+      },
+      {
+        "prompt": "Apa arti “مُبَارَاة” dalam konteks pertandingan yang terlewat?",
+        "key": "pertandingan",
+        "options": [
+          "pertandingan",
+          "tim",
+          "radio"
+        ],
+        "why": "مُبَارَاة (mubārāh) berarti pertandingan."
+      },
+      {
+        "prompt": "Mengapa Sami tidak ikut bermain?",
+        "key": "Sakit",
+        "options": [
+          "Bepergian",
+          "Sakit",
+          "Bekerja"
+        ],
+        "why": "مَرِيضًا berarti sakit."
+      },
+      {
+        "prompt": "Kapan Sami absen?",
+        "key": "Jumat",
+        "options": [
+          "Minggu",
+          "Senin",
+          "Jumat"
+        ],
+        "why": "الْجُمُعَةِ adalah Jumat."
+      }
+    ],
+    "review": {
+      "prompt": "سَامِي لَمْ … أَمْسِ.",
+      "key": "يَلْعَبْ",
+      "options": [
+        "يَلْعَبْ",
+        "يَلْعَبُ",
+        "لَعِبَ"
+      ],
+      "why": "Gunakan bentuk kini setelah لَمْ untuk menyangkal masa lalu. Pada kata kerja berakhiran konsonan biasa, bunyi akhir menjadi sukun."
+    },
+    "finalCheck": {
+      "prompt": "لَمْ يَلْعَبْ سَامِي مَعَ الْفَرِيقِ يَوْمَ الْجُمُعَةِ. كَانَ مَرِيضًا، فَسَمِعَ النَّتِيجَةَ فِي الْمِذْيَاعِ. — Bagaimana Sami mengetahui hasil pertandingan?",
+      "key": "Radio",
+      "options": [
+        "Radio",
+        "Surat",
+        "Televisi"
+      ],
+      "why": "سَمِعَ berarti mendengar dan الْمِذْيَاعِ adalah radio."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan penyangkalan dengan لَمْ.",
+        "Saya menyebutkan alasan.",
+        "Saya menyebutkan kegiatan pengganti."
+      ],
+      "audio": "/materials/ar-level2/model/3.mp3"
+    }
+  },
+  {
+    "title": "Cuaca saat perjalanan",
+    "goal": "Menggambarkan keadaan masa lalu.",
+    "rule": "كَانَ / كَانَتْ",
+    "note": "Pilih كَانَتْ untuk subjek feminin seperti السَّمَاءُ. Predikat sifat tak tentu berakhir dengan bunyi -an ketika dibaca bersambung.",
+    "example": "كَانَتِ السَّمَاءُ صَافِيَةً.",
+    "exampleMeaning": "Langit saat itu cerah.",
+    "wrong": "كَانَ السَّمَاءُ صَافِيَةً.",
+    "fixed": "كَانَتِ السَّمَاءُ صَافِيَةً.",
+    "tip": "Kasrah pada تِ memudahkan sambungan ke السَّمَاءُ.",
+    "task": "Gambarkan cuaca kemarin dan tindakanmu. Sertakan keadaan langit, suhu udara, dan tindakan akibat cuaca.",
+    "text": "كَيْفَ كَانَ الْجَوُّ فِي الرِّحْلَةِ؟ كَانَ الْجَوُّ بَارِدًا. هَلْ نَزَلَ الْمَطَرُ؟ نَعَمْ، بَعْدَ الظُّهْرِ.",
+    "meaning": "Bagaimana cuaca saat perjalanan? Dingin. Apakah hujan turun? Ya, setelah tengah hari.",
+    "dictation": "كَانَ الْجَوُّ بَارِدًا.",
+    "reading": "كَانَتِ السَّمَاءُ صَافِيَةً فِي الصَّبَاحِ. ثُمَّ ظَهَرَتِ الْغُيُومُ وَهَبَّتْ رِيَاحٌ قَوِيَّةٌ، فَرَجَعْنَا إِلَى الْفُنْدُقِ.",
+    "translation": "Langit cerah pagi hari. Lalu awan muncul dan angin kencang bertiup sehingga kami kembali ke hotel.",
+    "model": "كَانَتِ السَّمَاءُ غَائِمَةً أَمْسِ. كَانَ الْجَوُّ بَارِدًا فَلَبِسْتُ مِعْطَفِي.",
+    "id": "ar-level2-4",
+    "latinText": "Kaifa kānal-jawwu fir-riḥlah? Kānal-jawwu bāridan. Hal nazalal-maṭar? Na‘am, ba‘daẓ-ẓuhr.",
+    "latinDictation": "Kānal-jawwu bāridan.",
+    "vocab": [
+      [
+        "غُيُوم",
+        "awan awan",
+        "ghuyūm"
+      ],
+      [
+        "رِيَاح",
+        "angin angin",
+        "riyāḥ"
+      ],
+      [
+        "صَافِيَة",
+        "cerah",
+        "ṣāfiyah"
+      ],
+      [
+        "مِعْطَف",
+        "mantel",
+        "mi‘ṭaf"
+      ],
+      [
+        "بَارِد",
+        "dingin",
+        "bārid"
+      ],
+      [
+        "هَبَّتْ",
+        "bertiup",
+        "habbat"
+      ],
+      [
+        "غَائِمَة",
+        "berawan",
+        "ghā’imah"
+      ],
+      [
+        "مَطَر",
+        "hujan",
+        "maṭar"
+      ],
+      [
+        "ثَلْج",
+        "salju",
+        "tsalj"
+      ],
+      [
+        "ضَبَاب",
+        "kabut",
+        "ḍabāb"
+      ],
+      [
+        "رَعْد",
+        "guntur",
+        "ra‘d"
+      ],
+      [
+        "بَرْق",
+        "kilat",
+        "barq"
+      ],
+      [
+        "مِظَلَّة",
+        "payung",
+        "miẓallah"
+      ],
+      [
+        "دَافِئ",
+        "hangat",
+        "dāfi’"
+      ],
+      [
+        "عَاصِفَة",
+        "badai",
+        "‘āṣifah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kapan hujan turun dalam dialog?",
+        "key": "Setelah tengah hari",
+        "options": [
+          "Tengah malam",
+          "Setelah tengah hari",
+          "Saat fajar"
+        ],
+        "why": "بَعْدَ الظُّهْرِ berarti setelah tengah hari."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Langit saat itu cerah.”",
+        "key": "كَانَتِ السَّمَاءُ صَافِيَةً.",
+        "options": [
+          "كَانَتِ السَّمَاءُ صَافِيَةً.",
+          "كَانَ السَّمَاءُ صَافِيَةً.",
+          "كَانَتِ السَّمَاءُ صَافِيَةٌ."
+        ],
+        "why": "Pilih كَانَتْ untuk subjek feminin seperti السَّمَاءُ. Predikat sifat tak tentu berakhir dengan bunyi -an ketika dibaca bersambung."
+      },
+      {
+        "prompt": "Apa arti “غُيُوم” dalam konteks cuaca saat perjalanan?",
+        "key": "awan awan",
+        "options": [
+          "angin angin",
+          "cerah",
+          "awan awan"
+        ],
+        "why": "غُيُوم (ghuyūm) berarti awan awan."
+      },
+      {
+        "prompt": "Bagaimana suhu saat perjalanan?",
+        "key": "Dingin",
+        "options": [
+          "Dingin",
+          "Hangat",
+          "Panas"
+        ],
+        "why": "بَارِدًا berarti dingin."
+      },
+      {
+        "prompt": "Bagaimana langit pada pagi hari?",
+        "key": "Cerah",
+        "options": [
+          "Berawan",
+          "Gelap",
+          "Cerah"
+        ],
+        "why": "صَافِيَةً menggambarkan langit cerah."
+      }
+    ],
+    "review": {
+      "prompt": "… الْجَوُّ دَافِئًا.",
+      "key": "كَانَ",
+      "options": [
+        "كَانَ",
+        "كَانَتْ",
+        "كُنْتُ"
+      ],
+      "why": "Pilih كَانَتْ untuk subjek feminin seperti السَّمَاءُ. Predikat sifat tak tentu berakhir dengan bunyi -an ketika dibaca bersambung."
+    },
+    "finalCheck": {
+      "prompt": "كَانَتِ السَّمَاءُ صَافِيَةً فِي الصَّبَاحِ. ثُمَّ ظَهَرَتِ الْغُيُومُ وَهَبَّتْ رِيَاحٌ قَوِيَّةٌ، فَرَجَعْنَا إِلَى الْفُنْدُقِ. — Ke mana rombongan kembali saat angin kencang?",
+      "key": "Hotel",
+      "options": [
+        "Sekolah",
+        "Rumah",
+        "Hotel"
+      ],
+      "why": "إِلَى الْفُنْدُقِ berarti ke hotel."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan keadaan langit.",
+        "Saya menyebutkan suhu udara.",
+        "Saya menyebutkan tindakan akibat cuaca."
+      ],
+      "audio": "/materials/ar-level2/model/4.mp3"
+    }
+  },
+  {
+    "title": "Menuju museum",
+    "goal": "Memberi petunjuk kepada satu laki-laki.",
+    "rule": "اِرْكَبْ ← اِنْزِلْ ← سِرْ",
+    "note": "Gunakan kata perintah langsung. Saat اِرْكَبْ bertemu ال dalam bacaan bersambung, tambahkan bunyi i untuk menghindari dua konsonan mati.",
+    "example": "اِرْكَبِ الْحَافِلَةَ.",
+    "exampleMeaning": "Naiklah bus itu!",
+    "wrong": "أَرْكَبُ الْحَافِلَةَ.",
+    "fixed": "اِرْكَبِ الْحَافِلَةَ.",
+    "tip": "أَرْكَبُ berarti saya naik. Awali perintah dengan bunyi i.",
+    "task": "Pandu seorang teman laki-laki menuju tujuan. Sertakan kendaraan, tempat turun, dan arah berjalan.",
+    "text": "كَيْفَ نَصِلُ إِلَى الْمَتْحَفِ؟ اِرْكَبِ الْحَافِلَةَ الْخَضْرَاءَ. وَأَيْنَ أَنْزِلُ؟ أَمَامَ الْمَسْرَحِ.",
+    "meaning": "Bagaimana kita sampai ke museum? Naiklah bus hijau. Aku turun di mana? Di depan teater.",
+    "dictation": "اِرْكَبِ الْحَافِلَةَ الْخَضْرَاءَ.",
+    "reading": "اِنْزِلْ عِنْدَ الْمَسْرَحِ وَاعْبُرِ الشَّارِعَ. سِرْ مُسْتَقِيمًا حَتَّى تَرَى الْمَتْحَفَ عَلَى يَسَارِكَ.",
+    "translation": "Turunlah di teater dan seberangi jalan. Jalan lurus sampai terlihat museum di kirimu.",
+    "model": "اِرْكَبِ الْحَافِلَةَ وَانْزِلْ عِنْدَ الْجِسْرِ. اِعْبُرِ الشَّارِعَ ثُمَّ سِرْ مُسْتَقِيمًا.",
+    "id": "ar-level2-5",
+    "latinText": "Kaifa naṣilu ilal-matḥaf? Irkabil-ḥāfilatal-khaḍrā’. Wa aina anzil? Amāmal-masraḥ.",
+    "latinDictation": "Irkabil-ḥāfilatal-khaḍrā’.",
+    "vocab": [
+      [
+        "مَسْرَح",
+        "teater",
+        "masraḥ"
+      ],
+      [
+        "مَتْحَف",
+        "museum",
+        "matḥaf"
+      ],
+      [
+        "جِسْر",
+        "jembatan",
+        "jisr"
+      ],
+      [
+        "اِعْبُرْ",
+        "seberangilah",
+        "i‘bur"
+      ],
+      [
+        "اِرْكَبْ",
+        "naiklah",
+        "irkab"
+      ],
+      [
+        "اِنْزِلْ",
+        "turunlah",
+        "inzil"
+      ],
+      [
+        "سِرْ",
+        "berjalanlah",
+        "sir"
+      ],
+      [
+        "مُسْتَقِيمًا",
+        "lurus",
+        "mustaqīman"
+      ],
+      [
+        "نَفَق",
+        "terowongan",
+        "nafaq"
+      ],
+      [
+        "تَقَاطُع",
+        "persimpangan",
+        "taqāṭu‘"
+      ],
+      [
+        "رَصِيف",
+        "trotoar",
+        "raṣīf"
+      ],
+      [
+        "إِشَارَة",
+        "isyarat",
+        "isyārah"
+      ],
+      [
+        "مَدْخَل",
+        "pintu masuk",
+        "madkhal"
+      ],
+      [
+        "مَخْرَج",
+        "pintu keluar",
+        "makhraj"
+      ],
+      [
+        "خَضْرَاء",
+        "hijau",
+        "khaḍrā’"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa warna bus menuju museum?",
+        "key": "Hijau",
+        "options": [
+          "Hijau",
+          "Biru",
+          "Merah"
+        ],
+        "why": "الْخَضْرَاءَ adalah bentuk feminin hijau untuk bus."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Naiklah bus itu!”",
+        "key": "اِرْكَبِ الْحَافِلَةَ.",
+        "options": [
+          "اِرْكَبِ الْحَافِلَةَ.",
+          "يَرْكَبُ الْحَافِلَةَ.",
+          "أَرْكَبُ الْحَافِلَةَ."
+        ],
+        "why": "Gunakan kata perintah langsung. Saat اِرْكَبْ bertemu ال dalam bacaan bersambung, tambahkan bunyi i untuk menghindari dua konsonan mati."
+      },
+      {
+        "prompt": "Apa arti “مَسْرَح” dalam konteks menuju museum?",
+        "key": "teater",
+        "options": [
+          "museum",
+          "teater",
+          "jembatan"
+        ],
+        "why": "مَسْرَح (masraḥ) berarti teater."
+      },
+      {
+        "prompt": "Di mana penumpang harus turun?",
+        "key": "Depan teater",
+        "options": [
+          "Depan teater",
+          "Depan hotel",
+          "Depan sekolah"
+        ],
+        "why": "أَمَامَ الْمَسْرَحِ berarti di depan teater."
+      },
+      {
+        "prompt": "Apa instruksi tepat setelah turun?",
+        "key": "Seberangi jalan",
+        "options": [
+          "Naik taksi",
+          "Seberangi jalan",
+          "Belok kanan"
+        ],
+        "why": "اِعْبُرِ الشَّارِعَ berarti seberangi jalan."
+      }
+    ],
+    "review": {
+      "prompt": "Perintahkan seorang laki-laki berjalan lurus.",
+      "key": "سِرْ مُسْتَقِيمًا.",
+      "options": [
+        "سِرْ مُسْتَقِيمًا.",
+        "سَارَ مُسْتَقِيمًا.",
+        "أَسِيرُ مُسْتَقِيمًا."
+      ],
+      "why": "Gunakan kata perintah langsung. Saat اِرْكَبْ bertemu ال dalam bacaan bersambung, tambahkan bunyi i untuk menghindari dua konsonan mati."
+    },
+    "finalCheck": {
+      "prompt": "اِنْزِلْ عِنْدَ الْمَسْرَحِ وَاعْبُرِ الشَّارِعَ. سِرْ مُسْتَقِيمًا حَتَّى تَرَى الْمَتْحَفَ عَلَى يَسَارِكَ. — Di sisi mana museum terlihat?",
+      "key": "Kiri",
+      "options": [
+        "Belakang",
+        "Kiri",
+        "Kanan"
+      ],
+      "why": "عَلَى يَسَارِكَ berarti di sebelah kirimu."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan kendaraan.",
+        "Saya menyebutkan tempat turun.",
+        "Saya menyebutkan arah berjalan."
+      ],
+      "audio": "/materials/ar-level2/model/5.mp3"
+    }
+  },
+  {
+    "title": "Dua tiket ke Amman",
+    "goal": "Memesan sepasang tiket.",
+    "rule": "ـَانِ / ـَيْنِ",
+    "note": "Bentuk dua memakai ـَانِ sebagai subjek dan ـَيْنِ sebagai objek. Hilangkan ة dan tulis ت sebelum akhiran pada تَذْكِرَة.",
+    "example": "اِشْتَرَيْتُ تَذْكِرَتَيْنِ.",
+    "exampleMeaning": "Saya membeli dua tiket.",
+    "wrong": "اِشْتَرَيْتُ تَذْكِرَتَانِ.",
+    "fixed": "اِشْتَرَيْتُ تَذْكِرَتَيْنِ.",
+    "tip": "Dua tiket menjadi objek dari اِشْتَرَيْتُ.",
+    "task": "Pesan dua tiket di loket. Sertakan tujuan, jenis perjalanan, dan permintaan dua kursi.",
+    "text": "كَمْ تَذْكِرَةً تُرِيدُ؟ أُرِيدُ تَذْكِرَتَيْنِ إِلَى عَمَّانَ. ذَهَابًا فَقَطْ؟ بَلْ ذَهَابًا وَإِيَابًا.",
+    "meaning": "Mau berapa tiket? Dua tiket ke Amman. Sekali jalan saja? Pulang pergi.",
+    "dictation": "أُرِيدُ تَذْكِرَتَيْنِ إِلَى عَمَّانَ.",
+    "reading": "فِي الْمَحَطَّةِ شُبَّاكَانِ. اِشْتَرَيْنَا تَذْكِرَتَيْنِ مِنَ الشُّبَّاكِ الثَّانِي وَانْتَظَرْنَا عَشْرَ دَقَائِقَ.",
+    "translation": "Di stasiun ada dua loket. Kami membeli dua tiket di loket kedua dan menunggu sepuluh menit.",
+    "model": "أُرِيدُ تَذْكِرَتَيْنِ إِلَى بَيْرُوتَ ذَهَابًا فَقَطْ. هَلْ عِنْدَكُمْ مَقْعَدَانِ مُتَجَاوِرَانِ؟",
+    "id": "ar-level2-6",
+    "latinText": "Kam tadzkiratan turīd? Urīdu tadzkirataini ilā ‘Ammān. Dzahāban faqaṭ? Bal dzahāban wa iyāban.",
+    "latinDictation": "Urīdu tadzkirataini ilā ‘Ammān.",
+    "vocab": [
+      [
+        "شُبَّاك",
+        "loket",
+        "syubbāk"
+      ],
+      [
+        "تَذْكِرَتَان",
+        "dua tiket",
+        "tadzkiratān"
+      ],
+      [
+        "ذَهَاب",
+        "keberangkatan",
+        "dzahāb"
+      ],
+      [
+        "إِيَاب",
+        "kepulangan",
+        "iyāb"
+      ],
+      [
+        "مَقْعَد",
+        "kursi",
+        "maq‘ad"
+      ],
+      [
+        "مُتَجَاوِر",
+        "bersebelahan",
+        "mutajāwir"
+      ],
+      [
+        "اِنْتَظَرْنَا",
+        "kami menunggu",
+        "intaẓarnā"
+      ],
+      [
+        "مَحَطَّة",
+        "stasiun",
+        "maḥaṭṭah"
+      ],
+      [
+        "حَجْز",
+        "reservasi",
+        "ḥajz"
+      ],
+      [
+        "رَاكِب",
+        "penumpang",
+        "rākib"
+      ],
+      [
+        "رِحْلَة",
+        "perjalanan",
+        "riḥlah"
+      ],
+      [
+        "أُجْرَة",
+        "ongkos",
+        "ujrah"
+      ],
+      [
+        "رَقْم",
+        "nomor",
+        "raqm"
+      ],
+      [
+        "مَمَرّ",
+        "lorong",
+        "mamarr"
+      ],
+      [
+        "طَابُور",
+        "antrean",
+        "ṭābūr"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa tujuan pembeli tiket?",
+        "key": "Amman",
+        "options": [
+          "Beirut",
+          "Amman",
+          "Kairo"
+        ],
+        "why": "إِلَى عَمَّانَ menunjukkan kota tujuan."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya membeli dua tiket.”",
+        "key": "اِشْتَرَيْتُ تَذْكِرَتَيْنِ.",
+        "options": [
+          "اِشْتَرَيْتُ تَذْكِرَتَيْنِ.",
+          "اِشْتَرَيْتُ تَذْكِرَةً.",
+          "اِشْتَرَيْتُ تَذْكِرَتَانِ."
+        ],
+        "why": "Bentuk dua memakai ـَانِ sebagai subjek dan ـَيْنِ sebagai objek. Hilangkan ة dan tulis ت sebelum akhiran pada تَذْكِرَة."
+      },
+      {
+        "prompt": "Apa arti “شُبَّاك” dalam konteks dua tiket ke amman?",
+        "key": "loket",
+        "options": [
+          "dua tiket",
+          "loket",
+          "keberangkatan"
+        ],
+        "why": "شُبَّاك (syubbāk) berarti loket."
+      },
+      {
+        "prompt": "Jenis tiket apa yang diminta?",
+        "key": "Pulang pergi",
+        "options": [
+          "Harian",
+          "Sekali jalan",
+          "Pulang pergi"
+        ],
+        "why": "بَلْ mengoreksi dugaan sekali jalan menjadi ذَهَابًا وَإِيَابًا."
+      },
+      {
+        "prompt": "Di loket mana tiket dibeli?",
+        "key": "Kedua",
+        "options": [
+          "Kedua",
+          "Pertama",
+          "Ketiga"
+        ],
+        "why": "الثَّانِي berarti kedua."
+      }
+    ],
+    "review": {
+      "prompt": "حَجَزْنَا … مُتَجَاوِرَيْنِ.",
+      "key": "مَقْعَدَيْنِ",
+      "options": [
+        "مَقْعَدَيْنِ",
+        "مَقْعَدًا",
+        "مَقْعَدَانِ"
+      ],
+      "why": "Bentuk dua memakai ـَانِ sebagai subjek dan ـَيْنِ sebagai objek. Hilangkan ة dan tulis ت sebelum akhiran pada تَذْكِرَة."
+    },
+    "finalCheck": {
+      "prompt": "فِي الْمَحَطَّةِ شُبَّاكَانِ. اِشْتَرَيْنَا تَذْكِرَتَيْنِ مِنَ الشُّبَّاكِ الثَّانِي وَانْتَظَرْنَا عَشْرَ دَقَائِقَ. — Berapa lama mereka menunggu di stasiun?",
+      "key": "10 menit",
+      "options": [
+        "10 menit",
+        "20 menit",
+        "2 menit"
+      ],
+      "why": "عَشْرَ دَقَائِقَ berarti sepuluh menit."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan tujuan.",
+        "Saya menyebutkan jenis perjalanan.",
+        "Saya menyebutkan permintaan dua kursi."
+      ],
+      "audio": "/materials/ar-level2/model/6.mp3"
+    }
+  },
+  {
+    "title": "Memilih rute",
+    "goal": "Membandingkan dua moda transportasi.",
+    "rule": "أَفْعَلُ مِنْ",
+    "note": "Letakkan مِنْ sebelum pembanding. Bentuk أَسْرَعُ tetap sama saat subjeknya feminin.",
+    "example": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ.",
+    "exampleMeaning": "Kereta lebih cepat daripada bus.",
+    "wrong": "الْقِطَارُ أَسْرَعُ إِلَى الْحَافِلَةِ.",
+    "fixed": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ.",
+    "tip": "إِلَى menyatakan tujuan, sedangkan مِنْ memperkenalkan pembanding.",
+    "task": "Bandingkan dua kendaraan. Sertakan kecepatan, biaya, dan pilihan pribadi.",
+    "text": "أَيُّ طَرِيقٍ نَسْلُكُ؟ هٰذَا الطَّرِيقُ أَقْصَرُ. وَالطَّرِيقُ الْآخَرُ؟ هُوَ أَطْوَلُ وَلٰكِنَّهُ أَهْدَأُ.",
+    "meaning": "Jalan mana yang kita ambil? Jalan ini lebih pendek. Yang lain? Lebih panjang tetapi lebih tenang.",
+    "dictation": "هٰذَا الطَّرِيقُ أَقْصَرُ.",
+    "reading": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ، وَلٰكِنَّ الْحَافِلَةَ أَرْخَصُ. اِخْتَارَتْ لَيْلَى الْحَافِلَةَ لِتَوْفِيرِ الْمَالِ.",
+    "translation": "Kereta lebih cepat daripada bus, tetapi bus lebih murah. Laila memilih bus untuk menghemat uang.",
+    "model": "الْمَتْرُو أَسْرَعُ مِنَ السَّيَّارَةِ وَأَرْخَصُ مِنْهَا. أُفَضِّلُ الْمَتْرُو فِي الصَّبَاحِ.",
+    "id": "ar-level2-7",
+    "latinText": "Ayyu ṭarīqin nasluk? Hādzāṭ-ṭarīqu aqṣar. Waṭ-ṭarīqul-ākhar? Huwa aṭwalu wa lākinnahu ahda’.",
+    "latinDictation": "Hādzāṭ-ṭarīqu aqṣar.",
+    "vocab": [
+      [
+        "أَرْخَص",
+        "lebih murah",
+        "arkhaṣ"
+      ],
+      [
+        "أَسْرَع",
+        "lebih cepat",
+        "asra‘"
+      ],
+      [
+        "أَطْوَل",
+        "lebih panjang",
+        "aṭwal"
+      ],
+      [
+        "أَقْصَر",
+        "lebih pendek",
+        "aqṣar"
+      ],
+      [
+        "أَهْدَأ",
+        "lebih tenang",
+        "ahda’"
+      ],
+      [
+        "أَغْلَى",
+        "lebih mahal",
+        "aghlā"
+      ],
+      [
+        "تَوْفِير",
+        "penghematan",
+        "taufīr"
+      ],
+      [
+        "مَال",
+        "uang",
+        "māl"
+      ],
+      [
+        "مَتْرُو",
+        "metro",
+        "metrō"
+      ],
+      [
+        "نَسْلُك",
+        "kita menempuh",
+        "nasluk"
+      ],
+      [
+        "اِخْتَارَتْ",
+        "ia perempuan memilih",
+        "ikhtārat"
+      ],
+      [
+        "أَبْطَأ",
+        "lebih lambat",
+        "abṭa’"
+      ],
+      [
+        "أَقْرَب",
+        "lebih dekat",
+        "aqrab"
+      ],
+      [
+        "أَبْعَد",
+        "lebih jauh",
+        "ab‘ad"
+      ],
+      [
+        "مُقَارَنَة",
+        "perbandingan",
+        "muqāranah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana jalan pertama dibanding alternatifnya?",
+        "key": "Lebih pendek",
+        "options": [
+          "Sama panjang",
+          "Lebih pendek",
+          "Lebih panjang"
+        ],
+        "why": "أَقْصَرُ berarti lebih pendek."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Kereta lebih cepat daripada bus.”",
+        "key": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ.",
+        "options": [
+          "الْقِطَارُ أَبْطَأُ مِنَ الْحَافِلَةِ.",
+          "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ.",
+          "الْقِطَارُ أَسْرَعُ إِلَى الْحَافِلَةِ."
+        ],
+        "why": "Letakkan مِنْ sebelum pembanding. Bentuk أَسْرَعُ tetap sama saat subjeknya feminin."
+      },
+      {
+        "prompt": "Apa arti “أَرْخَص” dalam konteks memilih rute?",
+        "key": "lebih murah",
+        "options": [
+          "lebih cepat",
+          "lebih panjang",
+          "lebih murah"
+        ],
+        "why": "أَرْخَص (arkhaṣ) berarti lebih murah."
+      },
+      {
+        "prompt": "Apa keunggulan jalan lain?",
+        "key": "Lebih tenang",
+        "options": [
+          "Lebih tenang",
+          "Lebih murah",
+          "Lebih pendek"
+        ],
+        "why": "أَهْدَأُ menunjukkan suasana lebih tenang."
+      },
+      {
+        "prompt": "Kendaraan mana yang lebih cepat menurut bacaan?",
+        "key": "Kereta",
+        "options": [
+          "Kereta",
+          "Keduanya sama",
+          "Bus"
+        ],
+        "why": "الْقِطَارُ muncul sebelum أَسْرَعُ sehingga kereta lebih cepat."
+      }
+    ],
+    "review": {
+      "prompt": "الْمَتْرُو أَسْرَعُ … السَّيَّارَةِ.",
+      "key": "مِنَ",
+      "options": [
+        "عَلَى",
+        "مِنَ",
+        "فِي"
+      ],
+      "why": "Letakkan مِنْ sebelum pembanding. Bentuk أَسْرَعُ tetap sama saat subjeknya feminin."
+    },
+    "finalCheck": {
+      "prompt": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ، وَلٰكِنَّ الْحَافِلَةَ أَرْخَصُ. اِخْتَارَتْ لَيْلَى الْحَافِلَةَ لِتَوْفِيرِ الْمَالِ. — Mengapa Laila memilih bus?",
+      "key": "Menghemat uang",
+      "options": [
+        "Menghemat waktu",
+        "Menghemat uang",
+        "Menghindari laut"
+      ],
+      "why": "لِتَوْفِيرِ الْمَالِ menyatakan tujuan menghemat uang."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan kecepatan.",
+        "Saya menyebutkan biaya.",
+        "Saya menyebutkan pilihan pribadi."
+      ],
+      "audio": "/materials/ar-level2/model/7.mp3"
+    }
+  },
+  {
+    "title": "Akhir pekan di pantai",
+    "goal": "Menyusun rencana perjalanan bersama.",
+    "rule": "سَـ + نَـ",
+    "note": "Tempelkan سَـ pada kata kerja kini untuk menyatakan masa depan. Awalan نَـ atau نُـ menunjukkan pelaku kami atau kita.",
+    "example": "سَنُسَافِرُ.",
+    "exampleMeaning": "Kami akan bepergian.",
+    "wrong": "سَ سَافَرْنَا.",
+    "fixed": "سَنُسَافِرُ.",
+    "tip": "Untuk kami, pertahankan نُ pada نُسَافِرُ sesudah سَـ.",
+    "task": "Susun agenda perjalanan kelompok. Sertakan hari keberangkatan, kegiatan tujuan, dan rencana pulang.",
+    "text": "مَتَى سَتُسَافِرُونَ؟ سَنُسَافِرُ صَبَاحَ السَّبْتِ. وَمَتَى سَتَعُودُونَ؟ مَسَاءَ الْأَحَدِ.",
+    "meaning": "Kapan kalian akan bepergian? Sabtu pagi. Kapan kalian kembali? Minggu malam.",
+    "dictation": "سَنُسَافِرُ صَبَاحَ السَّبْتِ.",
+    "reading": "سَنَحْجِزُ غُرْفَةً قُرْبَ الْبَحْرِ. فِي الْيَوْمِ الْأَوَّلِ سَنَسْبَحُ، وَفِي الْيَوْمِ الثَّانِي سَنَزُورُ الْمِينَاءَ.",
+    "translation": "Kami akan memesan kamar dekat laut. Hari pertama kami akan berenang dan hari kedua mengunjungi pelabuhan.",
+    "model": "سَنَسْتَأْجِرُ سَيَّارَةً يَوْمَ الْخَمِيسِ. سَنَزُورُ الْمِينَاءَ ثُمَّ سَنَعُودُ لَيْلًا.",
+    "id": "ar-level2-8",
+    "latinText": "Matā satusāfirūn? Sanusāfiru ṣabāḥas-sabt. Wa matā sata‘ūdūn? Masā’al-aḥad.",
+    "latinDictation": "Sanusāfiru ṣabāḥas-sabt.",
+    "vocab": [
+      [
+        "مِينَاء",
+        "pelabuhan",
+        "mīnā’"
+      ],
+      [
+        "سَنَحْجِز",
+        "kami akan memesan",
+        "sanaḥjiz"
+      ],
+      [
+        "سَنَسْبَح",
+        "kami akan berenang",
+        "sanasbaḥ"
+      ],
+      [
+        "سَنَعُود",
+        "kami akan pulang",
+        "sana‘ūd"
+      ],
+      [
+        "شَاطِئ",
+        "pantai",
+        "syāṭi’"
+      ],
+      [
+        "قَارِب",
+        "perahu",
+        "qārib"
+      ],
+      [
+        "جَزِيرَة",
+        "pulau",
+        "jazīrah"
+      ],
+      [
+        "بَحْر",
+        "laut",
+        "baḥr"
+      ],
+      [
+        "اِسْتِئْجَار",
+        "penyewaan",
+        "isti’jār"
+      ],
+      [
+        "خُطَّة",
+        "rencana",
+        "khuṭṭah"
+      ],
+      [
+        "إِجَازَة",
+        "cuti",
+        "ijāzah"
+      ],
+      [
+        "خَرِيطَة",
+        "peta",
+        "kharīṭah"
+      ],
+      [
+        "جَوَاز",
+        "paspor",
+        "jawāz"
+      ],
+      [
+        "تَأْشِيرَة",
+        "visa",
+        "ta’syīrah"
+      ],
+      [
+        "أَمْتِعَة",
+        "bagasi",
+        "amti‘ah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kapan rombongan akan berangkat?",
+        "key": "Sabtu pagi",
+        "options": [
+          "Jumat pagi",
+          "Sabtu malam",
+          "Sabtu pagi"
+        ],
+        "why": "صَبَاحَ السَّبْتِ berarti Sabtu pagi."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Kami akan bepergian.”",
+        "key": "سَنُسَافِرُ.",
+        "options": [
+          "سَأُسَافِرُ.",
+          "سَ سَافَرْنَا.",
+          "سَنُسَافِرُ."
+        ],
+        "why": "Tempelkan سَـ pada kata kerja kini untuk menyatakan masa depan. Awalan نَـ atau نُـ menunjukkan pelaku kami atau kita."
+      },
+      {
+        "prompt": "Apa arti “مِينَاء” dalam konteks akhir pekan di pantai?",
+        "key": "pelabuhan",
+        "options": [
+          "kami akan berenang",
+          "kami akan memesan",
+          "pelabuhan"
+        ],
+        "why": "مِينَاء (mīnā’) berarti pelabuhan."
+      },
+      {
+        "prompt": "Kapan jadwal pulang mereka?",
+        "key": "Minggu malam",
+        "options": [
+          "Senin malam",
+          "Minggu pagi",
+          "Minggu malam"
+        ],
+        "why": "مَسَاءَ الْأَحَدِ berarti Minggu malam."
+      },
+      {
+        "prompt": "Di mana kamar akan dipesan?",
+        "key": "Dekat laut",
+        "options": [
+          "Dekat stasiun",
+          "Dekat laut",
+          "Dekat gunung"
+        ],
+        "why": "قُرْبَ الْبَحْرِ berarti dekat laut."
+      }
+    ],
+    "review": {
+      "prompt": "Kami akan mengunjungi pelabuhan.",
+      "key": "سَنَزُورُ الْمِينَاءَ.",
+      "options": [
+        "سَنَزُورُ الْمِينَاءَ.",
+        "سَأَزُورُ الْمِينَاءَ.",
+        "زُرْنَا الْمِينَاءَ."
+      ],
+      "why": "Tempelkan سَـ pada kata kerja kini untuk menyatakan masa depan. Awalan نَـ atau نُـ menunjukkan pelaku kami atau kita."
+    },
+    "finalCheck": {
+      "prompt": "سَنَحْجِزُ غُرْفَةً قُرْبَ الْبَحْرِ. فِي الْيَوْمِ الْأَوَّلِ سَنَسْبَحُ، وَفِي الْيَوْمِ الثَّانِي سَنَزُورُ الْمِينَاءَ. — Apa agenda hari kedua?",
+      "key": "Mengunjungi pelabuhan",
+      "options": [
+        "Belanja",
+        "Mengunjungi pelabuhan",
+        "Berenang"
+      ],
+      "why": "Bacaan menyebut سَنَزُورُ الْمِينَاءَ setelah keterangan hari kedua."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan hari keberangkatan.",
+        "Saya menyebutkan kegiatan tujuan.",
+        "Saya menyebutkan rencana pulang."
+      ],
+      "audio": "/materials/ar-level2/model/8.mp3"
+    }
+  },
+  {
+    "title": "Membuat janji di klinik",
+    "goal": "Menjelaskan keluhan dan waktu mulainya.",
+    "rule": "عِنْدِي … مُنْذُ …",
+    "note": "Sebut keluhan setelah عِنْدِي. Tambahkan مُنْذُ untuk titik awal atau durasi yang berlanjut hingga sekarang.",
+    "example": "عِنْدِي صُدَاعٌ مُنْذُ الصَّبَاحِ.",
+    "exampleMeaning": "Saya sakit kepala sejak pagi.",
+    "wrong": "عِنْدِي صُدَاعٌ غَدًا.",
+    "fixed": "عِنْدِي صُدَاعٌ مُنْذُ الصَّبَاحِ.",
+    "tip": "غَدًا berarti besok. Untuk sakit yang masih terasa, sebutkan kapan keluhan mulai.",
+    "task": "Buat pesan untuk petugas klinik. Sertakan dua keluhan, waktu mulai, dan permintaan janji.",
+    "text": "مَا بِكِ يَا مَرْيَمُ؟ عِنْدِي أَلَمٌ فِي حَلْقِي. مُنْذُ مَتَى؟ مُنْذُ يَوْمَيْنِ.",
+    "meaning": "Ada apa, Maryam? Tenggorokanku sakit. Sejak kapan? Sejak dua hari lalu.",
+    "dictation": "عِنْدِي أَلَمٌ فِي حَلْقِي.",
+    "reading": "اِتَّصَلَتْ مَرْيَمُ بِالْعِيَادَةِ لِأَنَّ عِنْدَهَا حُمَّى. حَجَزَتْ مَوْعِدًا مَعَ الطَّبِيبَةِ فِي السَّاعَةِ الرَّابِعَةِ.",
+    "translation": "Maryam menelepon klinik karena demam. Ia membuat janji dengan dokter perempuan pukul empat.",
+    "model": "عِنْدِي صُدَاعٌ مُنْذُ الصَّبَاحِ وَأَلَمٌ فِي أُذُنِي. أُرِيدُ مَوْعِدًا الْيَوْمَ.",
+    "id": "ar-level2-9",
+    "latinText": "Mā biki yā Maryam? ‘Indī alamun fī ḥalqī. Mundzu matā? Mundzu yaumain.",
+    "latinDictation": "‘Indī alamun fī ḥalqī.",
+    "vocab": [
+      [
+        "حَلْق",
+        "tenggorokan",
+        "ḥalq"
+      ],
+      [
+        "صُدَاع",
+        "sakit kepala",
+        "ṣudā‘"
+      ],
+      [
+        "حُمَّى",
+        "demam",
+        "ḥummā"
+      ],
+      [
+        "عِيَادَة",
+        "klinik",
+        "‘iyādah"
+      ],
+      [
+        "أَلَم",
+        "nyeri",
+        "alam"
+      ],
+      [
+        "مُنْذُ",
+        "sejak",
+        "mundzu"
+      ],
+      [
+        "أُذُن",
+        "telinga",
+        "udzun"
+      ],
+      [
+        "طَبِيبَة",
+        "dokter perempuan",
+        "ṭabībah"
+      ],
+      [
+        "سُعَال",
+        "batuk",
+        "su‘āl"
+      ],
+      [
+        "أَنْف",
+        "hidung",
+        "anf"
+      ],
+      [
+        "سِنّ",
+        "gigi",
+        "sinn"
+      ],
+      [
+        "ظَهْر",
+        "punggung",
+        "ẓahr"
+      ],
+      [
+        "بَطْن",
+        "perut",
+        "baṭn"
+      ],
+      [
+        "تَعَب",
+        "kelelahan",
+        "ta‘ab"
+      ],
+      [
+        "فَحْص",
+        "pemeriksaan",
+        "faḥṣ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagian tubuh mana yang sakit dalam dialog Maryam?",
+        "key": "Tenggorokan",
+        "options": [
+          "Telinga",
+          "Kaki",
+          "Tenggorokan"
+        ],
+        "why": "حَلْقِي berarti tenggorokan saya."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya sakit kepala sejak pagi.”",
+        "key": "عِنْدِي صُدَاعٌ مُنْذُ الصَّبَاحِ.",
+        "options": [
+          "عِنْدِي صُدَاعٌ غَدًا.",
+          "عِنْدِي صُدَاعٌ مُنْذُ أَمْسِ.",
+          "عِنْدِي صُدَاعٌ مُنْذُ الصَّبَاحِ."
+        ],
+        "why": "Sebut keluhan setelah عِنْدِي. Tambahkan مُنْذُ untuk titik awal atau durasi yang berlanjut hingga sekarang."
+      },
+      {
+        "prompt": "Apa arti “حَلْق” dalam konteks membuat janji di klinik?",
+        "key": "tenggorokan",
+        "options": [
+          "demam",
+          "sakit kepala",
+          "tenggorokan"
+        ],
+        "why": "حَلْق (ḥalq) berarti tenggorokan."
+      },
+      {
+        "prompt": "Sudah berapa lama Maryam mengeluh sakit?",
+        "key": "Dua hari",
+        "options": [
+          "Seminggu",
+          "Sehari",
+          "Dua hari"
+        ],
+        "why": "مُنْذُ يَوْمَيْنِ berarti sejak dua hari lalu."
+      },
+      {
+        "prompt": "Mengapa Maryam menelepon klinik dalam bacaan?",
+        "key": "Demam",
+        "options": [
+          "Sakit gigi",
+          "Demam",
+          "Batuk"
+        ],
+        "why": "حُمَّى berarti demam."
+      }
+    ],
+    "review": {
+      "prompt": "Saya demam sejak kemarin.",
+      "key": "عِنْدِي حُمَّى مُنْذُ أَمْسِ.",
+      "options": [
+        "عِنْدِي حُمَّى مُنْذُ الصَّبَاحِ.",
+        "عِنْدِي حُمَّى مُنْذُ أَمْسِ.",
+        "عِنْدِي سُعَالٌ مُنْذُ أَمْسِ."
+      ],
+      "why": "Sebut keluhan setelah عِنْدِي. Tambahkan مُنْذُ untuk titik awal atau durasi yang berlanjut hingga sekarang."
+    },
+    "finalCheck": {
+      "prompt": "اِتَّصَلَتْ مَرْيَمُ بِالْعِيَادَةِ لِأَنَّ عِنْدَهَا حُمَّى. حَجَزَتْ مَوْعِدًا مَعَ الطَّبِيبَةِ فِي السَّاعَةِ الرَّابِعَةِ. — Pukul berapa janji Maryam?",
+      "key": "Empat",
+      "options": [
+        "Tujuh",
+        "Empat",
+        "Dua"
+      ],
+      "why": "الرَّابِعَةِ menunjukkan pukul empat."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan dua keluhan.",
+        "Saya menyebutkan waktu mulai.",
+        "Saya menyebutkan permintaan janji."
+      ],
+      "audio": "/materials/ar-level2/model/9.mp3"
+    }
+  },
+  {
+    "title": "Aturan ruang tunggu",
+    "goal": "Menyampaikan larangan dengan sopan.",
+    "rule": "لَا + تَفْعَلْ",
+    "note": "Untuk melarang satu laki-laki, gunakan لَا dan bentuk orang kedua dengan akhir jazm. لَا تَدْخُلُ dengan damah menyampaikan pernyataan.",
+    "example": "لَا تَدْخُلْ.",
+    "exampleMeaning": "Jangan masuk!",
+    "wrong": "لَا تَدْخُلُ.",
+    "fixed": "لَا تَدْخُلْ.",
+    "tip": "Dalam tulisan tanpa harakat, perhatikan konteks larangan.",
+    "task": "Sampaikan aturan kepada pengunjung laki-laki. Sertakan larangan pertama, larangan kedua, dan permintaan sopan.",
+    "text": "هَلْ أَدْخُلُ الْآنَ؟ لَا تَدْخُلْ قَبْلَ دَوْرِكَ. وَأَيْنَ أَنْتَظِرُ؟ فِي الصَّالَةِ.",
+    "meaning": "Boleh aku masuk sekarang? Jangan masuk sebelum giliranmu. Aku menunggu di mana? Di ruang tunggu.",
+    "dictation": "لَا تَدْخُلْ قَبْلَ دَوْرِكَ.",
+    "reading": "عَلَى بَابِ الْعِيَادَةِ لَافِتَةٌ صَغِيرَةٌ. لَا تَرْفَعْ صَوْتَكَ وَلَا تَسْتَعْمِلِ الْهَاتِفَ دَاخِلَ الْغُرْفَةِ.",
+    "translation": "Di pintu klinik ada papan kecil. Jangan meninggikan suara dan jangan menggunakan telepon di dalam ruangan.",
+    "model": "لَا تَفْتَحِ الْبَابَ وَلَا تَدْخُلْ قَبْلَ دَوْرِكَ. اِنْتَظِرْ هُنَا مِنْ فَضْلِكَ.",
+    "id": "ar-level2-10",
+    "latinText": "Hal adkhulul-ān? Lā tadkhul qabla daurik. Wa aina antaẓir? Fiṣ-ṣālah.",
+    "latinDictation": "Lā tadkhul qabla daurik.",
+    "vocab": [
+      [
+        "لَافِتَة",
+        "papan petunjuk",
+        "lāfitah"
+      ],
+      [
+        "دَوْر",
+        "giliran",
+        "daur"
+      ],
+      [
+        "صَالَة",
+        "aula",
+        "ṣālah"
+      ],
+      [
+        "صَوْت",
+        "suara",
+        "ṣaut"
+      ],
+      [
+        "تَدْخُل",
+        "kamu masuk",
+        "tadkhul"
+      ],
+      [
+        "تَرْفَع",
+        "kamu mengangkat",
+        "tarfa‘"
+      ],
+      [
+        "تَسْتَعْمِل",
+        "kamu menggunakan",
+        "tasta‘mil"
+      ],
+      [
+        "دَاخِل",
+        "di dalam",
+        "dākhil"
+      ],
+      [
+        "خَارِج",
+        "di luar",
+        "khārij"
+      ],
+      [
+        "مَمْنُوع",
+        "dilarang",
+        "mamnū‘"
+      ],
+      [
+        "هُدُوء",
+        "ketenangan",
+        "hudū’"
+      ],
+      [
+        "تَعْلِيمَات",
+        "petunjuk",
+        "ta‘līmāt"
+      ],
+      [
+        "مُمَرِّض",
+        "perawat laki laki",
+        "mumarriḍ"
+      ],
+      [
+        "اِسْتِقْبَال",
+        "resepsionis",
+        "istiqbāl"
+      ],
+      [
+        "اِسْتِمَارَة",
+        "formulir",
+        "istimārah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kapan pengunjung dilarang masuk?",
+        "key": "Sebelum gilirannya",
+        "options": [
+          "Sebelum gilirannya",
+          "Sesudah dipanggil",
+          "Saat gilirannya"
+        ],
+        "why": "قَبْلَ دَوْرِكَ berarti sebelum giliranmu."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Jangan masuk!”",
+        "key": "لَا تَدْخُلْ.",
+        "options": [
+          "لَمْ تَدْخُلْ.",
+          "لَا تَدْخُلُ.",
+          "لَا تَدْخُلْ."
+        ],
+        "why": "Untuk melarang satu laki-laki, gunakan لَا dan bentuk orang kedua dengan akhir jazm. لَا تَدْخُلُ dengan damah menyampaikan pernyataan."
+      },
+      {
+        "prompt": "Apa arti “لَافِتَة” dalam konteks aturan ruang tunggu?",
+        "key": "papan petunjuk",
+        "options": [
+          "papan petunjuk",
+          "aula",
+          "giliran"
+        ],
+        "why": "لَافِتَة (lāfitah) berarti papan petunjuk."
+      },
+      {
+        "prompt": "Di mana pengunjung harus menunggu?",
+        "key": "Ruang tunggu",
+        "options": [
+          "Ruang tunggu",
+          "Jalan",
+          "Kantin"
+        ],
+        "why": "الصَّالَةِ mengacu pada ruang tunggu dalam konteks klinik."
+      },
+      {
+        "prompt": "Di mana papan aturan dipasang?",
+        "key": "Pintu klinik",
+        "options": [
+          "Meja dokter",
+          "Pintu klinik",
+          "Dinding luar"
+        ],
+        "why": "عَلَى بَابِ الْعِيَادَةِ berarti pada pintu klinik."
+      }
+    ],
+    "review": {
+      "prompt": "Larang pengunjung meninggikan suara.",
+      "key": "لَا تَرْفَعْ صَوْتَكَ.",
+      "options": [
+        "لَا تَرْفَعْ صَوْتَكَ.",
+        "اِرْفَعْ صَوْتَكَ.",
+        "لَمْ تَرْفَعْ صَوْتَكَ."
+      ],
+      "why": "Untuk melarang satu laki-laki, gunakan لَا dan bentuk orang kedua dengan akhir jazm. لَا تَدْخُلُ dengan damah menyampaikan pernyataan."
+    },
+    "finalCheck": {
+      "prompt": "عَلَى بَابِ الْعِيَادَةِ لَافِتَةٌ صَغِيرَةٌ. لَا تَرْفَعْ صَوْتَكَ وَلَا تَسْتَعْمِلِ الْهَاتِفَ دَاخِلَ الْغُرْفَةِ. — Benda apa yang dilarang digunakan dalam ruangan?",
+      "key": "Telepon",
+      "options": [
+        "Jam",
+        "Telepon",
+        "Buku"
+      ],
+      "why": "لَا تَسْتَعْمِلِ الْهَاتِفَ melarang penggunaan telepon."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan larangan pertama.",
+        "Saya menyebutkan larangan kedua.",
+        "Saya menyebutkan permintaan sopan."
+      ],
+      "audio": "/materials/ar-level2/model/10.mp3"
+    }
+  },
+  {
+    "title": "Bahan untuk memasak",
+    "goal": "Menyebut takaran dan urutan memasak.",
+    "rule": "مِقْدَار + مِنْ",
+    "note": "Letakkan مِنْ di antara takaran dan bahan. Bahan sesudahnya dibaca dengan kasrah untuk contoh ini.",
+    "example": "كُوبٌ مِنَ الْعَدَسِ.",
+    "exampleMeaning": "Segelas lentil.",
+    "wrong": "كُوبٌ مِنَ الْعَدَسُ.",
+    "fixed": "كُوبٌ مِنَ الْعَدَسِ.",
+    "tip": "Dengarkan i pada akhir الْعَدَسِ saat disambung.",
+    "task": "Tuliskan resep sederhana. Sertakan takaran bahan utama, jumlah bumbu, dan dua langkah memasak.",
+    "text": "مَاذَا نَطْبُخُ الْيَوْمَ؟ نَحْتَاجُ إِلَى بَعْضِ الْخُضَارِ. هَلْ عِنْدَنَا جَزَرٌ؟ نَعَمْ، وَعِنْدَنَا بَصَلٌ أَيْضًا.",
+    "meaning": "Apa yang kita masak hari ini? Kita perlu beberapa sayuran. Ada wortel? Ya, juga ada bawang.",
+    "dictation": "نَحْتَاجُ إِلَى بَعْضِ الْخُضَارِ.",
+    "reading": "غَسَلَ أَبِي حَبَّاتِ الطَّمَاطِمِ ثُمَّ قَطَعَهَا. أَضَافَ قَلِيلًا مِنَ الْمِلْحِ وَمِلْعَقَةً مِنَ الزَّيْتِ.",
+    "translation": "Ayah mencuci tomat lalu memotongnya. Ia menambahkan sedikit garam dan sesendok minyak.",
+    "model": "نَحْتَاجُ إِلَى كُوبٍ مِنَ الْعَدَسِ وَقَلِيلٍ مِنَ الْمِلْحِ. نَغْسِلُ الْعَدَسَ ثُمَّ نَطْبُخُهُ.",
+    "id": "ar-level2-11",
+    "latinText": "Mādzā naṭbukhul-yaum? Naḥtāju ilā ba‘ḍil-khuḍār. Hal ‘indanā jazar? Na‘am, wa ‘indanā baṣalun aiḍan.",
+    "latinDictation": "Naḥtāju ilā ba‘ḍil-khuḍār.",
+    "vocab": [
+      [
+        "عَدَس",
+        "lentil",
+        "‘adas"
+      ],
+      [
+        "جَزَر",
+        "wortel",
+        "jazar"
+      ],
+      [
+        "بَصَل",
+        "bawang bombai",
+        "baṣal"
+      ],
+      [
+        "مِلْح",
+        "garam",
+        "milḥ"
+      ],
+      [
+        "زَيْت",
+        "minyak",
+        "zait"
+      ],
+      [
+        "مِلْعَقَة",
+        "sendok",
+        "mil‘aqah"
+      ],
+      [
+        "طَمَاطِم",
+        "tomat",
+        "ṭamāṭim"
+      ],
+      [
+        "خُضَار",
+        "sayuran",
+        "khuḍār"
+      ],
+      [
+        "قَلِيل",
+        "sedikit",
+        "qalīl"
+      ],
+      [
+        "كُوب",
+        "gelas",
+        "kūb"
+      ],
+      [
+        "غَسَلَ",
+        "ia mencuci",
+        "ghasala"
+      ],
+      [
+        "قَطَعَ",
+        "ia memotong",
+        "qaṭa‘a"
+      ],
+      [
+        "أَضَافَ",
+        "ia menambahkan",
+        "aḍāfa"
+      ],
+      [
+        "ثُوم",
+        "bawang putih",
+        "tsūm"
+      ],
+      [
+        "قِدْر",
+        "panci",
+        "qidr"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang dibutuhkan untuk memasak dalam dialog?",
+        "key": "Sayuran",
+        "options": [
+          "Buah",
+          "Ikan",
+          "Sayuran"
+        ],
+        "why": "الْخُضَارِ berarti sayuran."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Segelas lentil.”",
+        "key": "كُوبٌ مِنَ الْعَدَسِ.",
+        "options": [
+          "مِلْعَقَةٌ مِنَ الْعَدَسِ.",
+          "كُوبٌ مِنَ الْعَدَسُ.",
+          "كُوبٌ مِنَ الْعَدَسِ."
+        ],
+        "why": "Letakkan مِنْ di antara takaran dan bahan. Bahan sesudahnya dibaca dengan kasrah untuk contoh ini."
+      },
+      {
+        "prompt": "Apa arti “عَدَس” dalam konteks bahan untuk memasak?",
+        "key": "lentil",
+        "options": [
+          "wortel",
+          "lentil",
+          "bawang bombai"
+        ],
+        "why": "عَدَس (‘adas) berarti lentil."
+      },
+      {
+        "prompt": "Selain wortel, apa yang tersedia?",
+        "key": "Bawang bombai",
+        "options": [
+          "Kentang",
+          "Bawang bombai",
+          "Bawang putih"
+        ],
+        "why": "بَصَلٌ berarti bawang bombai."
+      },
+      {
+        "prompt": "Apa tindakan ayah sebelum memotong tomat?",
+        "key": "Mencucinya",
+        "options": [
+          "Menggorengnya",
+          "Mengupasnya",
+          "Mencucinya"
+        ],
+        "why": "غَسَلَ mendahului ثُمَّ قَطَعَهَا."
+      }
+    ],
+    "review": {
+      "prompt": "مِلْعَقَةٌ مِنَ …",
+      "key": "الزَّيْتِ",
+      "options": [
+        "الزَّيْتِ",
+        "الزَّيْتُ",
+        "الزَّيْتَ"
+      ],
+      "why": "Letakkan مِنْ di antara takaran dan bahan. Bahan sesudahnya dibaca dengan kasrah untuk contoh ini."
+    },
+    "finalCheck": {
+      "prompt": "غَسَلَ أَبِي حَبَّاتِ الطَّمَاطِمِ ثُمَّ قَطَعَهَا. أَضَافَ قَلِيلًا مِنَ الْمِلْحِ وَمِلْعَقَةً مِنَ الزَّيْتِ. — Berapa banyak minyak yang ayah tambahkan?",
+      "key": "Sesendok",
+      "options": [
+        "Segelas",
+        "Sesendok",
+        "Dua sendok"
+      ],
+      "why": "مِلْعَقَةً مِنَ الزَّيْتِ berarti satu sendok minyak."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan takaran bahan utama.",
+        "Saya menyebutkan jumlah bumbu.",
+        "Saya menyebutkan dua langkah memasak."
+      ],
+      "audio": "/materials/ar-level2/model/11.mp3"
+    }
+  },
+  {
+    "title": "Mencari barang hilang",
+    "goal": "Merujuk kembali pada benda dengan akhiran objek.",
+    "rule": "ـهُ / ـهَا",
+    "note": "Tempelkan هَا untuk benda feminin tunggal atau jamak benda tak berakal. Gunakan هُ untuk maskulin tunggal.",
+    "example": "السَّاعَةُ وَجَدْتُهَا.",
+    "exampleMeaning": "Jam itu saya temukan.",
+    "wrong": "السَّاعَةُ وَجَدْتُهُ.",
+    "fixed": "السَّاعَةُ وَجَدْتُهَا.",
+    "tip": "Kata سَاعَة feminin sehingga rujukannya هَا.",
+    "task": "Ceritakan pencarian sebuah barang feminin. Sertakan lokasi pencarian, tempat ditemukan, dan penggunaan هَا.",
+    "text": "أَيْنَ الْمَفَاتِيحُ؟ وَضَعْتُهَا فِي الدُّرْجِ. وَالْحَقِيبَةُ؟ تَرَكْتُهَا خَلْفَ الْبَابِ.",
+    "meaning": "Di mana kunci-kunci itu? Kutaruh di laci. Kalau tas? Kutinggalkan di belakang pintu.",
+    "dictation": "وَضَعْتُهَا فِي الدُّرْجِ.",
+    "reading": "بَحَثَ أَخِي عَنْ نَظَّارَتِهِ فِي الصَّالَةِ فَلَمْ يَجِدْهَا. وَجَدَهَا أَخِيرًا تَحْتَ وِسَادَةٍ فِي غُرْفَتِهِ.",
+    "translation": "Kakak laki-lakiku mencari kacamatanya di ruang keluarga tetapi tidak menemukannya. Akhirnya ia menemukannya di bawah bantal di kamarnya.",
+    "model": "بَحَثْتُ عَنْ سَاعَتِي فِي الْمَطْبَخِ. وَجَدْتُهَا عَلَى الرَّفِّ وَوَضَعْتُهَا فِي حَقِيبَتِي.",
+    "id": "ar-level2-12",
+    "latinText": "Ainal-mafātīḥ? Waḍa‘tuhā fid-durj. Wal-ḥaqībah? Taraktuhā khalf al-bāb.",
+    "latinDictation": "Waḍa‘tuhā fid-durj.",
+    "vocab": [
+      [
+        "دُرْج",
+        "laci",
+        "durj"
+      ],
+      [
+        "وِسَادَة",
+        "bantal",
+        "wisādah"
+      ],
+      [
+        "رَفّ",
+        "rak",
+        "raff"
+      ],
+      [
+        "نَظَّارَة",
+        "kacamata",
+        "naẓẓārah"
+      ],
+      [
+        "مَفَاتِيح",
+        "kunci kunci",
+        "mafātīḥ"
+      ],
+      [
+        "بَحَثَ",
+        "ia mencari",
+        "baḥatsa"
+      ],
+      [
+        "وَجَدَ",
+        "ia menemukan",
+        "wajada"
+      ],
+      [
+        "أَخِيرًا",
+        "akhirnya",
+        "akhīran"
+      ],
+      [
+        "خِزَانَة",
+        "lemari",
+        "khizānah"
+      ],
+      [
+        "سَجَّادَة",
+        "karpet",
+        "sajjādah"
+      ],
+      [
+        "أَرِيكَة",
+        "sofa",
+        "arīkah"
+      ],
+      [
+        "سِتَارَة",
+        "tirai",
+        "sitārah"
+      ],
+      [
+        "مِرْآة",
+        "cermin",
+        "mir’āh"
+      ],
+      [
+        "بَطَّانِيَّة",
+        "selimut",
+        "baṭṭāniyyah"
+      ],
+      [
+        "مِصْبَاح",
+        "lampu",
+        "miṣbāḥ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Di mana kunci disimpan?",
+        "key": "Di laci",
+        "options": [
+          "Di tas",
+          "Di bawah bantal",
+          "Di laci"
+        ],
+        "why": "فِي الدُّرْجِ berarti di laci."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Jam itu saya temukan.”",
+        "key": "السَّاعَةُ وَجَدْتُهَا.",
+        "options": [
+          "السَّاعَةُ وَجَدْتُهَا.",
+          "السَّاعَةُ وَجَدْتَها.",
+          "السَّاعَةُ وَجَدْتُهُ."
+        ],
+        "why": "Tempelkan هَا untuk benda feminin tunggal atau jamak benda tak berakal. Gunakan هُ untuk maskulin tunggal."
+      },
+      {
+        "prompt": "Apa arti “دُرْج” dalam konteks mencari barang hilang?",
+        "key": "laci",
+        "options": [
+          "bantal",
+          "rak",
+          "laci"
+        ],
+        "why": "دُرْج (durj) berarti laci."
+      },
+      {
+        "prompt": "Di mana tas ditinggalkan?",
+        "key": "Belakang pintu",
+        "options": [
+          "Belakang pintu",
+          "Depan pintu",
+          "Dalam lemari"
+        ],
+        "why": "خَلْفَ الْبَابِ berarti di belakang pintu."
+      },
+      {
+        "prompt": "Apa yang dicari kakak?",
+        "key": "Kacamata",
+        "options": [
+          "Kacamata",
+          "Jam",
+          "Tas"
+        ],
+        "why": "نَظَّارَتِهِ berarti kacamatanya."
+      }
+    ],
+    "review": {
+      "prompt": "أَيْنَ الْقَلَمُ؟ … فِي الدُّرْجِ.",
+      "key": "وَضَعْتُهُ",
+      "options": [
+        "وَضَعْتُهَا",
+        "وَضَعْتُهُمْ",
+        "وَضَعْتُهُ"
+      ],
+      "why": "Tempelkan هَا untuk benda feminin tunggal atau jamak benda tak berakal. Gunakan هُ untuk maskulin tunggal."
+    },
+    "finalCheck": {
+      "prompt": "بَحَثَ أَخِي عَنْ نَظَّارَتِهِ فِي الصَّالَةِ فَلَمْ يَجِدْهَا. وَجَدَهَا أَخِيرًا تَحْتَ وِسَادَةٍ فِي غُرْفَتِهِ. — Di mana kakak akhirnya menemukan barangnya?",
+      "key": "Bawah bantal",
+      "options": [
+        "Bawah bantal",
+        "Atas meja",
+        "Ruang keluarga"
+      ],
+      "why": "تَحْتَ وِسَادَةٍ menyebut lokasi akhir pencarian."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan lokasi pencarian.",
+        "Saya menyebutkan tempat ditemukan.",
+        "Saya menyebutkan penggunaan هَا."
+      ],
+      "audio": "/materials/ar-level2/model/12.mp3"
+    }
+  },
+  {
+    "title": "Mengapa belajar bahasa Arab",
+    "goal": "Menjelaskan alasan belajar.",
+    "rule": "لِأَنِّي / لِأَنَّهَا",
+    "note": "Gabungkan لِأَنَّ dengan kata ganti pelaku alasan. Gunakan ي untuk saya dan هَا untuk dia perempuan.",
+    "example": "أَقْرَأُ لِأَنِّي أُحِبُّ الشِّعْرَ.",
+    "exampleMeaning": "Saya membaca karena saya suka puisi.",
+    "wrong": "أَقْرَأُ لِأَنَا أُحِبُّ الشِّعْرَ.",
+    "fixed": "أَقْرَأُ لِأَنِّي أُحِبُّ الشِّعْرَ.",
+    "tip": "Akhiran يَ atau ي pada kata ganti orang pertama mengacu pada pembicara.",
+    "task": "Jelaskan kebiasaan belajar bahasa. Sertakan motivasi, kegiatan, dan frekuensi.",
+    "text": "لِمَاذَا تَدْرُسِينَ الْعَرَبِيَّةَ؟ أَدْرُسُهَا لِأَنِّي أُحِبُّ الشِّعْرَ. هَلْ تَكْتُبِينَ الشِّعْرَ؟ أَحْيَانًا.",
+    "meaning": "Mengapa kamu belajar bahasa Arab? Aku mempelajarinya karena suka puisi. Kamu menulis puisi? Kadang-kadang.",
+    "dictation": "أَدْرُسُهَا لِأَنِّي أُحِبُّ الشِّعْرَ.",
+    "reading": "تَقْرَأُ سَلْمَى قَصِيدَةً كُلَّ أُسْبُوعٍ. تَكْتُبُ الْكَلِمَاتِ الْجَدِيدَةَ فِي دَفْتَرٍ لِأَنَّهَا تُرِيدُ أَنْ تَتَذَكَّرَهَا.",
+    "translation": "Salma membaca sebuah puisi setiap minggu. Ia menulis kata-kata baru di buku catatan karena ingin mengingatnya.",
+    "model": "أَتَعَلَّمُ الْعَرَبِيَّةَ لِأَنِّي أُحِبُّ الْقِصَصَ. أَقْرَأُ صَفْحَةً كُلَّ لَيْلَةٍ.",
+    "id": "ar-level2-13",
+    "latinText": "Limādzā tadrusīnal-‘arabiyyah? Adrusuhā li’annī uḥibbusy-syi‘r. Hal taktubīnasy-syi‘r? Aḥyānan.",
+    "latinDictation": "Adrusuhā li’annī uḥibbusy-syi‘r.",
+    "vocab": [
+      [
+        "شِعْر",
+        "puisi",
+        "syi‘r"
+      ],
+      [
+        "قَصِيدَة",
+        "sajak",
+        "qaṣīdah"
+      ],
+      [
+        "صَفْحَة",
+        "halaman",
+        "ṣafḥah"
+      ],
+      [
+        "قِصَص",
+        "cerita cerita",
+        "qiṣaṣ"
+      ],
+      [
+        "كَلِمَات",
+        "kata kata",
+        "kalimāt"
+      ],
+      [
+        "لِأَنِّي",
+        "karena aku",
+        "li’annī"
+      ],
+      [
+        "أَحْيَانًا",
+        "kadang kadang",
+        "aḥyānan"
+      ],
+      [
+        "تَتَذَكَّر",
+        "ia perempuan mengingat",
+        "tatadzakkar"
+      ],
+      [
+        "شَاعِر",
+        "penyair",
+        "syā‘ir"
+      ],
+      [
+        "بَيْت",
+        "bait puisi",
+        "bait"
+      ],
+      [
+        "قَافِيَة",
+        "rima",
+        "qāfiyah"
+      ],
+      [
+        "مَعْنًى",
+        "makna",
+        "ma‘nā"
+      ],
+      [
+        "حِفْظ",
+        "hafalan",
+        "ḥifẓ"
+      ],
+      [
+        "تَرْجَمَة",
+        "terjemahan",
+        "tarjamah"
+      ],
+      [
+        "مُرَاجَعَة",
+        "pengulangan",
+        "murāja‘ah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa penutur belajar bahasa Arab?",
+        "key": "Suka puisi",
+        "options": [
+          "Suka puisi",
+          "Suka film",
+          "Ingin bekerja"
+        ],
+        "why": "أُحِبُّ الشِّعْرَ berarti saya suka puisi."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya membaca karena saya suka puisi.”",
+        "key": "أَقْرَأُ لِأَنِّي أُحِبُّ الشِّعْرَ.",
+        "options": [
+          "أَقْرَأُ لِأَنَا أُحِبُّ الشِّعْرَ.",
+          "أَقْرَأُ لِأَنَّهَا تُحِبُّ الشِّعْرَ.",
+          "أَقْرَأُ لِأَنِّي أُحِبُّ الشِّعْرَ."
+        ],
+        "why": "Gabungkan لِأَنَّ dengan kata ganti pelaku alasan. Gunakan ي untuk saya dan هَا untuk dia perempuan."
+      },
+      {
+        "prompt": "Apa arti “شِعْر” dalam konteks mengapa belajar bahasa arab?",
+        "key": "puisi",
+        "options": [
+          "halaman",
+          "sajak",
+          "puisi"
+        ],
+        "why": "شِعْر (syi‘r) berarti puisi."
+      },
+      {
+        "prompt": "Seberapa sering penutur menulis puisi?",
+        "key": "Kadang-kadang",
+        "options": [
+          "Setiap saat",
+          "Tidak pernah",
+          "Kadang-kadang"
+        ],
+        "why": "أَحْيَانًا menyatakan kadang-kadang."
+      },
+      {
+        "prompt": "Seberapa sering Salma membaca sajak?",
+        "key": "Setiap minggu",
+        "options": [
+          "Setiap minggu",
+          "Setiap bulan",
+          "Setiap hari"
+        ],
+        "why": "كُلَّ أُسْبُوعٍ berarti setiap minggu."
+      }
+    ],
+    "review": {
+      "prompt": "سَلْمَى تَقْرَأُ … تُحِبُّ الْقِصَصَ.",
+      "key": "لِأَنَّهَا",
+      "options": [
+        "لِأَنَّهُ",
+        "لِأَنِّي",
+        "لِأَنَّهَا"
+      ],
+      "why": "Gabungkan لِأَنَّ dengan kata ganti pelaku alasan. Gunakan ي untuk saya dan هَا untuk dia perempuan."
+    },
+    "finalCheck": {
+      "prompt": "تَقْرَأُ سَلْمَى قَصِيدَةً كُلَّ أُسْبُوعٍ. تَكْتُبُ الْكَلِمَاتِ الْجَدِيدَةَ فِي دَفْتَرٍ لِأَنَّهَا تُرِيدُ أَنْ تَتَذَكَّرَهَا. — Mengapa Salma mencatat kata baru?",
+      "key": "Agar ingat",
+      "options": [
+        "Untuk dijual",
+        "Agar ingat",
+        "Untuk dikirim"
+      ],
+      "why": "تَتَذَكَّرَهَا merujuk pada mengingat kata-kata itu."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan motivasi.",
+        "Saya menyebutkan kegiatan.",
+        "Saya menyebutkan frekuensi."
+      ],
+      "audio": "/materials/ar-level2/model/13.mp3"
+    }
+  },
+  {
+    "title": "Mendaftar kursus",
+    "goal": "Menyatakan keinginan dan kemampuan.",
+    "rule": "أُرِيدُ أَنْ / أَسْتَطِيعُ أَنْ",
+    "note": "Setelah أَنْ, kata kerja kini biasa berakhir dengan fathah. Sesuaikan pelaku kata kerja kedua dengan maksud kalimat.",
+    "example": "أُرِيدُ أَنْ أَرْسُمَ.",
+    "exampleMeaning": "Saya ingin menggambar.",
+    "wrong": "أُرِيدُ أَنْ أَرْسُمُ.",
+    "fixed": "أُرِيدُ أَنْ أَرْسُمَ.",
+    "tip": "Bandingkan bunyi akhir أَرْسُمُ dengan أَنْ أَرْسُمَ.",
+    "task": "Tulis pesan kepada penyelenggara kursus. Sertakan keterampilan pilihan, kemampuan hadir, dan jadwal.",
+    "text": "مَاذَا تُرِيدُ أَنْ تَفْعَلَ؟ أُرِيدُ أَنْ أَتَعَلَّمَ التَّصْوِيرَ. هَلْ مَعَكَ آلَةُ تَصْوِيرٍ؟ نَعَمْ، هٰذِهِ آلَتِي.",
+    "meaning": "Apa yang ingin kamu lakukan? Aku ingin belajar fotografi. Kamu membawa kamera? Ya, ini kameraku.",
+    "dictation": "أُرِيدُ أَنْ أَتَعَلَّمَ التَّصْوِيرَ.",
+    "reading": "يُرِيدُ بِلَالٌ أَنْ يَشْتَرِكَ فِي دَوْرَةٍ مَسَائِيَّةٍ. يَسْتَطِيعُ أَنْ يَحْضُرَ مَرَّتَيْنِ فِي الْأُسْبُوعِ بَعْدَ الْعَمَلِ.",
+    "translation": "Bilal ingin mengikuti kursus malam. Ia bisa hadir dua kali seminggu setelah bekerja.",
+    "model": "أُرِيدُ أَنْ أَتَعَلَّمَ الرَّسْمَ. أَسْتَطِيعُ أَنْ أَحْضُرَ الدَّرْسَ كُلَّ سَبْتٍ.",
+    "id": "ar-level2-14",
+    "latinText": "Mādzā turīdu an taf‘al? Urīdu an ata‘allamat-taṣwīr. Hal ma‘aka ālatu taṣwīr? Na‘am, hādzihi ālatī.",
+    "latinDictation": "Urīdu an ata‘allamat-taṣwīr.",
+    "vocab": [
+      [
+        "تَصْوِير",
+        "fotografi",
+        "taṣwīr"
+      ],
+      [
+        "رَسْم",
+        "menggambar",
+        "rasm"
+      ],
+      [
+        "دَوْرَة",
+        "kursus",
+        "daurah"
+      ],
+      [
+        "مَسَائِيَّة",
+        "malam hari",
+        "masā’iyyah"
+      ],
+      [
+        "آلَة",
+        "alat",
+        "ālah"
+      ],
+      [
+        "أَسْتَطِيع",
+        "aku mampu",
+        "astaṭī‘"
+      ],
+      [
+        "أَتَعَلَّم",
+        "aku belajar",
+        "ata‘allam"
+      ],
+      [
+        "يَشْتَرِك",
+        "ia ikut",
+        "yasytarik"
+      ],
+      [
+        "عَدَسَة",
+        "lensa",
+        "‘adasah"
+      ],
+      [
+        "ضَوْء",
+        "cahaya",
+        "ḍau’"
+      ],
+      [
+        "لَوْن",
+        "warna",
+        "laun"
+      ],
+      [
+        "فُرْشَاة",
+        "kuas",
+        "fursyāh"
+      ],
+      [
+        "مَهَارَة",
+        "keterampilan",
+        "mahārah"
+      ],
+      [
+        "تَدْرِيب",
+        "pelatihan",
+        "tadrīb"
+      ],
+      [
+        "تَسْجِيل",
+        "pendaftaran",
+        "tasjīl"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang ingin dipelajari penutur?",
+        "key": "Fotografi",
+        "options": [
+          "Melukis",
+          "Musik",
+          "Fotografi"
+        ],
+        "why": "التَّصْوِيرَ berarti fotografi dalam konteks kamera."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya ingin menggambar.”",
+        "key": "أُرِيدُ أَنْ أَرْسُمَ.",
+        "options": [
+          "أُرِيدُ أَنْ تَرْسُمَ.",
+          "أُرِيدُ أَنْ أَرْسُمُ.",
+          "أُرِيدُ أَنْ أَرْسُمَ."
+        ],
+        "why": "Setelah أَنْ, kata kerja kini biasa berakhir dengan fathah. Sesuaikan pelaku kata kerja kedua dengan maksud kalimat."
+      },
+      {
+        "prompt": "Apa arti “تَصْوِير” dalam konteks mendaftar kursus?",
+        "key": "fotografi",
+        "options": [
+          "kursus",
+          "fotografi",
+          "menggambar"
+        ],
+        "why": "تَصْوِير (taṣwīr) berarti fotografi."
+      },
+      {
+        "prompt": "Apakah penutur membawa kamera?",
+        "key": "Ya, miliknya sendiri",
+        "options": [
+          "Ya, pinjaman teman",
+          "Ya, miliknya sendiri",
+          "Tidak"
+        ],
+        "why": "آلَتِي berarti alat saya."
+      },
+      {
+        "prompt": "Kursus kapan yang diinginkan Bilal?",
+        "key": "Malam",
+        "options": [
+          "Malam",
+          "Pagi",
+          "Siang"
+        ],
+        "why": "مَسَائِيَّةٍ menerangkan kursus malam."
+      }
+    ],
+    "review": {
+      "prompt": "أَسْتَطِيعُ أَنْ … غَدًا.",
+      "key": "أَحْضُرَ",
+      "options": [
+        "أَحْضُرُ",
+        "حَضَرْتُ",
+        "أَحْضُرَ"
+      ],
+      "why": "Setelah أَنْ, kata kerja kini biasa berakhir dengan fathah. Sesuaikan pelaku kata kerja kedua dengan maksud kalimat."
+    },
+    "finalCheck": {
+      "prompt": "يُرِيدُ بِلَالٌ أَنْ يَشْتَرِكَ فِي دَوْرَةٍ مَسَائِيَّةٍ. يَسْتَطِيعُ أَنْ يَحْضُرَ مَرَّتَيْنِ فِي الْأُسْبُوعِ بَعْدَ الْعَمَلِ. — Berapa kali Bilal bisa hadir tiap minggu?",
+      "key": "Dua kali",
+      "options": [
+        "Dua kali",
+        "Lima kali",
+        "Sekali"
+      ],
+      "why": "مَرَّتَيْنِ فِي الْأُسْبُوعِ berarti dua kali per minggu."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan keterampilan pilihan.",
+        "Saya menyebutkan kemampuan hadir.",
+        "Saya menyebutkan jadwal."
+      ],
+      "audio": "/materials/ar-level2/model/14.mp3"
+    }
+  },
+  {
+    "title": "Buku yang saya cari",
+    "goal": "Mengenali benda lewat klausa yang.",
+    "rule": "الَّذِي / الَّتِي",
+    "note": "Untuk kata benda tertentu tunggal, pilih الَّذِي bagi maskulin dan الَّتِي bagi feminin. Akhiran هَا pada قَرَأْتُهَا merujuk kembali ke novel.",
+    "example": "الرِّوَايَةُ الَّتِي قَرَأْتُهَا.",
+    "exampleMeaning": "Novel yang saya baca.",
+    "wrong": "الرِّوَايَةُ الَّذِي قَرَأْتُهَا.",
+    "fixed": "الرِّوَايَةُ الَّتِي قَرَأْتُهَا.",
+    "tip": "Cocokkan الَّتِي dan هَا dengan الرِّوَايَة.",
+    "task": "Perkenalkan buku dan cerita favorit. Sertakan benda maskulin dengan الَّذِي, benda feminin dengan الَّتِي, dan akhiran objek yang sesuai.",
+    "text": "أَيَّ كِتَابٍ تَبْحَثُ عَنْهُ؟ أُرِيدُ الْكِتَابَ الَّذِي وَصَفْتَهُ. هَلْ تَقْصِدُ كِتَابَ التَّارِيخِ؟ نَعَمْ.",
+    "meaning": "Buku mana yang kamu cari? Aku ingin buku yang kamu gambarkan. Maksudmu buku sejarah? Ya.",
+    "dictation": "أُرِيدُ الْكِتَابَ الَّذِي وَصَفْتَهُ.",
+    "reading": "اِسْتَعَرْتُ الرِّوَايَةَ الَّتِي نَصَحَتْنِي بِهَا مُعَلِّمَتِي. الْكَاتِبُ الَّذِي أَلَّفَهَا يَعِيشُ فِي مِصْرَ.",
+    "translation": "Aku meminjam novel yang direkomendasikan guruku. Penulis yang mengarangnya tinggal di Mesir.",
+    "model": "هٰذَا هُوَ الْكِتَابُ الَّذِي اشْتَرَيْتُهُ أَمْسِ. وَهٰذِهِ هِيَ الْقِصَّةُ الَّتِي أُحِبُّهَا.",
+    "id": "ar-level2-15",
+    "latinText": "Ayya kitābin tabḥatsu ‘anhu? Urīdul-kitābal-ladzī waṣaftah. Hal taqṣidu kitābat-tārīkh? Na‘am.",
+    "latinDictation": "Urīdul-kitābal-ladzī waṣaftah.",
+    "vocab": [
+      [
+        "رِوَايَة",
+        "novel",
+        "riwāyah"
+      ],
+      [
+        "تَارِيخ",
+        "sejarah",
+        "tārīkh"
+      ],
+      [
+        "كَاتِب",
+        "penulis",
+        "kātib"
+      ],
+      [
+        "اِسْتَعَرْتُ",
+        "aku meminjam",
+        "ista‘artu"
+      ],
+      [
+        "الَّذِي",
+        "yang maskulin",
+        "alladzī"
+      ],
+      [
+        "الَّتِي",
+        "yang feminin",
+        "allatī"
+      ],
+      [
+        "أَلَّفَ",
+        "ia mengarang",
+        "allafa"
+      ],
+      [
+        "نَشْر",
+        "penerbitan",
+        "nasyr"
+      ],
+      [
+        "غِلَاف",
+        "sampul",
+        "ghilāf"
+      ],
+      [
+        "فَصْل",
+        "bab",
+        "faṣl"
+      ],
+      [
+        "فِهْرِس",
+        "indeks",
+        "fihris"
+      ],
+      [
+        "قَامُوس",
+        "kamus",
+        "qāmūs"
+      ],
+      [
+        "نُسْخَة",
+        "eksemplar",
+        "nuskhah"
+      ],
+      [
+        "قَارِئ",
+        "pembaca",
+        "qāri’"
+      ],
+      [
+        "نَصِيحَة",
+        "saran",
+        "naṣīḥah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Buku bidang apa yang dicari penutur?",
+        "key": "Sejarah",
+        "options": [
+          "Bahasa",
+          "Sejarah",
+          "Sains"
+        ],
+        "why": "كِتَابَ التَّارِيخِ berarti buku sejarah."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Novel yang saya baca.”",
+        "key": "الرِّوَايَةُ الَّتِي قَرَأْتُهَا.",
+        "options": [
+          "الرِّوَايَةُ الَّتِي قَرَأْتُهَا.",
+          "الرِّوَايَةُ الَّتِي قَرَأْتُهُ.",
+          "الرِّوَايَةُ الَّذِي قَرَأْتُهَا."
+        ],
+        "why": "Untuk kata benda tertentu tunggal, pilih الَّذِي bagi maskulin dan الَّتِي bagi feminin. Akhiran هَا pada قَرَأْتُهَا merujuk kembali ke novel."
+      },
+      {
+        "prompt": "Apa arti “رِوَايَة” dalam konteks buku yang saya cari?",
+        "key": "novel",
+        "options": [
+          "novel",
+          "penulis",
+          "sejarah"
+        ],
+        "why": "رِوَايَة (riwāyah) berarti novel."
+      },
+      {
+        "prompt": "Apa yang dipinjam dalam bacaan?",
+        "key": "Novel",
+        "options": [
+          "Majalah",
+          "Novel",
+          "Kamus"
+        ],
+        "why": "الرِّوَايَةَ adalah objek dari اِسْتَعَرْتُ."
+      },
+      {
+        "prompt": "Siapa yang menyarankan novel?",
+        "key": "Guru perempuan",
+        "options": [
+          "Penulis",
+          "Ibu",
+          "Guru perempuan"
+        ],
+        "why": "مُعَلِّمَتِي berarti guru perempuan saya."
+      }
+    ],
+    "review": {
+      "prompt": "هٰذَا الْكَاتِبُ … أَلَّفَ الْكِتَابَ.",
+      "key": "الَّذِي",
+      "options": [
+        "الَّذِي",
+        "الَّذِينَ",
+        "الَّتِي"
+      ],
+      "why": "Untuk kata benda tertentu tunggal, pilih الَّذِي bagi maskulin dan الَّتِي bagi feminin. Akhiran هَا pada قَرَأْتُهَا merujuk kembali ke novel."
+    },
+    "finalCheck": {
+      "prompt": "اِسْتَعَرْتُ الرِّوَايَةَ الَّتِي نَصَحَتْنِي بِهَا مُعَلِّمَتِي. الْكَاتِبُ الَّذِي أَلَّفَهَا يَعِيشُ فِي مِصْرَ. — Di mana pengarang novel tinggal?",
+      "key": "Mesir",
+      "options": [
+        "Suriah",
+        "Mesir",
+        "Yordania"
+      ],
+      "why": "يَعِيشُ فِي مِصْرَ berarti tinggal di Mesir."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan benda maskulin dengan الَّذِي.",
+        "Saya menyebutkan benda feminin dengan الَّتِي.",
+        "Saya menyebutkan akhiran objek yang sesuai."
+      ],
+      "audio": "/materials/ar-level2/model/15.mp3"
+    }
+  },
+  {
+    "title": "Mengirim berkas",
+    "goal": "Mendeskripsikan kumpulan benda.",
+    "rule": "جَمْع غَيْر عَاقِل + صِفَة مُفْرَدَة مُؤَنَّثَة",
+    "note": "Jamak benda tak berakal seperti صُوَر diperlakukan sebagai feminin tunggal saat memilih sifat atau kata ganti.",
+    "example": "الصُّوَرُ وَاضِحَةٌ.",
+    "exampleMeaning": "Foto-fotonya jelas.",
+    "wrong": "الصُّوَرُ وَاضِحٌ.",
+    "fixed": "الصُّوَرُ وَاضِحَةٌ.",
+    "tip": "Bayangkan صُوَر sebagai satu kelompok benda saat memilih sifat.",
+    "task": "Laporkan kesiapan berkas. Sertakan ukuran berkas, kualitas foto, dan waktu pengiriman.",
+    "text": "هَلْ وَصَلَتِ الْمَلَفَّاتُ؟ نَعَمْ، الْمَلَفَّاتُ جَاهِزَةٌ. وَالصُّوَرُ؟ هِيَ وَاضِحَةٌ جِدًّا.",
+    "meaning": "Apakah berkasnya sudah sampai? Ya, berkasnya siap. Bagaimana foto-fotonya? Sangat jelas.",
+    "dictation": "الْمَلَفَّاتُ جَاهِزَةٌ.",
+    "reading": "أَرْسَلَتْ نُورٌ صُوَرًا جَدِيدَةً إِلَى زَمِيلِهَا. كَانَتِ الصُّوَرُ كَبِيرَةً فَضَغَطَتْهَا قَبْلَ الْإِرْسَالِ.",
+    "translation": "Nur mengirim foto-foto baru kepada rekannya. Foto-foto itu berukuran besar sehingga ia mengompresnya sebelum mengirim.",
+    "model": "الْمَلَفَّاتُ صَغِيرَةٌ وَالصُّوَرُ وَاضِحَةٌ. سَأُرْسِلُهَا إِلَيْكَ بَعْدَ الِاجْتِمَاعِ.",
+    "id": "ar-level2-16",
+    "latinText": "Hal waṣalatil-malaffāt? Na‘am, al-malaffātu jāhizah. Waṣ-ṣuwar? Hiya wāḍiḥatun jiddan.",
+    "latinDictation": "Al-malaffātu jāhizah.",
+    "vocab": [
+      [
+        "مَلَفَّات",
+        "berkas berkas",
+        "malaffāt"
+      ],
+      [
+        "صُوَر",
+        "foto foto",
+        "ṣuwar"
+      ],
+      [
+        "جَاهِزَة",
+        "siap",
+        "jāhizah"
+      ],
+      [
+        "وَاضِحَة",
+        "jelas",
+        "wāḍiḥah"
+      ],
+      [
+        "إِرْسَال",
+        "pengiriman",
+        "irsāl"
+      ],
+      [
+        "زَمِيل",
+        "rekan",
+        "zamīl"
+      ],
+      [
+        "ضَغْط",
+        "kompresi",
+        "ḍaghṭ"
+      ],
+      [
+        "اِجْتِمَاع",
+        "rapat",
+        "ijtimā‘"
+      ],
+      [
+        "شَاشَة",
+        "layar",
+        "syāsyah"
+      ],
+      [
+        "حَاسُوب",
+        "komputer",
+        "ḥāsūb"
+      ],
+      [
+        "رَابِط",
+        "tautan",
+        "rābiṭ"
+      ],
+      [
+        "تَحْمِيل",
+        "pengunduhan",
+        "taḥmīl"
+      ],
+      [
+        "شَبَكَة",
+        "jaringan",
+        "syabakah"
+      ],
+      [
+        "مُرْفَق",
+        "lampiran",
+        "murfaq"
+      ],
+      [
+        "حَجْم",
+        "ukuran",
+        "ḥajm"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana status berkas dalam dialog?",
+        "key": "Siap",
+        "options": [
+          "Siap",
+          "Hilang",
+          "Rusak"
+        ],
+        "why": "جَاهِزَةٌ berarti siap."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Foto-fotonya jelas.”",
+        "key": "الصُّوَرُ وَاضِحَةٌ.",
+        "options": [
+          "الصُّوَرُ وَاضِحَةٌ.",
+          "الصُّوَرُ وَاضِحٌ.",
+          "الصُّوَرُ وَاضِحُونَ."
+        ],
+        "why": "Jamak benda tak berakal seperti صُوَر diperlakukan sebagai feminin tunggal saat memilih sifat atau kata ganti."
+      },
+      {
+        "prompt": "Apa arti “مَلَفَّات” dalam konteks mengirim berkas?",
+        "key": "berkas berkas",
+        "options": [
+          "berkas berkas",
+          "foto foto",
+          "siap"
+        ],
+        "why": "مَلَفَّات (malaffāt) berarti berkas berkas."
+      },
+      {
+        "prompt": "Bagaimana kualitas foto dalam dialog?",
+        "key": "Sangat jelas",
+        "options": [
+          "Buram",
+          "Gelap",
+          "Sangat jelas"
+        ],
+        "why": "وَاضِحَةٌ جِدًّا berarti sangat jelas."
+      },
+      {
+        "prompt": "Kepada siapa Nur mengirim foto?",
+        "key": "Rekannya",
+        "options": [
+          "Rekannya",
+          "Ibunya",
+          "Adiknya"
+        ],
+        "why": "إِلَى زَمِيلِهَا berarti kepada rekannya."
+      }
+    ],
+    "review": {
+      "prompt": "الْمَلَفَّاتُ … جِدًّا.",
+      "key": "صَغِيرَةٌ",
+      "options": [
+        "صَغِيرٌ",
+        "صَغِيرَةٌ",
+        "صَغِيرُونَ"
+      ],
+      "why": "Jamak benda tak berakal seperti صُوَر diperlakukan sebagai feminin tunggal saat memilih sifat atau kata ganti."
+    },
+    "finalCheck": {
+      "prompt": "أَرْسَلَتْ نُورٌ صُوَرًا جَدِيدَةً إِلَى زَمِيلِهَا. كَانَتِ الصُّوَرُ كَبِيرَةً فَضَغَطَتْهَا قَبْلَ الْإِرْسَالِ. — Mengapa Nur mengompres foto?",
+      "key": "Ukurannya besar",
+      "options": [
+        "Ukurannya besar",
+        "Warnanya pudar",
+        "Jumlahnya sedikit"
+      ],
+      "why": "كَبِيرَةً menjelaskan ukuran awal foto."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan ukuran berkas.",
+        "Saya menyebutkan kualitas foto.",
+        "Saya menyebutkan waktu pengiriman."
+      ],
+      "audio": "/materials/ar-level2/model/16.mp3"
+    }
+  },
+  {
+    "title": "Jika cuaca membaik",
+    "goal": "Menawarkan dua rencana bersyarat.",
+    "rule": "إِذَا … فَسَـ",
+    "note": "Setelah إِذَا, bentuk lampau dapat menunjukkan syarat masa depan. Awali jawab syarat yang memakai سَـ dengan فَـ.",
+    "example": "إِذَا تَحَسَّنَ الْجَوُّ فَسَنَخْرُجُ.",
+    "exampleMeaning": "Jika cuaca membaik kami akan keluar.",
+    "wrong": "إِذَا تَحَسَّنَ الْجَوُّ سَنَخْرُجُ.",
+    "fixed": "إِذَا تَحَسَّنَ الْجَوُّ فَسَنَخْرُجُ.",
+    "tip": "Gabungkan فَـ dan سَـ langsung dengan kata kerja.",
+    "task": "Susun dua pilihan kegiatan. Sertakan syarat pertama, akibat dengan فَسَـ, dan alternatif jika keadaan berubah.",
+    "text": "هَلْ نَخْرُجُ غَدًا؟ إِذَا تَحَسَّنَ الْجَوُّ فَسَنَخْرُجُ. وَإِذَا نَزَلَ الْمَطَرُ؟ فَسَنَبْقَى هُنَا.",
+    "meaning": "Besok kita keluar? Jika cuaca membaik kita akan keluar. Kalau hujan turun? Kita akan tetap di sini.",
+    "dictation": "إِذَا تَحَسَّنَ الْجَوُّ فَسَنَخْرُجُ.",
+    "reading": "إِذَا أَشْرَقَتِ الشَّمْسُ فَسَنَتَنَزَّهُ فِي الْغَابَةِ. أَمَّا إِذَا اشْتَدَّ الْمَطَرُ فَسَنَلْعَبُ الشِّطْرَنْجَ فِي الْبَيْتِ.",
+    "translation": "Jika matahari bersinar kami akan berjalan-jalan di hutan. Jika hujan makin deras kami akan bermain catur di rumah.",
+    "model": "إِذَا لَقِيتُ صَدِيقِي فَسَنَذْهَبُ إِلَى النَّادِي. وَإِذَا تَأَخَّرَ فَسَأَقْرَأُ فِي الْبَيْتِ.",
+    "id": "ar-level2-17",
+    "latinText": "Hal nakhruju ghadan? Idzā taḥassanal-jawwu fasanakhruj. Wa idzā nazalal-maṭar? Fasanabqā hunā.",
+    "latinDictation": "Idzā taḥassanal-jawwu fasanakhruj.",
+    "vocab": [
+      [
+        "غَابَة",
+        "hutan",
+        "ghābah"
+      ],
+      [
+        "شِطْرَنْج",
+        "catur",
+        "syiṭranj"
+      ],
+      [
+        "تَحَسَّنَ",
+        "membaik",
+        "taḥassana"
+      ],
+      [
+        "أَشْرَقَتْ",
+        "bersinar",
+        "asyraqat"
+      ],
+      [
+        "اِشْتَدَّ",
+        "makin kuat",
+        "isytadda"
+      ],
+      [
+        "نَادٍ",
+        "klub",
+        "nādin"
+      ],
+      [
+        "إِذَا",
+        "jika",
+        "idzā"
+      ],
+      [
+        "سَنَبْقَى",
+        "kami akan tetap tinggal",
+        "sanabqā"
+      ],
+      [
+        "تَأَخَّرَ",
+        "terlambat",
+        "ta’akhkhara"
+      ],
+      [
+        "نُزْهَة",
+        "piknik",
+        "nuzhah"
+      ],
+      [
+        "عُشْب",
+        "rumput",
+        "‘usyb"
+      ],
+      [
+        "خَيْمَة",
+        "tenda",
+        "khaimah"
+      ],
+      [
+        "وَادٍ",
+        "lembah",
+        "wādin"
+      ],
+      [
+        "ظِلّ",
+        "naungan",
+        "ẓill"
+      ],
+      [
+        "بَدِيل",
+        "alternatif",
+        "badīl"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa syarat untuk keluar besok?",
+        "key": "Cuaca membaik",
+        "options": [
+          "Ada salju",
+          "Hujan deras",
+          "Cuaca membaik"
+        ],
+        "why": "تَحَسَّنَ الْجَوُّ berarti cuaca membaik."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Jika cuaca membaik kami akan keluar.”",
+        "key": "إِذَا تَحَسَّنَ الْجَوُّ فَسَنَخْرُجُ.",
+        "options": [
+          "إِذَا تَحَسَّنَ الْجَوُّ فَسَنَبْقَى.",
+          "إِذَا تَحَسَّنَ الْجَوُّ سَنَخْرُجُ.",
+          "إِذَا تَحَسَّنَ الْجَوُّ فَسَنَخْرُجُ."
+        ],
+        "why": "Setelah إِذَا, bentuk lampau dapat menunjukkan syarat masa depan. Awali jawab syarat yang memakai سَـ dengan فَـ."
+      },
+      {
+        "prompt": "Apa arti “غَابَة” dalam konteks jika cuaca membaik?",
+        "key": "hutan",
+        "options": [
+          "catur",
+          "hutan",
+          "membaik"
+        ],
+        "why": "غَابَة (ghābah) berarti hutan."
+      },
+      {
+        "prompt": "Dalam dialog, apa rencana saat hujan?",
+        "key": "Tetap di sini",
+        "options": [
+          "Pergi ke klub",
+          "Tetap di sini",
+          "Pergi ke hutan"
+        ],
+        "why": "سَنَبْقَى هُنَا berarti kami akan tetap di sini."
+      },
+      {
+        "prompt": "Ke mana mereka pergi jika matahari bersinar?",
+        "key": "Hutan",
+        "options": [
+          "Pantai",
+          "Sekolah",
+          "Hutan"
+        ],
+        "why": "فِي الْغَابَةِ berarti di hutan."
+      }
+    ],
+    "review": {
+      "prompt": "إِذَا نَزَلَ الْمَطَرُ … فِي الْبَيْتِ. (kami akan tinggal)",
+      "key": "فَسَنَبْقَى",
+      "options": [
+        "فَسَنَبْقَى",
+        "بَقِيتُ",
+        "لَنْ نَبْقَى"
+      ],
+      "why": "Setelah إِذَا, bentuk lampau dapat menunjukkan syarat masa depan. Awali jawab syarat yang memakai سَـ dengan فَـ."
+    },
+    "finalCheck": {
+      "prompt": "إِذَا أَشْرَقَتِ الشَّمْسُ فَسَنَتَنَزَّهُ فِي الْغَابَةِ. أَمَّا إِذَا اشْتَدَّ الْمَطَرُ فَسَنَلْعَبُ الشِّطْرَنْجَ فِي الْبَيْتِ. — Apa permainan pilihan saat hujan deras?",
+      "key": "Catur",
+      "options": [
+        "Sepak bola",
+        "Tenis",
+        "Catur"
+      ],
+      "why": "الشِّطْرَنْجَ berarti catur."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan syarat pertama.",
+        "Saya menyebutkan akibat dengan فَسَـ.",
+        "Saya menyebutkan alternatif jika keadaan berubah."
+      ],
+      "audio": "/materials/ar-level2/model/17.mp3"
+    }
+  },
+  {
+    "title": "Menolak undangan",
+    "goal": "Menyampaikan ketidakhadiran di masa depan.",
+    "rule": "لَنْ + فِعْل مُضَارِع مَنْصُوب",
+    "note": "Gunakan لَنْ untuk masa depan dan لَمْ untuk masa lalu. Setelah لَنْ, kata kerja biasa berakhir dengan fathah.",
+    "example": "لَنْ أَحْضُرَ.",
+    "exampleMeaning": "Saya tidak akan hadir.",
+    "wrong": "لَنْ أَحْضُرُ.",
+    "fixed": "لَنْ أَحْضُرَ.",
+    "tip": "Ucapkan أَحْضُرَ dengan bunyi a akhir saat disambung.",
+    "task": "Balas undangan teman secara sopan. Sertakan ucapan terima kasih, penolakan dan alasan, dan usulan hari lain.",
+    "text": "هَلْ سَتَحْضُرُ الْحَفْلَ؟ لَنْ أَحْضُرَ الْحَفْلَ. هَلْ أَنْتَ مَشْغُولٌ؟ نَعَمْ، عِنْدِي اِمْتِحَانٌ.",
+    "meaning": "Kamu akan menghadiri pesta? Aku tidak akan hadir. Kamu sibuk? Ya, aku ada ujian.",
+    "dictation": "لَنْ أَحْضُرَ الْحَفْلَ.",
+    "reading": "اِعْتَذَرَتْ دِينَا عَنِ الْحُضُورِ لِأَنَّهَا سَتُسَافِرُ. لَنْ تَعُودَ قَبْلَ الْإِثْنَيْنِ، لٰكِنَّهَا سَتُرْسِلُ هَدِيَّةً.",
+    "translation": "Dina meminta maaf karena tidak bisa hadir sebab akan bepergian. Ia tidak akan kembali sebelum Senin, tetapi akan mengirim hadiah.",
+    "model": "شُكْرًا عَلَى الدَّعْوَةِ. لَنْ أَسْتَطِيعَ الْحُضُورَ غَدًا لِأَنِّي سَأَعْمَلُ مَسَاءً. هَلْ نَلْتَقِي يَوْمَ الْجُمُعَةِ؟",
+    "id": "ar-level2-18",
+    "latinText": "Hal sataḥḍurul-ḥafl? Lan aḥḍural-ḥafl. Hal anta masyghūl? Na‘am, ‘indī imtiḥān.",
+    "latinDictation": "Lan aḥḍural-ḥafl.",
+    "vocab": [
+      [
+        "حُضُور",
+        "kehadiran",
+        "ḥuḍūr"
+      ],
+      [
+        "دَعْوَة",
+        "undangan",
+        "da‘wah"
+      ],
+      [
+        "هَدِيَّة",
+        "hadiah",
+        "hadiyyah"
+      ],
+      [
+        "اِمْتِحَان",
+        "ujian",
+        "imtiḥān"
+      ],
+      [
+        "اِعْتَذَرَتْ",
+        "ia perempuan meminta maaf",
+        "i‘tadzarat"
+      ],
+      [
+        "لَنْ",
+        "tidak akan",
+        "lan"
+      ],
+      [
+        "حَفْل",
+        "pesta",
+        "ḥafl"
+      ],
+      [
+        "سَأَعْمَل",
+        "aku akan bekerja",
+        "sa’a‘mal"
+      ],
+      [
+        "عُذْر",
+        "alasan",
+        "‘udzr"
+      ],
+      [
+        "مُنَاسَبَة",
+        "acara",
+        "munāsabah"
+      ],
+      [
+        "قَبُول",
+        "penerimaan",
+        "qabūl"
+      ],
+      [
+        "رَفْض",
+        "penolakan",
+        "rafḍ"
+      ],
+      [
+        "تَهْنِئَة",
+        "ucapan selamat",
+        "tahni’ah"
+      ],
+      [
+        "تَأْجِيل",
+        "penundaan",
+        "ta’jīl"
+      ],
+      [
+        "أَسَف",
+        "penyesalan",
+        "asaf"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa penutur tidak akan ke pesta?",
+        "key": "Ada ujian",
+        "options": [
+          "Akan bepergian",
+          "Ada ujian",
+          "Sakit"
+        ],
+        "why": "عِنْدِي اِمْتِحَانٌ menyebut ujian."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya tidak akan hadir.”",
+        "key": "لَنْ أَحْضُرَ.",
+        "options": [
+          "لَنْ أَحْضُرُ.",
+          "لَنْ أَحْضُرَ.",
+          "لَمْ أَحْضُرْ."
+        ],
+        "why": "Gunakan لَنْ untuk masa depan dan لَمْ untuk masa lalu. Setelah لَنْ, kata kerja biasa berakhir dengan fathah."
+      },
+      {
+        "prompt": "Apa arti “حُضُور” dalam konteks menolak undangan?",
+        "key": "kehadiran",
+        "options": [
+          "hadiah",
+          "undangan",
+          "kehadiran"
+        ],
+        "why": "حُضُور (ḥuḍūr) berarti kehadiran."
+      },
+      {
+        "prompt": "Mengapa Dina meminta maaf?",
+        "key": "Akan bepergian",
+        "options": [
+          "Akan pindah",
+          "Ada ujian",
+          "Akan bepergian"
+        ],
+        "why": "سَتُسَافِرُ berarti dia akan bepergian."
+      },
+      {
+        "prompt": "Dina tidak akan kembali sebelum hari apa?",
+        "key": "Senin",
+        "options": [
+          "Senin",
+          "Jumat",
+          "Sabtu"
+        ],
+        "why": "قَبْلَ الْإِثْنَيْنِ berarti sebelum Senin."
+      }
+    ],
+    "review": {
+      "prompt": "Dia perempuan tidak akan kembali besok.",
+      "key": "لَنْ تَعُودَ غَدًا.",
+      "options": [
+        "لَنْ تَعُودَ غَدًا.",
+        "سَتَعُودُ غَدًا.",
+        "لَنْ يَعُودَ غَدًا."
+      ],
+      "why": "Gunakan لَنْ untuk masa depan dan لَمْ untuk masa lalu. Setelah لَنْ, kata kerja biasa berakhir dengan fathah."
+    },
+    "finalCheck": {
+      "prompt": "اِعْتَذَرَتْ دِينَا عَنِ الْحُضُورِ لِأَنَّهَا سَتُسَافِرُ. لَنْ تَعُودَ قَبْلَ الْإِثْنَيْنِ، لٰكِنَّهَا سَتُرْسِلُ هَدِيَّةً. — Apa yang tetap akan dilakukan Dina?",
+      "key": "Mengirim hadiah",
+      "options": [
+        "Mengirim makanan",
+        "Datang malam",
+        "Mengirim hadiah"
+      ],
+      "why": "سَتُرْسِلُ هَدِيَّةً berarti ia akan mengirim hadiah."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan ucapan terima kasih.",
+        "Saya menyebutkan penolakan dan alasan.",
+        "Saya menyebutkan usulan hari lain."
+      ],
+      "audio": "/materials/ar-level2/model/18.mp3"
+    }
+  },
+  {
+    "title": "Sebelum dan sesudah bersepeda",
+    "goal": "Mengurutkan peristiwa dalam cerita.",
+    "rule": "قَبْلَ أَنْ / بَعْدَ أَنْ",
+    "note": "Untuk kegiatan yang belum terjadi pada titik cerita gunakan قَبْلَ أَنْ dan bentuk kini berakhiran fathah. Sesudah بَعْدَ أَنْ gunakan bentuk lampau untuk kejadian yang sudah selesai.",
+    "example": "قَبْلَ أَنْ أَخْرُجَ.",
+    "exampleMeaning": "Sebelum saya keluar.",
+    "wrong": "قَبْلَ أَنْ أَخْرُجُ.",
+    "fixed": "قَبْلَ أَنْ أَخْرُجَ.",
+    "tip": "Bandingkan أَخْرُجُ dengan أَنْ أَخْرُجَ.",
+    "task": "Ceritakan perjalanan singkat. Sertakan persiapan sebelum keluar, tujuan, dan tindakan setelah tiba.",
+    "text": "مَتَى أَصْلَحْتَ الدَّرَّاجَةَ؟ أَصْلَحْتُهَا بَعْدَ أَنْ عُدْتُ. وَهَلْ جَرَّبْتَهَا؟ نَعَمْ، قَبْلَ الْغُرُوبِ.",
+    "meaning": "Kapan kamu memperbaiki sepeda? Setelah pulang. Sudah mencobanya? Ya, sebelum matahari terbenam.",
+    "dictation": "أَصْلَحْتُهَا بَعْدَ أَنْ عُدْتُ.",
+    "reading": "قَبْلَ أَنْ يَخْرُجَ عَادِلٌ فَحَصَ الْعَجَلَتَيْنِ. وَبَعْدَ أَنْ وَصَلَ إِلَى الْحَدِيقَةِ رَبَطَ دَرَّاجَتَهُ بِشَجَرَةٍ.",
+    "translation": "Sebelum keluar Adil memeriksa kedua roda. Setelah tiba di taman ia mengikat sepedanya pada pohon.",
+    "model": "قَبْلَ أَنْ أَخْرُجَ لَبِسْتُ خُوذَتِي. وَبَعْدَ أَنْ وَصَلْتُ إِلَى الْمَدْرَسَةِ أَرْسَلْتُ رِسَالَةً لِأَبِي.",
+    "id": "ar-level2-19",
+    "latinText": "Matā aṣlaḥtad-darrājah? Aṣlaḥtuhā ba‘da an ‘udt. Wa hal jarrabtahā? Na‘am, qablal-ghurūb.",
+    "latinDictation": "Aṣlaḥtuhā ba‘da an ‘udt.",
+    "vocab": [
+      [
+        "خُوذَة",
+        "helm",
+        "khūdzah"
+      ],
+      [
+        "دَرَّاجَة",
+        "sepeda",
+        "darrājah"
+      ],
+      [
+        "عَجَلَة",
+        "roda",
+        "‘ajalah"
+      ],
+      [
+        "غُرُوب",
+        "matahari terbenam",
+        "ghurūb"
+      ],
+      [
+        "أَصْلَحَ",
+        "ia memperbaiki",
+        "aṣlaḥa"
+      ],
+      [
+        "جَرَّبَ",
+        "ia mencoba",
+        "jarraba"
+      ],
+      [
+        "رَبَطَ",
+        "ia mengikat",
+        "rabaṭa"
+      ],
+      [
+        "فَحَصَ",
+        "ia memeriksa",
+        "faḥaṣa"
+      ],
+      [
+        "شَجَرَة",
+        "pohon",
+        "syajarah"
+      ],
+      [
+        "قُفْل",
+        "gembok",
+        "qufl"
+      ],
+      [
+        "سِلْسِلَة",
+        "rantai",
+        "silsilah"
+      ],
+      [
+        "إِطَار",
+        "ban",
+        "iṭār"
+      ],
+      [
+        "فَرَامِل",
+        "rem",
+        "farāmil"
+      ],
+      [
+        "وَرْشَة",
+        "bengkel",
+        "warsyah"
+      ],
+      [
+        "أَدَوَات",
+        "perkakas",
+        "adawāt"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kapan sepeda diperbaiki?",
+        "key": "Setelah pulang",
+        "options": [
+          "Setelah pulang",
+          "Besok",
+          "Sebelum pulang"
+        ],
+        "why": "بَعْدَ أَنْ عُدْتُ berarti setelah saya pulang."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Sebelum saya keluar.”",
+        "key": "قَبْلَ أَنْ أَخْرُجَ.",
+        "options": [
+          "قَبْلَ أَنْ أَخْرُجُ.",
+          "قَبْلَ أَنْ أَخْرُجَ.",
+          "بَعْدَ أَنْ خَرَجْتُ."
+        ],
+        "why": "Untuk kegiatan yang belum terjadi pada titik cerita gunakan قَبْلَ أَنْ dan bentuk kini berakhiran fathah. Sesudah بَعْدَ أَنْ gunakan bentuk lampau untuk kejadian yang sudah selesai."
+      },
+      {
+        "prompt": "Apa arti “خُوذَة” dalam konteks sebelum dan sesudah bersepeda?",
+        "key": "helm",
+        "options": [
+          "roda",
+          "sepeda",
+          "helm"
+        ],
+        "why": "خُوذَة (khūdzah) berarti helm."
+      },
+      {
+        "prompt": "Kapan sepeda dicoba?",
+        "key": "Sebelum matahari terbenam",
+        "options": [
+          "Tengah malam",
+          "Setelah matahari terbenam",
+          "Sebelum matahari terbenam"
+        ],
+        "why": "قَبْلَ الْغُرُوبِ menandai waktu sebelum matahari terbenam."
+      },
+      {
+        "prompt": "Apa yang diperiksa Adil sebelum keluar?",
+        "key": "Kedua roda",
+        "options": [
+          "Rantai",
+          "Kedua roda",
+          "Rem"
+        ],
+        "why": "الْعَجَلَتَيْنِ adalah bentuk dua sebagai objek."
+      }
+    ],
+    "review": {
+      "prompt": "Setelah saya tiba di taman",
+      "key": "بَعْدَ أَنْ وَصَلْتُ إِلَى الْحَدِيقَةِ",
+      "options": [
+        "قَبْلَ أَنْ أَصِلَ إِلَى الْحَدِيقَةِ",
+        "بَعْدَ أَنْ وَصَلْتُ إِلَى الْحَدِيقَةِ",
+        "بَعْدَ أَنْ وَصَلَ إِلَى الْحَدِيقَةِ"
+      ],
+      "why": "Untuk kegiatan yang belum terjadi pada titik cerita gunakan قَبْلَ أَنْ dan bentuk kini berakhiran fathah. Sesudah بَعْدَ أَنْ gunakan bentuk lampau untuk kejadian yang sudah selesai."
+    },
+    "finalCheck": {
+      "prompt": "قَبْلَ أَنْ يَخْرُجَ عَادِلٌ فَحَصَ الْعَجَلَتَيْنِ. وَبَعْدَ أَنْ وَصَلَ إِلَى الْحَدِيقَةِ رَبَطَ دَرَّاجَتَهُ بِشَجَرَةٍ. — Pada apa Adil mengikat sepeda?",
+      "key": "Pohon",
+      "options": [
+        "Pohon",
+        "Tiang",
+        "Pagar"
+      ],
+      "why": "بِشَجَرَةٍ berarti pada sebuah pohon."
+    },
+    "speaking": {
+      "seconds": 45,
+      "prompt": "Sampaikan jawabanmu tanpa melihat contoh. Gunakan pola yang dipelajari dalam dua atau tiga kalimat.",
+      "checks": [
+        "Saya menyebutkan persiapan sebelum keluar.",
+        "Saya menyebutkan tujuan.",
+        "Saya menyebutkan tindakan setelah tiba."
+      ],
+      "audio": "/materials/ar-level2/model/19.mp3"
+    }
+  },
+  {
+    "title": "Proyek akhir di pameran buku",
+    "goal": "Memadukan pengalaman dan rencana dalam pesan pribadi.",
+    "rule": "زُرْنَا … لَمْ … لِأَنَّ … إِذَا …",
+    "note": "Bedakan waktu dengan bentuk lampau, لَمْ untuk kejadian yang tidak terlaksana, dan فَسَـ untuk rencana bersyarat. Pada أَشْتَرِي, huruf ي akhir hilang setelah لَمْ.",
+    "example": "لَمْ أَشْتَرِ شَيْئًا.",
+    "exampleMeaning": "Saya tidak membeli apa pun.",
+    "wrong": "لَمْ أَشْتَرِي شَيْئًا.",
+    "fixed": "لَمْ أَشْتَرِ شَيْئًا.",
+    "tip": "Kasrah pada رِ tetap terdengar saat disambung meski ي sudah dihapus.",
+    "task": "Tulis pesan 40–60 kata kepada teman tentang kunjunganmu dan ajak dia ikut lain kali. Sertakan dua kejadian lampau, hal yang tidak dilakukan beserta alasan, dan rencana bersyarat dan ajakan.",
+    "text": "كَيْفَ كَانَتْ زِيَارَتُكُمْ؟ اِسْتَمْتَعْنَا بِالرِّحْلَةِ كَثِيرًا. هَلْ سَتَعُودُونَ؟ نَعَمْ، إِذَا وَجَدْنَا وَقْتًا.",
+    "meaning": "Bagaimana kunjungan kalian? Kami sangat menikmati perjalanan. Akan kembali? Ya, jika ada waktu.",
+    "dictation": "اِسْتَمْتَعْنَا بِالرِّحْلَةِ كَثِيرًا.",
+    "reading": "زُرْنَا مَعْرِضَ الْكُتُبِ أَمْسِ. لَمْ نَشْتَرِ شَيْئًا لِأَنَّ الْأَسْعَارَ كَانَتْ مُرْتَفِعَةً. سَنَعُودُ غَدًا إِذَا بَدَأَ التَّخْفِيضُ.",
+    "translation": "Kami mengunjungi pameran buku kemarin. Kami tidak membeli apa pun karena harganya tinggi. Kami akan kembali besok jika diskon dimulai.",
+    "model": "يَا صَدِيقِي، زُرْتُ مَعْرِضَ الْكُتُبِ أَمْسِ مَعَ أُخْتِي. ذَهَبْنَا بِالْحَافِلَةِ لِأَنَّهَا أَرْخَصُ مِنَ السَّيَّارَةِ. شَاهَدْنَا كُتُبًا جَمِيلَةً وَتَحَدَّثْنَا مَعَ كَاتِبٍ شَابٍّ. لَمْ أَشْتَرِ الرِّوَايَةَ الَّتِي أُحِبُّهَا لِأَنَّ سِعْرَهَا كَانَ مُرْتَفِعًا. إِذَا بَدَأَ التَّخْفِيضُ فَسَأَعُودُ يَوْمَ السَّبْتِ بَعْدَ الظُّهْرِ. هَلْ تُرِيدُ أَنْ تَذْهَبَ مَعِي؟",
+    "id": "ar-level2-20",
+    "latinText": "Kaifa kānat ziyāratukum? Istamta‘nā bir-riḥlati katsīran. Hal sata‘ūdūn? Na‘am, idzā wajadnā waqtan.",
+    "latinDictation": "Istamta‘nā bir-riḥlati katsīran.",
+    "vocab": [
+      [
+        "تَخْفِيض",
+        "diskon",
+        "takhfīḍ"
+      ],
+      [
+        "مَعْرِض",
+        "pameran",
+        "ma‘riḍ"
+      ],
+      [
+        "مُرْتَفِع",
+        "tinggi",
+        "murtafi‘"
+      ],
+      [
+        "أَسْعَار",
+        "harga harga",
+        "as‘ār"
+      ],
+      [
+        "اِسْتَمْتَعْنَا",
+        "kami menikmati",
+        "istamta‘nā"
+      ],
+      [
+        "تَحَدَّثْنَا",
+        "kami berbincang",
+        "taḥaddatsnā"
+      ],
+      [
+        "شَابّ",
+        "muda",
+        "syābb"
+      ],
+      [
+        "بَدَأَ",
+        "dimulai",
+        "bada’a"
+      ],
+      [
+        "زِيَارَة",
+        "kunjungan",
+        "ziyārah"
+      ],
+      [
+        "جَنَاح",
+        "stan",
+        "janāḥ"
+      ],
+      [
+        "نَاشِر",
+        "penerbit",
+        "nāsyir"
+      ],
+      [
+        "تَجْرِبَة",
+        "pengalaman",
+        "tajribah"
+      ],
+      [
+        "تَفَاصِيل",
+        "rincian",
+        "tafāṣīl"
+      ],
+      [
+        "ذِكْرَى",
+        "kenangan",
+        "dzikrā"
+      ],
+      [
+        "رَأْي",
+        "pendapat",
+        "ra’y"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana kesan rombongan tentang perjalanan?",
+        "key": "Sangat menikmati",
+        "options": [
+          "Sangat menikmati",
+          "Kecewa",
+          "Bosan"
+        ],
+        "why": "اِسْتَمْتَعْنَا dan كَثِيرًا bersama-sama menunjukkan mereka sangat menikmati perjalanan."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat untuk “Saya tidak membeli apa pun.”",
+        "key": "لَمْ أَشْتَرِ شَيْئًا.",
+        "options": [
+          "لَمْ أَشْتَرِي شَيْئًا.",
+          "لَنْ أَشْتَرِيَ شَيْئًا.",
+          "لَمْ أَشْتَرِ شَيْئًا."
+        ],
+        "why": "Bedakan waktu dengan bentuk lampau, لَمْ untuk kejadian yang tidak terlaksana, dan فَسَـ untuk rencana bersyarat. Pada أَشْتَرِي, huruf ي akhir hilang setelah لَمْ."
+      },
+      {
+        "prompt": "Apa arti “تَخْفِيض” dalam konteks proyek akhir di pameran buku?",
+        "key": "diskon",
+        "options": [
+          "pameran",
+          "tinggi",
+          "diskon"
+        ],
+        "why": "تَخْفِيض (takhfīḍ) berarti diskon."
+      },
+      {
+        "prompt": "Apa syarat berkunjung kembali dalam dialog?",
+        "key": "Ada waktu",
+        "options": [
+          "Ada waktu",
+          "Ada diskon",
+          "Ada mobil"
+        ],
+        "why": "إِذَا وَجَدْنَا وَقْتًا berarti jika kami punya waktu."
+      },
+      {
+        "prompt": "Mengapa rombongan dalam bacaan tidak membeli apa pun?",
+        "key": "Harga tinggi",
+        "options": [
+          "Harga tinggi",
+          "Pameran tutup",
+          "Buku habis"
+        ],
+        "why": "الْأَسْعَارَ كَانَتْ مُرْتَفِعَةً menyatakan harga saat itu tinggi."
+      }
+    ],
+    "review": {
+      "prompt": "أَنَا لَمْ … الرِّوَايَةَ أَمْسِ.",
+      "key": "أَشْتَرِ",
+      "options": [
+        "أَشْتَرِي",
+        "أَشْتَرِ",
+        "اِشْتَرَيْتُ"
+      ],
+      "why": "Bedakan waktu dengan bentuk lampau, لَمْ untuk kejadian yang tidak terlaksana, dan فَسَـ untuk rencana bersyarat. Pada أَشْتَرِي, huruf ي akhir hilang setelah لَمْ."
+    },
+    "finalCheck": {
+      "prompt": "زُرْنَا مَعْرِضَ الْكُتُبِ أَمْسِ. لَمْ نَشْتَرِ شَيْئًا لِأَنَّ الْأَسْعَارَ كَانَتْ مُرْتَفِعَةً. سَنَعُودُ غَدًا إِذَا بَدَأَ التَّخْفِيضُ. — Apa syarat mereka kembali ke pameran besok menurut bacaan?",
+      "key": "Diskon dimulai",
+      "options": [
+        "Diskon dimulai",
+        "Liburan dimulai",
+        "Teman datang"
+      ],
+      "why": "إِذَا بَدَأَ التَّخْفِيضُ berarti jika diskon dimulai."
+    },
+    "speaking": {
+      "seconds": 90,
+      "prompt": "Sampaikan pesanmu sebagai pesan suara. Beri jeda antara pengalaman, alasan, dan ajakan.",
+      "checks": [
+        "Saya menyebutkan dua kejadian lampau.",
+        "Saya menyebutkan hal yang tidak dilakukan beserta alasan.",
+        "Saya menyebutkan rencana bersyarat dan ajakan."
+      ],
+      "audio": "/materials/ar-level2/model/20.mp3"
+    }
+  }
+]

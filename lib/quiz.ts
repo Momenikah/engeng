@@ -139,6 +139,10 @@ function convertScore(
 
 export function normalizeWrittenAnswer(value: string, language?: Quiz["language"]): string {
   const normalized = value.normalize("NFKC");
+  if (language === "ko" || language === "de" || language === "nl" || language === "tr") {
+    return normalized.trim().replace(/[.!?。]+$/u, "").trim().replace(/\s+/gu, " ");
+  }
+  if (language === "ja") return normalized.replace(/\s/gu, "").replace(/[。！？!?．.]+$/u, "");
   if (language === "ar") {
     // Accept optional vowel marks and kashida; preserve letters and word boundaries.
     return normalized.replace(/[\u0640\u064B-\u0652\u0670]/gu, "").replace(/\p{P}/gu, " ").replace(/\s+/gu, " ").trim();

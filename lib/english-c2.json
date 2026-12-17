@@ -1,0 +1,3062 @@
+[
+  {
+    "title": "Ironi yang bekerja lewat kesopanan",
+    "goal": "Membedakan pujian literal dari sindiran dengan menguji petunjuk yang bertentangan.",
+    "rule": "Verbal irony dan delayed reversal",
+    "note": "Baca klausa pertama secara harfiah sebelum menafsirkan perubahan di akhir. Keterangan waktu atau tempat yang meniadakan manfaat suatu tindakan dapat membalik pujian menjadi sindiran. Sebutkan petunjuk yang membuat penafsiran itu lebih kuat daripada alternatif literal. Hindari menyimpulkan niat jahat hanya dari nada ironis.",
+    "example": "How thoughtful of them to send the invitation the day after the ceremony.",
+    "exampleMeaning": "Betapa perhatiannya mereka mengirim undangan sehari setelah upacara.",
+    "wrong": "How considerate from them to send a map.",
+    "fixed": "How considerate of them to send a map.",
+    "tip": "Gunakan of saat menilai tindakan seseorang dalam pola adjective + of someone + to do. For lebih lazim ketika menyatakan kondisi seperti difficult for them.",
+    "task": "Buat dua kalimat yang awalnya terdengar memuji sebuah layanan tetapi berakhir ironis. Jelaskan dalam bahasa Inggris petunjuk yang membalik maknanya.",
+    "model": "I particularly appreciated the quiet carriage. The announcement reminding us of its existence was repeated at full volume every three minutes. The praise becomes ironic because the reminder repeatedly destroys the very condition it is meant to preserve.",
+    "text": "It was extraordinarily considerate of the organisers to send us a map of the building. A pity, perhaps, that it was waiting for us inside the room we were trying to find.",
+    "meaning": "Sungguh perhatian sekali panitia mengirimkan denah gedung kepada kami. Sayangnya, denah itu justru menunggu di dalam ruangan yang sedang kami cari.",
+    "dictation": "Their generosity was matched only by their impeccable timing.",
+    "reading": "The town has at last honoured its most celebrated pedestrian. A bronze likeness of the essayist, whose daily walks supplied half his subject matter, now stands on the island at the centre of a vast roundabout. At the unveiling, the mayor commended the sculptor for capturing the writer in mid-stride. Those wishing to inspect the resemblance more closely were advised to bring binoculars. The council is reportedly considering a footbridge, subject to the availability of funds left over from the widening of the road.",
+    "translation": "Kota itu akhirnya menghormati pejalan kakinya yang paling tersohor. Patung perunggu sang esais, yang separuh bahan tulisannya berasal dari jalan kaki sehari-hari, kini berdiri di tengah bundaran besar. Saat peresmian, wali kota memuji pematung karena menggambarkan sang penulis sedang melangkah. Orang yang ingin mengamati kemiripannya lebih dekat disarankan membawa teropong. Kabarnya pemerintah kota mempertimbangkan jembatan penyeberangan bila ada sisa dana pelebaran jalan.",
+    "id": "en-c2-1",
+    "vocab": [
+      [
+        "considerate",
+        "penuh perhatian"
+      ],
+      [
+        "organiser",
+        "penyelenggara"
+      ],
+      [
+        "a pity",
+        "sayang sekali"
+      ],
+      [
+        "impeccable",
+        "tanpa cela"
+      ],
+      [
+        "pedestrian",
+        "pejalan kaki"
+      ],
+      [
+        "likeness",
+        "patung atau gambar yang menyerupai seseorang"
+      ],
+      [
+        "roundabout",
+        "bundaran"
+      ],
+      [
+        "unveiling",
+        "peresmian"
+      ],
+      [
+        "commend",
+        "memuji"
+      ],
+      [
+        "mid-stride",
+        "sedang melangkah"
+      ],
+      [
+        "resemblance",
+        "kemiripan"
+      ],
+      [
+        "binoculars",
+        "teropong"
+      ],
+      [
+        "footbridge",
+        "jembatan penyeberangan"
+      ],
+      [
+        "subject to",
+        "bergantung pada"
+      ],
+      [
+        "left over",
+        "tersisa"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What makes the apparent gratitude ironic?",
+        "options": [
+          "The aid became available only after it had ceased to be useful.",
+          "The organisers had deliberately supplied an inaccurate map.",
+          "The speaker objects to being offered unsolicited assistance."
+        ],
+        "key": "The aid became available only after it had ceased to be useful.",
+        "why": "Letak denah di dalam ruang tujuan membuat manfaatnya hilang saat paling dibutuhkan. Tidak ada bukti soal kesengajaan."
+      },
+      {
+        "prompt": "How thoughtful ___ the organisers to distribute umbrellas once the rain had stopped.",
+        "options": [
+          "of",
+          "for",
+          "with"
+        ],
+        "key": "of",
+        "why": "Penilaian terhadap tindakan seseorang memakai how thoughtful of. Klausa waktu membuka pembacaan ironis."
+      },
+      {
+        "prompt": "Apa arti “considerate” dalam topik ini?",
+        "options": [
+          "penuh perhatian",
+          "jembatan penyeberangan",
+          "memuji"
+        ],
+        "key": "penuh perhatian",
+        "why": "Dalam konteks ironi yang bekerja lewat kesopanan, “considerate” berarti penuh perhatian."
+      },
+      {
+        "prompt": "Why is the detail about the figure being in mid-stride particularly pointed?",
+        "options": [
+          "It contrasts the mobility represented by the statue with the pedestrian’s difficulty in reaching it.",
+          "It establishes that the sculptor misunderstood the writer’s occupation.",
+          "It explains why the likeness can be appreciated only from a distance."
+        ],
+        "key": "It contrasts the mobility represented by the statue with the pedestrian’s difficulty in reaching it.",
+        "why": "Patung mengabadikan gerak berjalan kaki tetapi ditempatkan di lokasi yang justru menyulitkan pejalan kaki."
+      },
+      {
+        "prompt": "What does the final funding qualification add to the satire?",
+        "options": [
+          "The writer disputes the artistic merit of the statue on financial grounds.",
+          "Even the remedy depends on the priorities that produced the absurdity.",
+          "The bridge has been chosen over additional road capacity."
+        ],
+        "key": "Even the remedy depends on the priorities that produced the absurdity.",
+        "why": "Dana penyeberangan bergantung pada sisa anggaran pelebaran jalan. Urutan prioritas itulah sasaran sindiran."
+      }
+    ],
+    "review": {
+      "prompt": "A visitor calls a locked information desk “a model of public accessibility”. Which clue most strongly supports an ironic reading?",
+      "options": [
+        "The phrase contains a positive adjective.",
+        "The speaker has visited the building before.",
+        "The service is visibly unavailable when the praise is uttered."
+      ],
+      "key": "The service is visibly unavailable when the praise is uttered.",
+      "why": "Kontradiksi antara akses yang dipuji dan meja terkunci menjadi bukti kontekstual paling kuat."
+    },
+    "finalCheck": {
+      "prompt": "Which reply best preserves the irony of “A most timely warning”, said after the event?",
+      "options": [
+        "The warning was deliberately withheld.",
+        "I am grateful for the advance notice.",
+        "A little earlier and it might actually have helped."
+      ],
+      "key": "A little earlier and it might actually have helped.",
+      "why": "Jawaban pertama menyiratkan keterlambatan dan tidak menambahkan tuduhan mengenai motif."
+    }
+  },
+  {
+    "title": "Membongkar asumsi dalam pertanyaan",
+    "goal": "Mengidentifikasi dan menanggapi praanggapan tanpa menerima kerangka pertanyaan.",
+    "rule": "Presupposition dan loaded questions",
+    "note": "Kata stop atau resume membawa asumsi mengenai kegiatan sebelumnya. Why did you stop juga memperlakukan berhentinya kegiatan sebagai fakta. Uji apakah asumsi tertentu bertahan ketika kalimat dinegasikan. Bedakan menolak premis dengan menolak menjawab. Tawarkan pertanyaan alternatif yang tidak mendahului bukti.",
+    "example": "Before asking why participation declined, we should establish whether it did.",
+    "exampleMeaning": "Sebelum menanyakan penyebab penurunan partisipasi, pastikan dahulu apakah memang terjadi penurunan.",
+    "wrong": "Why you stopped responding to readers?",
+    "fixed": "Why did you stop responding to readers?",
+    "tip": "Pertanyaan langsung memakai did dan stop. Meski tata bahasanya benar, pertanyaan tetap mengasumsikan respons berhenti. Gunakan Have you changed how you respond? untuk memeriksa perubahan.",
+    "task": "Jawab “When will you restore standards?” tanpa mengakui bahwa standar menurun. Pisahkan perubahan prosedur dari perubahan mutu dan tawarkan tolok ukur.",
+    "model": "The question assumes that standards have fallen. What has changed is the assessment procedure. Before discussing restoration, could we compare samples of work assessed against the same criteria in both years? That would tell us whether the change concerns standards or simply the way we describe them.",
+    "text": "When the interviewer asked why we had stopped consulting our readers, I rather wished she'd first established whether we had stopped at all. We had merely changed the format.",
+    "meaning": "Ketika pewawancara menanyakan mengapa kami berhenti berkonsultasi dengan pembaca, saya berharap ia memastikan dahulu apakah kami memang berhenti. Kami hanya mengubah formatnya.",
+    "dictation": "The question takes for granted precisely what is at issue.",
+    "reading": "The headline asked when the seaside town would recover its lost identity. For the columnist, that identity resided in the fishing fleet. For the families who had arrived to work in the shipyards, it lay in the workshops that had replaced the fishermen’s cottages. A third generation associated the waterfront with the music venues that occupied the disused workshops. To ask which chapter ought to be restored was already to assume that the town’s identity could be located in a single chapter.",
+    "translation": "Judul berita menanyakan kapan kota pesisir itu akan memperoleh kembali identitasnya yang hilang. Bagi kolumnis, identitasnya terletak pada armada nelayan. Bagi keluarga pekerja galangan kapal, identitasnya ada pada bengkel yang menggantikan rumah nelayan. Generasi ketiga mengaitkan tepi laut dengan tempat pertunjukan musik yang menempati bekas bengkel. Menanyakan bab mana yang patut dipulihkan sudah mengandaikan bahwa identitas kota bisa ditemukan dalam satu bab saja.",
+    "id": "en-c2-2",
+    "vocab": [
+      [
+        "take for granted",
+        "menganggap sesuatu sudah pasti"
+      ],
+      [
+        "establish",
+        "memastikan"
+      ],
+      [
+        "consult",
+        "meminta pendapat"
+      ],
+      [
+        "at issue",
+        "sedang diperdebatkan"
+      ],
+      [
+        "headline",
+        "judul berita"
+      ],
+      [
+        "reside in",
+        "terletak pada"
+      ],
+      [
+        "fleet",
+        "armada"
+      ],
+      [
+        "shipyard",
+        "galangan kapal"
+      ],
+      [
+        "waterfront",
+        "kawasan tepi perairan"
+      ],
+      [
+        "disused",
+        "tidak dipakai lagi"
+      ],
+      [
+        "associate with",
+        "mengaitkan dengan"
+      ],
+      [
+        "restore",
+        "memulihkan"
+      ],
+      [
+        "assume",
+        "mengandaikan"
+      ],
+      [
+        "premise",
+        "anggapan dasar"
+      ],
+      [
+        "merely",
+        "hanya"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which proposition does the interviewee refuse to concede?",
+        "options": [
+          "That its format had changed",
+          "That consultation had ceased",
+          "That readers had once been consulted"
+        ],
+        "key": "That consultation had ceased",
+        "why": "Penutur mengakui format berubah tetapi menolak anggapan bahwa konsultasi telah berhenti."
+      },
+      {
+        "prompt": "Which proposition normally survives both “She resumed editing” and “She did not resume editing”?",
+        "options": [
+          "She had edited before.",
+          "She intends to retire from editing.",
+          "She is editing now."
+        ],
+        "key": "She had edited before.",
+        "why": "Resume membawa praanggapan kegiatan terdahulu. Penyangkalan tidak menghapus latar tersebut."
+      },
+      {
+        "prompt": "Apa arti “take for granted” dalam topik ini?",
+        "options": [
+          "menganggap sesuatu sudah pasti",
+          "memastikan",
+          "sedang diperdebatkan"
+        ],
+        "key": "menganggap sesuatu sudah pasti",
+        "why": "Dalam konteks membongkar asumsi dalam pertanyaan, “take for granted” berarti menganggap sesuatu sudah pasti."
+      },
+      {
+        "prompt": "What function do the three generations serve in the argument?",
+        "options": [
+          "They establish a sequence of increasingly authentic industries.",
+          "They expose competing historical reference points for the same notion of identity.",
+          "They identify the point at which local culture disappeared."
+        ],
+        "key": "They expose competing historical reference points for the same notion of identity.",
+        "why": "Setiap generasi mengaitkan identitas dengan periode berbeda sehingga satu titik acuan tidak dapat diambil begitu saja."
+      },
+      {
+        "prompt": "Which question most effectively avoids the premise criticised in the last sentence?",
+        "options": [
+          "Which era best represents the town’s true character?",
+          "When did the town abandon its original identity?",
+          "How have successive groups understood the waterfront’s role in the town?"
+        ],
+        "key": "How have successive groups understood the waterfront’s role in the town?",
+        "why": "Pertanyaan pertama membuka kemungkinan beberapa pemaknaan tanpa menetapkan satu identitas asli yang hilang."
+      }
+    ],
+    "review": {
+      "prompt": "What assumption is embedded in “Why has the committee resumed excluding observers?”",
+      "options": [
+        "Observers had been excluded at an earlier stage.",
+        "Observers have never been excluded.",
+        "The committee has abolished every meeting."
+      ],
+      "key": "Observers had been excluded at an earlier stage.",
+      "why": "Resumed mengandaikan kegiatan sebelumnya yang kembali dilakukan."
+    },
+    "finalCheck": {
+      "prompt": "Which response most directly challenges the presupposition in “Why did the policy fail?”",
+      "options": [
+        "Its implementation was rushed.",
+        "It failed for reasons beyond our control.",
+        "What evidence establishes that it failed?"
+      ],
+      "key": "What evidence establishes that it failed?",
+      "why": "Menanyakan bukti kegagalan memeriksa premis sebelum menyetujui perlunya penjelasan sebab."
+    }
+  },
+  {
+    "title": "Pilihan kata dan kekuatan sindiran",
+    "goal": "Menilai bagaimana padanan kata yang tampak serupa mengubah sikap dan dampak sosial.",
+    "rule": "Semantic prosody dan understatement",
+    "note": "Concise biasanya menyiratkan efisiensi. Economical with the truth sering menyiratkan ada sesuatu yang sengaja tidak disampaikan. Memindahkan pola itu ke details dapat membawa kecurigaan serupa. Bedakan fakta yang dinyatakan, sikap yang disiratkan, dan respons pembaca yang bisa berbeda dari maksud penulis.",
+    "example": "Calling the evidence selective is rather kinder than calling it distorted.",
+    "exampleMeaning": "Menyebut bukti itu selektif jauh lebih lunak daripada menyebutnya dipelintir.",
+    "wrong": "The author was economical of the truth.",
+    "fixed": "The author was economical with the truth.",
+    "tip": "With merupakan bagian ungkapan tetap. Dalam laporan netral lebih tepat jelaskan informasi apa yang tidak dicantumkan daripada menuduh niat tersembunyi.",
+    "task": "Tulis tiga versi komentar tentang laporan yang melewatkan biaya pemeliharaan. Gunakan ragam netral, diplomatis, dan menyindir. Jelaskan risiko versi terakhir.",
+    "model": "Neutral: The report omits maintenance costs. Diplomatic: A separate estimate for maintenance would make comparisons easier. Ironic: The report achieves remarkable savings by leaving maintenance out of the calculation. The last version invites readers to suspect deliberate manipulation, which the omission alone cannot establish.",
+    "text": "I said the committee had been economical with the details. My editor proposed changing that to concise. It would certainly have been kinder, though scarcely more accurate.",
+    "meaning": "Saya mengatakan komite sangat hemat dalam memberikan rincian. Editor mengusulkan menggantinya dengan kata ringkas. Itu tentu lebih ramah, meskipun belum tentu lebih akurat.",
+    "dictation": "Her apparent restraint lent the accusation considerable force.",
+    "reading": "A restaurant critic once described a soup as an ambitious interpretation of hot water. The proprietor framed the review and hung it above the till, where customers routinely quoted it while ordering the soup. Years later, the critic returned to find the dish unchanged and the phrase printed on the menu. Asked whether he regretted the review, he replied that he regretted having written the restaurant’s most successful advertisement without charging a fee.",
+    "translation": "Seorang kritikus restoran pernah menyebut sup sebagai tafsiran ambisius atas air panas. Pemilik membingkai ulasan itu dan memasangnya di atas kasir. Pelanggan kerap mengutipnya saat memesan sup. Bertahun-tahun kemudian kritikus kembali dan mendapati hidangannya tetap sama sementara kalimat itu tercetak di menu. Ketika ditanya apakah menyesal, ia menjawab bahwa ia menyesal telah menulis iklan restoran yang paling sukses tanpa memungut bayaran.",
+    "id": "en-c2-3",
+    "vocab": [
+      [
+        "economical with the details",
+        "menahan sebagian rincian"
+      ],
+      [
+        "concise",
+        "ringkas"
+      ],
+      [
+        "scarcely",
+        "hampir tidak"
+      ],
+      [
+        "restraint",
+        "sikap menahan diri"
+      ],
+      [
+        "accusation",
+        "tuduhan"
+      ],
+      [
+        "proprietor",
+        "pemilik usaha"
+      ],
+      [
+        "frame",
+        "memasukkan ke bingkai"
+      ],
+      [
+        "till",
+        "mesin kasir"
+      ],
+      [
+        "routinely",
+        "secara rutin"
+      ],
+      [
+        "quote",
+        "mengutip"
+      ],
+      [
+        "unchanged",
+        "tidak berubah"
+      ],
+      [
+        "charge a fee",
+        "memungut bayaran"
+      ],
+      [
+        "interpretation",
+        "penafsiran"
+      ],
+      [
+        "understatement",
+        "ungkapan yang sengaja mengecilkan"
+      ],
+      [
+        "backhanded compliment",
+        "pujian yang menyiratkan celaan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Why does the speaker resist the editor’s preferred adjective?",
+        "options": [
+          "It suggests the committee disclosed too much.",
+          "It removes an insinuation that the omissions mattered.",
+          "It makes the criticism more overtly hostile."
+        ],
+        "key": "It removes an insinuation that the omissions mattered.",
+        "why": "Concise cenderung memuji keringkasan sedangkan economical with the details dapat mengisyaratkan penghilangan rincian penting."
+      },
+      {
+        "prompt": "The spokesperson was accused of being economical ___ the truth.",
+        "options": [
+          "with",
+          "by",
+          "at"
+        ],
+        "key": "with",
+        "why": "Economical with the truth adalah kolokasi yang menyiratkan penyampaian kebenaran secara tidak utuh."
+      },
+      {
+        "prompt": "Apa arti “economical with the details” dalam topik ini?",
+        "options": [
+          "sikap menahan diri",
+          "menahan sebagian rincian",
+          "mesin kasir"
+        ],
+        "key": "menahan sebagian rincian",
+        "why": "Dalam konteks pilihan kata dan kekuatan sindiran, “economical with the details” berarti menahan sebagian rincian."
+      },
+      {
+        "prompt": "What did the proprietor achieve by framing the review?",
+        "options": [
+          "He converted ridicule into a memorable selling point.",
+          "He demonstrated that the soup had been reformulated.",
+          "He secured a formal retraction from the critic."
+        ],
+        "key": "He converted ridicule into a memorable selling point.",
+        "why": "Menu dan kebiasaan pelanggan mengutip celaan memperlihatkan perubahan fungsi komentar menjadi promosi."
+      },
+      {
+        "prompt": "What does the critic’s final remark preserve?",
+        "options": [
+          "His original judgement of the soup alongside recognition of the publicity he generated",
+          "His belief that the proprietor had paid for favourable coverage",
+          "His decision to endorse the revised recipe"
+        ],
+        "key": "His original judgement of the soup alongside recognition of the publicity he generated",
+        "why": "Ia menyindir soal bayaran iklan tanpa mencabut penilaian terhadap sup yang tetap sama."
+      }
+    ],
+    "review": {
+      "prompt": "A report is praised as “mercifully brief” after a tedious presentation. What nuance does mercifully add?",
+      "options": [
+        "Its content is necessarily compassionate.",
+        "Its findings are exceptionally precise.",
+        "Its brevity comes as a relief."
+      ],
+      "key": "Its brevity comes as a relief.",
+      "why": "Mercifully mengungkapkan kelegaan penutur dan bisa menyiratkan kritik."
+    },
+    "finalCheck": {
+      "prompt": "Which revision removes the insinuation of intent while retaining the verifiable omission?",
+      "options": [
+        "The table excludes maintenance costs.",
+        "The authors concealed the true cost.",
+        "The authors conveniently forgot maintenance."
+      ],
+      "key": "The table excludes maintenance costs.",
+      "why": "Excludes menjelaskan isi tabel yang bisa diperiksa. Conveniently dan concealed membawa penilaian tambahan."
+    }
+  },
+  {
+    "title": "Suara tokoh di dalam suara narator",
+    "goal": "Mengenali pergeseran sudut pandang tanpa penanda kutipan eksplisit.",
+    "rule": "Free indirect discourse dan evidential stance",
+    "note": "Dalam wacana tidak langsung bebas, orang ketiga dan bentuk lampau dapat tetap berasal dari narator sementara pertanyaan, seruan, atau pilihan nilai terdengar seperti pikiran tokoh. Bandingkan ujaran dengan tindakan sesudahnya. Apparently bisa menandai jarak dari sumber, tetapi tidak otomatis berarti penutur menganggap klaim palsu.",
+    "example": "Mara closed the folder. Why on earth had she agreed to this?",
+    "exampleMeaning": "Mara menutup map. Mengapa pula ia tadi menyetujui hal ini?",
+    "wrong": "Mara wondered why had she agreed.",
+    "fixed": "Mara wondered why she had agreed.",
+    "tip": "Pertanyaan tak langsung sesudah wondered memakai urutan pernyataan. Dalam wacana tidak langsung bebas, pisahkan pertanyaannya dan kembalikan inversi untuk mempertahankan suara tokoh.",
+    "task": "Tulis adegan tiga atau empat kalimat dalam orang ketiga. Sisipkan pikiran tokoh tanpa “she thought” dan akhiri dengan tindakan yang meragukan ucapannya sendiri.",
+    "model": "Nina slipped the farewell card into her bag. Why should she miss a place that had kept her waiting years for a promotion? She smiled at the porter and stepped outside. At the corner she turned back to see whether her office light was still on.",
+    "text": "Apparently, the rehearsal was a triumph. I say apparently because the only account we have comes from the director, who also wrote the play and cast himself in the lead.",
+    "meaning": "Kabarnya latihan itu sukses besar. Saya katakan kabarnya karena satu-satunya keterangan berasal dari sutradara yang juga menulis dramanya dan memilih dirinya sebagai pemeran utama.",
+    "dictation": "The narrator stops well short of endorsing that assessment.",
+    "reading": "Clara returned the keys at noon. The house was hers no longer. Well, what use was a garden to a woman who had never learnt the names of flowers? The agent, brisk and cheerful, congratulated her on an excellent price. Clara thanked him, walked to the gate and, without thinking, bent down to pull a weed from between the paving stones. It came away cleanly, roots and all. She carried it with her all the way to the station.",
+    "translation": "Clara mengembalikan kunci pada tengah hari. Rumah itu bukan lagi miliknya. Lagi pula, apa gunanya kebun bagi perempuan yang tidak pernah mempelajari nama bunga? Agen yang cekatan dan ceria mengucapkan selamat atas harga jual yang bagus. Clara berterima kasih, berjalan ke pagar dan tanpa sadar membungkuk mencabut gulma di sela batu jalan. Gulma itu tercabut utuh beserta akarnya. Ia membawanya sampai ke stasiun.",
+    "id": "en-c2-4",
+    "vocab": [
+      [
+        "apparently",
+        "kabarnya"
+      ],
+      [
+        "triumph",
+        "sukses besar"
+      ],
+      [
+        "cast",
+        "memilih pemeran"
+      ],
+      [
+        "in the lead",
+        "sebagai pemeran utama"
+      ],
+      [
+        "stop short of",
+        "tidak sampai melakukan"
+      ],
+      [
+        "narrator",
+        "narator"
+      ],
+      [
+        "endorse",
+        "mendukung penilaian"
+      ],
+      [
+        "assessment",
+        "penilaian"
+      ],
+      [
+        "brisk",
+        "cekatan"
+      ],
+      [
+        "congratulate",
+        "mengucapkan selamat"
+      ],
+      [
+        "weed",
+        "gulma"
+      ],
+      [
+        "paving stone",
+        "batu pelapis jalan"
+      ],
+      [
+        "come away",
+        "terlepas"
+      ],
+      [
+        "roots and all",
+        "beserta seluruh akarnya"
+      ],
+      [
+        "detachment",
+        "sikap berjarak"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Why does the speaker repeat “apparently”?",
+        "options": [
+          "To distance the assessment from their own judgement by exposing its provenance",
+          "To imply direct knowledge of the performance",
+          "To confirm that several witnesses corroborated the assessment"
+        ],
+        "key": "To distance the assessment from their own judgement by exposing its provenance",
+        "why": "Pengulangan mengantar pengungkapan bahwa satu-satunya sumber juga sangat berkepentingan pada keberhasilan drama."
+      },
+      {
+        "prompt": "Clara wondered why she ___ the weed all the way to the station.",
+        "options": [
+          "did she carry",
+          "had carried",
+          "had she carried"
+        ],
+        "key": "had carried",
+        "why": "Setelah wondered why susun subjek dan predikat seperti pernyataan. Past perfect menandai peristiwa sebelumnya."
+      },
+      {
+        "prompt": "Apa arti “apparently” dalam topik ini?",
+        "options": [
+          "batu pelapis jalan",
+          "kabarnya",
+          "sikap berjarak"
+        ],
+        "key": "kabarnya",
+        "why": "Dalam konteks suara tokoh di dalam suara narator, “apparently” berarti kabarnya."
+      },
+      {
+        "prompt": "Whose perspective most plausibly colours the rhetorical question about gardening?",
+        "options": [
+          "Clara’s, as she attempts to make the loss seem inconsequential",
+          "The porter’s, as he comments on Clara’s departure",
+          "The agent’s, as he gives professional advice about resale value"
+        ],
+        "key": "Clara’s, as she attempts to make the loss seem inconsequential",
+        "why": "Pertanyaan evaluatif menyela narasi orang ketiga dan terasa seperti upaya Clara meyakinkan diri."
+      },
+      {
+        "prompt": "What does Clara’s treatment of the weed most strongly complicate?",
+        "options": [
+          "The agent’s estimate of the sale price",
+          "Her implied claim that the garden meant little to her",
+          "The legal status of the house after noon"
+        ],
+        "key": "Her implied claim that the garden meant little to her",
+        "why": "Gerakan refleks dan tindakannya membawa gulma mengganggu kesan tidak peduli tanpa memastikan alasan tunggal."
+      }
+    ],
+    "review": {
+      "prompt": "A narrator says “so we are assured” immediately after a claim. What is the safest inference?",
+      "options": [
+        "The narrator has independently verified the assertion.",
+        "The narrator has proved the assertion false.",
+        "The narrator attributes the assurance to others without necessarily adopting it."
+      ],
+      "key": "The narrator attributes the assurance to others without necessarily adopting it.",
+      "why": "Atribusi memberi jarak dari klaim tetapi tidak memastikan benar atau salah."
+    },
+    "finalCheck": {
+      "prompt": "Which line most clearly exemplifies free indirect discourse?",
+      "options": [
+        "He explained that he regretted his decision.",
+        "He said aloud, “I was a fool to trust them.”",
+        "He shut the door. What a fool he had been to trust them!"
+      ],
+      "key": "He shut the door. What a fool he had been to trust them!",
+      "why": "Seruan evaluatif berbaur dengan narasi orang ketiga tanpa tanda kutip atau pelapor pikiran."
+    }
+  },
+  {
+    "title": "Inversi dan arsitektur penekanan",
+    "goal": "Mengatur posisi informasi agar pembaca menangkap sebab, akibat, dan titik balik.",
+    "rule": "So … that, such … that dan only by",
+    "note": "Pindahkan so + kata sifat ke awal untuk menekankan derajat dan tempatkan be sebelum subjek. Such was diikuti frasa benda. Only by + bentuk -ing di awal memicu inversi klausa utama. Bedakan only yang menjadi bagian subjek, seperti Only the editor noticed, yang tidak memicu inversi.",
+    "example": "So slight was the alteration that even the author missed it.",
+    "exampleMeaning": "Begitu kecil perubahannya hingga pengarang pun tidak menyadarinya.",
+    "wrong": "Only by comparing the drafts we could see the change.",
+    "fixed": "Only by comparing the drafts could we see the change.",
+    "tip": "Only by membatasi cara dan memicu inversi could we. Jika subjeknya Only one reader, gunakan Only one reader noticed.",
+    "task": "Tuliskan ulasan terjemahan dengan dua jenis inversi. Jelaskan bagaimana setiap inversi mengarahkan pembaca pada teknik atau dampaknya.",
+    "model": "So graceful is the English version that the reader barely notices its unusual rhythm. Only by reading it aloud does one hear the hesitation running through each line. The first inversion foregrounds the apparent ease of the translation, while the second delays the discovery of its underlying tension.",
+    "text": "So persuasive was the opening argument that it took the panel some time to notice how little of the subsequent evidence actually bore on it.",
+    "meaning": "Begitu meyakinkannya argumen pembuka hingga panel baru menyadari belakangan betapa sedikit bukti selanjutnya yang benar-benar berkaitan dengannya.",
+    "dictation": "Such was the confusion that even the chair requested clarification.",
+    "reading": "The translator’s brief was to make a notoriously difficult poem accessible without sacrificing its strangeness. So unobtrusive are her departures from the original that a casual reader might mistake the result for a literal rendering. Only by setting the two versions side by side does one appreciate how radically she has rearranged the syntax. The achievement lies in making an unfamiliar voice audible without making it sound entirely at home.",
+    "translation": "Penerjemah ditugaskan membuat puisi yang terkenal sulit menjadi mudah dipahami tanpa mengorbankan keasingannya. Begitu halus penyimpangannya dari teks asli sehingga pembaca sepintas mungkin mengiranya terjemahan harfiah. Hanya dengan menyandingkan kedua versi orang dapat menyadari betapa mendasarnya perubahan sintaksis itu. Keberhasilannya terletak pada menghadirkan suara asing tanpa membuatnya terdengar sepenuhnya akrab.",
+    "id": "en-c2-5",
+    "vocab": [
+      [
+        "bear on",
+        "berkaitan dengan"
+      ],
+      [
+        "persuasive",
+        "meyakinkan"
+      ],
+      [
+        "subsequent",
+        "berikutnya"
+      ],
+      [
+        "clarification",
+        "penjelasan tambahan"
+      ],
+      [
+        "brief",
+        "arahan tugas"
+      ],
+      [
+        "notoriously",
+        "terkenal karena hal negatif"
+      ],
+      [
+        "unobtrusive",
+        "tidak mencolok"
+      ],
+      [
+        "departure from",
+        "penyimpangan dari"
+      ],
+      [
+        "literal rendering",
+        "terjemahan harfiah"
+      ],
+      [
+        "side by side",
+        "berdampingan"
+      ],
+      [
+        "rearrange",
+        "menata ulang"
+      ],
+      [
+        "syntax",
+        "susunan kalimat"
+      ],
+      [
+        "audible",
+        "dapat didengar"
+      ],
+      [
+        "strangeness",
+        "keasingan"
+      ],
+      [
+        "at home",
+        "terasa akrab"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What delayed the panel’s recognition of a weakness?",
+        "options": [
+          "The supporting evidence directly contradicted every initial claim.",
+          "The opening omitted any discernible argument.",
+          "The rhetorical force of the opening obscured the limited relevance of later evidence."
+        ],
+        "key": "The rhetorical force of the opening obscured the limited relevance of later evidence.",
+        "why": "So persuasive ... that menghubungkan daya bujuk pembukaan dengan keterlambatan melihat lemahnya relevansi bukti."
+      },
+      {
+        "prompt": "So intricate ___ that the panel requested a diagram.",
+        "options": [
+          "the arrangement was",
+          "was the arrangement",
+          "did the arrangement was"
+        ],
+        "key": "was the arrangement",
+        "why": "Fronting so dengan predikat be mengharuskan was mendahului subjek."
+      },
+      {
+        "prompt": "Apa arti “bear on” dalam topik ini?",
+        "options": [
+          "keasingan",
+          "menata ulang",
+          "berkaitan dengan"
+        ],
+        "key": "berkaitan dengan",
+        "why": "Dalam konteks inversi dan arsitektur penekanan, “bear on” berarti berkaitan dengan."
+      },
+      {
+        "prompt": "What is paradoxical about the translation’s apparent literalness?",
+        "options": [
+          "The translator preserves every word yet discards the poem’s meaning.",
+          "Extensive restructuring creates the impression of minimal intervention.",
+          "The original syntax proves inaccessible even to the translator."
+        ],
+        "key": "Extensive restructuring creates the impression of minimal intervention.",
+        "why": "Perubahan susunan yang mendasar justru membuat campur tangan penerjemah hampir tidak terlihat."
+      },
+      {
+        "prompt": "What does the final phrase “entirely at home” suggest the translator has resisted?",
+        "options": [
+          "Erasing the distinctive foreignness of the voice",
+          "Allowing the original to sound unfamiliar at all",
+          "Giving readers any access to the poem"
+        ],
+        "key": "Erasing the distinctive foreignness of the voice",
+        "why": "Penerjemah membuat suara itu bisa dipahami sambil mempertahankan sebagian rasa asingnya."
+      }
+    ],
+    "review": {
+      "prompt": "Such ___ the demand for seats that a second performance was arranged.",
+      "options": [
+        "had being",
+        "did",
+        "was"
+      ],
+      "key": "was",
+      "why": "Such was the demand merupakan inversi dengan be dan subjek tunggal."
+    },
+    "finalCheck": {
+      "prompt": "Which opening requires no subject–auxiliary inversion?",
+      "options": [
+        "Only the translator noticed the omission.",
+        "Only later the translator noticed the omission.",
+        "Only by chance the translator noticed the omission."
+      ],
+      "key": "Only the translator noticed the omission.",
+      "why": "Pada jawaban pertama only membatasi subjek. Dua lainnya membatasi keterangan awal dan memerlukan did the translator notice."
+    }
+  },
+  {
+    "title": "Fokus kontras dan koreksi kerangka",
+    "goal": "Memisahkan persoalan yang sudah disepakati dari pertanyaan yang masih terbuka.",
+    "rule": "Contrastive pseudo-clefts",
+    "note": "Pola What remains unclear is … memperlakukan satu masalah sebagai fokus pembahasan. Rangkai not how … but why … untuk membedakan prosedur dan pembenaran. Dalam klausa tanya yang menjadi pelengkap, gunakan urutan subjek lalu predikat. Pertahankan fokus yang setara pada kedua sisi.",
+    "example": "What we dispute is not the total but the choice of comparison group.",
+    "exampleMeaning": "Yang kami persoalkan bukan jumlahnya, melainkan pilihan kelompok pembanding.",
+    "wrong": "What remains unclear is why did they choose this year.",
+    "fixed": "What remains unclear is why they chose this year.",
+    "tip": "Why memperkenalkan klausa tak langsung. Jika perlu penekanan tambahan, gunakan why they did choose, bukan why did they choose.",
+    "task": "Susun tanggapan ketika biaya layanan baru dibandingkan dengan tarif promosi tahun lalu. Akui perhitungan yang benar dan usulkan pembanding yang lebih tepat.",
+    "model": "What I question is not how the increase was calculated but why a temporary promotional rate was treated as the normal price. It was the expiry of that discount that accounted for much of the difference. A comparison with the previous standard rate would be more informative.",
+    "text": "What the report fails to explain is not how the estimate was calculated but why anyone regarded that particular estimate as a sensible basis for comparison.",
+    "meaning": "Yang gagal dijelaskan laporan itu bukan cara menghitung perkiraan, melainkan alasan perkiraan itulah yang dianggap dasar perbandingan yang masuk akal.",
+    "dictation": "It was the choice of baseline that ultimately proved decisive.",
+    "reading": "The orchestra’s new home was criticised for being twice as expensive as the old one. What went unremarked was that the old rent had included a substantial subsidy. It was the withdrawal of that subsidy, rather than the move itself, that accounted for most of the increase. Staying put would have saved something, but considerably less than the headline suggested. The question the trustees faced was whether that modest saving justified another decade in a hall with no rehearsal space.",
+    "translation": "Gedung baru orkestra dikritik karena biayanya dua kali lipat gedung lama. Yang luput dibahas ialah bahwa sewa lama mencakup subsidi besar. Pencabutan subsidi itulah yang menyebabkan sebagian besar kenaikan, bukan kepindahan itu sendiri. Bertahan di gedung lama memang akan menghemat biaya, tetapi jauh lebih sedikit daripada kesan dari judul berita. Pengurus harus memutuskan apakah penghematan kecil itu sepadan dengan sepuluh tahun lagi di gedung tanpa ruang latihan.",
+    "id": "en-c2-6",
+    "vocab": [
+      [
+        "baseline",
+        "tolok ukur awal"
+      ],
+      [
+        "estimate",
+        "perkiraan"
+      ],
+      [
+        "decisive",
+        "menentukan"
+      ],
+      [
+        "sensible",
+        "masuk akal"
+      ],
+      [
+        "go unremarked",
+        "luput dibahas"
+      ],
+      [
+        "subsidy",
+        "subsidi"
+      ],
+      [
+        "withdrawal",
+        "pencabutan"
+      ],
+      [
+        "account for",
+        "menjelaskan penyebab"
+      ],
+      [
+        "stay put",
+        "tetap di tempat"
+      ],
+      [
+        "modest",
+        "tidak besar"
+      ],
+      [
+        "justify",
+        "membenarkan"
+      ],
+      [
+        "trustee",
+        "pengurus"
+      ],
+      [
+        "rehearsal space",
+        "ruang latihan"
+      ],
+      [
+        "comparison",
+        "perbandingan"
+      ],
+      [
+        "substantial",
+        "besar atau berarti"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which aspect of the estimate remains open to challenge?",
+        "options": [
+          "Its suitability as a benchmark",
+          "The arithmetic used to derive it",
+          "Whether any calculation was performed"
+        ],
+        "key": "Its suitability as a benchmark",
+        "why": "Not how ... but why membedakan cara menghitung dan alasan memilih angka sebagai patokan."
+      },
+      {
+        "prompt": "What remains unexplained is why ___ as the reference year.",
+        "options": [
+          "the panel chose 2019",
+          "chose the panel 2019",
+          "did the panel choose 2019"
+        ],
+        "key": "the panel chose 2019",
+        "why": "Why memperkenalkan klausa pelengkap dan tidak memakai inversi pertanyaan langsung."
+      },
+      {
+        "prompt": "Apa arti “baseline” dalam topik ini?",
+        "options": [
+          "tolok ukur awal",
+          "masuk akal",
+          "pengurus"
+        ],
+        "key": "tolok ukur awal",
+        "why": "Dalam konteks fokus kontras dan koreksi kerangka, “baseline” berarti tolok ukur awal."
+      },
+      {
+        "prompt": "What makes the original rent a misleading counterfactual for staying put?",
+        "options": [
+          "It assumes the orchestra had already moved twice.",
+          "It incorporates support that would no longer have been available.",
+          "It includes the full cost of the new rehearsal facilities."
+        ],
+        "key": "It incorporates support that would no longer have been available.",
+        "why": "Subsidi lama sudah dicabut sehingga biaya lama tidak sama dengan biaya yang akan dibayar jika bertahan."
+      },
+      {
+        "prompt": "What comparison was most relevant to the trustees’ actual decision?",
+        "options": [
+          "The nominal rent before the subsidy against the number of musicians",
+          "The incremental cost of moving against the value of gaining rehearsal space",
+          "The former subsidy against the orchestra’s entire annual revenue"
+        ],
+        "key": "The incremental cost of moving against the value of gaining rehearsal space",
+        "why": "Selisih biaya yang benar-benar dapat dihindari perlu dibandingkan dengan manfaat ruang latihan."
+      }
+    ],
+    "review": {
+      "prompt": "What I cannot establish is how ___ at that figure.",
+      "options": [
+        "did the researchers arrive",
+        "arrived the researchers",
+        "the researchers arrived"
+      ],
+      "key": "the researchers arrived",
+      "why": "Pertanyaan yang menjadi pelengkap setelah is memakai urutan pernyataan."
+    },
+    "finalCheck": {
+      "prompt": "Which sentence corrects the cause while accepting the observed rise?",
+      "options": [
+        "The rise was too small to require an explanation.",
+        "It was the loss of the subsidy, not the relocation, that drove most of the increase.",
+        "It was unclear whether any increase occurred."
+      ],
+      "key": "It was the loss of the subsidy, not the relocation, that drove most of the increase.",
+      "why": "Pola it was ... that mengoreksi sebab secara terfokus tanpa menyangkal kenaikan."
+    }
+  },
+  {
+    "title": "Sejarah alternatif dan batas spekulasi",
+    "goal": "Mengurutkan kemungkinan tanpa menyamakan dugaan dengan kesimpulan pasti.",
+    "rule": "Modal perfect dan inverted counterfactuals",
+    "note": "Might well have menyatakan kemungkinan yang masuk akal. Would have membuat klaim lebih kuat tentang hasil alternatif. Had + subjek + bentuk ketiga menggantikan if dalam kondisi lampau. But for + frasa benda menempatkan satu faktor sebagai penentu. Periksa apakah bukti benar-benar mendukung kuatnya modal yang dipilih.",
+    "example": "Had she seen the proofs, she might well have objected.",
+    "exampleMeaning": "Seandainya ia melihat cetak coba, sangat mungkin ia akan keberatan.",
+    "wrong": "But for the note, we would never had known.",
+    "fixed": "But for the note, we would never have known.",
+    "tip": "Modal would memerlukan have lalu bentuk ketiga. Had hanya digunakan dalam klausa kondisi seperti had we not found the note.",
+    "task": "Tulis catatan editor untuk draf dengan tulisan “possibly replace”. Nyatakan keputusan penerbitanmu dan bedakan kemungkinan revisi dari pilihan pengganti yang belum terbukti.",
+    "model": "Had the author reviewed the draft again, she might well have replaced this paragraph. Nothing in the surviving papers establishes what she would have substituted. We have therefore retained the text and reproduced the instruction, allowing readers to distinguish the possibility of revision from an authorised replacement.",
+    "text": "The author might well have revised the ending had she lived to see the proofs. That she would have preferred the ending we supplied is another claim altogether.",
+    "meaning": "Sangat mungkin penulis akan merevisi akhir cerita seandainya ia masih hidup saat cetak coba tersedia. Bahwa ia akan lebih menyukai akhir yang kami buat adalah klaim lain sama sekali.",
+    "dictation": "But for a chance discovery, the earlier draft would have remained unknown.",
+    "reading": "A pencilled instruction in the margin reads, perhaps omit. Had the word perhaps been absent, the editor’s decision to remove the passage would have been easier to defend. As it stands, the note records a possibility rather than a decision. Retaining the passage without comment would be equally misleading, since it would conceal the author’s hesitation. The new edition prints the passage in full and reproduces the marginal note alongside it.",
+    "translation": "Catatan pensil di margin berbunyi mungkin dihilangkan. Seandainya kata mungkin tidak ada, keputusan editor menghapus bagian itu lebih mudah dibela. Dalam bentuknya sekarang, catatan itu menyatakan kemungkinan, bukan keputusan. Mempertahankan bagian itu tanpa komentar juga menyesatkan karena menyembunyikan keraguan penulis. Edisi baru mencetak bagian itu utuh dan menampilkan catatan pinggir di sampingnya.",
+    "id": "en-c2-7",
+    "vocab": [
+      [
+        "might well",
+        "sangat mungkin"
+      ],
+      [
+        "proofs",
+        "cetak coba"
+      ],
+      [
+        "altogether",
+        "sama sekali"
+      ],
+      [
+        "but for",
+        "seandainya bukan karena"
+      ],
+      [
+        "margin",
+        "tepi halaman"
+      ],
+      [
+        "omit",
+        "menghilangkan"
+      ],
+      [
+        "as it stands",
+        "dalam bentuknya sekarang"
+      ],
+      [
+        "defend",
+        "membela"
+      ],
+      [
+        "retain",
+        "mempertahankan"
+      ],
+      [
+        "conceal",
+        "menyembunyikan"
+      ],
+      [
+        "hesitation",
+        "keraguan"
+      ],
+      [
+        "reproduce",
+        "memuat kembali"
+      ],
+      [
+        "alongside",
+        "di samping"
+      ],
+      [
+        "annotation",
+        "catatan penjelas"
+      ],
+      [
+        "conjecture",
+        "dugaan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which inference does the speaker explicitly resist?",
+        "options": [
+          "A willingness to revise implies approval of the editors’ particular revision.",
+          "The author might have changed her text.",
+          "The author did not live to inspect the proofs."
+        ],
+        "key": "A willingness to revise implies approval of the editors’ particular revision.",
+        "why": "Kemungkinan mengubah akhir cerita tidak memberi kepastian tentang bentuk perubahan yang diinginkan."
+      },
+      {
+        "prompt": "But for the correspondence, the discrepancy ___ unnoticed.",
+        "options": [
+          "would had gone",
+          "would have gone",
+          "had went"
+        ],
+        "key": "would have gone",
+        "why": "Setelah but for dan kondisi lampau gunakan would have serta bentuk ketiga gone."
+      },
+      {
+        "prompt": "Apa arti “might well” dalam topik ini?",
+        "options": [
+          "memuat kembali",
+          "tepi halaman",
+          "sangat mungkin"
+        ],
+        "key": "sangat mungkin",
+        "why": "Dalam konteks sejarah alternatif dan batas spekulasi, “might well” berarti sangat mungkin."
+      },
+      {
+        "prompt": "How does “perhaps” alter the status of the marginal instruction?",
+        "options": [
+          "It authorises all subsequent revisions.",
+          "It marks deletion as a possibility under consideration.",
+          "It confirms that the passage had already been deleted."
+        ],
+        "key": "It marks deletion as a possibility under consideration.",
+        "why": "Perhaps memperlemah daya perintah omit menjadi pertimbangan yang belum diputuskan."
+      },
+      {
+        "prompt": "Why reproduce both passage and note?",
+        "options": [
+          "To give the note precedence over the passage",
+          "To preserve the distinction between surviving text and unresolved intention",
+          "To prove the author preferred the final printed wording"
+        ],
+        "key": "To preserve the distinction between surviving text and unresolved intention",
+        "why": "Dua unsur ditampilkan agar pembaca bisa membedakan isi aktual dari keraguan penulis."
+      }
+    ],
+    "review": {
+      "prompt": "Had the letter survived, the dispute might have been settled. What remains uncertain?",
+      "options": [
+        "Whether might expresses a possible outcome",
+        "Whether the letter would actually have resolved the dispute",
+        "Whether the sentence concerns an unreal past condition"
+      ],
+      "key": "Whether the letter would actually have resolved the dispute",
+      "why": "Might have menyatakan kemungkinan hasil, bukan jaminan."
+    },
+    "finalCheck": {
+      "prompt": "Which conveys a plausible but unconfirmed past objection?",
+      "options": [
+        "She was bound to have approved.",
+        "She might well have objected.",
+        "She cannot have objected."
+      ],
+      "key": "She might well have objected.",
+      "why": "Might well have menunjukkan kemungkinan masuk akal tanpa memastikan kejadiannya."
+    }
+  },
+  {
+    "title": "Cakupan negasi dan derajat persetujuan",
+    "goal": "Membedakan penolakan universal, ketiadaan bukti, dan persetujuan terbatas.",
+    "rule": "Quantifier scope dan litotes",
+    "note": "Not all menyisakan kemungkinan ada anggota yang memenuhi syarat. None menolak seluruh anggota. No evidence that all tidak menentukan jumlah anggota yang memenuhi syarat. Litotes seperti not without merit mengakui nilai dengan meniadakan kebalikannya, tetapi tidak menjamin dukungan penuh.",
+    "example": "Not everyone who questioned the plan voted against it.",
+    "exampleMeaning": "Tidak semua penanya rencana itu memberikan suara menentang.",
+    "wrong": "No evidence that everyone agreed means nobody agreed.",
+    "fixed": "A lack of evidence of unanimous agreement does not establish unanimous opposition.",
+    "tip": "Ketiadaan bukti untuk pernyataan universal tidak membuktikan kebalikan universal. Nyatakan bagian yang sudah diketahui dan bagian yang belum bisa dinilai.",
+    "task": "Tulis ralat untuk judul “All branches failed”. Enam cabang menyertakan bukti kepatuhan dan empat berkas tidak lengkap. Jangan menduga status empat cabang itu.",
+    "model": "Six branches supplied records demonstrating compliance. The remaining four supplied incomplete records, leaving their status undetermined. The review therefore establishes neither universal failure nor universal compliance. Our earlier headline incorrectly treated an absence of documentation as proof of failure.",
+    "text": "I wouldn't say the proposal was entirely without merit. That is, admittedly, a rather long way from saying that I'd be prepared to fund it.",
+    "meaning": "Saya tidak akan mengatakan usulan itu sama sekali tak bernilai. Memang, itu masih jauh dari pernyataan bahwa saya bersedia mendanainya.",
+    "dictation": "Not all those who abstained were opposed to the motion.",
+    "reading": "The panel found no evidence that every branch had complied with the guidance. Within hours, a headline announced that no branch had complied. The chair’s correction was itself misquoted as a declaration that all branches had complied. In fact, records from four branches were incomplete. The remaining six had documented compliance. What looked like a dispute over the findings was largely a dispute over the reach of a single negative.",
+    "translation": "Panel tidak menemukan bukti bahwa semua cabang mematuhi pedoman. Beberapa jam kemudian muncul judul berita bahwa tidak ada cabang yang patuh. Koreksi ketua pun salah dikutip sebagai pernyataan bahwa semua cabang patuh. Sebenarnya catatan empat cabang tidak lengkap. Enam sisanya mendokumentasikan kepatuhan. Perselisihan mengenai temuan itu sebagian besar bersumber dari cakupan satu bentuk negasi.",
+    "id": "en-c2-8",
+    "vocab": [
+      [
+        "not entirely without merit",
+        "masih memiliki sedikit nilai"
+      ],
+      [
+        "admittedly",
+        "harus diakui"
+      ],
+      [
+        "fund",
+        "mendanai"
+      ],
+      [
+        "abstain",
+        "tidak memberikan suara"
+      ],
+      [
+        "motion",
+        "usulan resmi"
+      ],
+      [
+        "comply with",
+        "mematuhi"
+      ],
+      [
+        "guidance",
+        "pedoman"
+      ],
+      [
+        "correction",
+        "ralat"
+      ],
+      [
+        "misquote",
+        "salah mengutip"
+      ],
+      [
+        "declaration",
+        "pernyataan"
+      ],
+      [
+        "incomplete",
+        "tidak lengkap"
+      ],
+      [
+        "document",
+        "mendokumentasikan"
+      ],
+      [
+        "compliance",
+        "kepatuhan"
+      ],
+      [
+        "negation",
+        "negasi"
+      ],
+      [
+        "scope",
+        "cakupan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "How far is the speaker prepared to go?",
+        "options": [
+          "To reject the possibility that it has any value",
+          "To fund the proposal once its defects are removed",
+          "To acknowledge some merit without promising financial support"
+        ],
+        "key": "To acknowledge some merit without promising financial support",
+        "why": "Not entirely without merit memberi pengakuan terbatas. Pernyataan berikutnya menolak penyamaan itu dengan kesediaan mendanai."
+      },
+      {
+        "prompt": "“Not all abstainers opposed the motion” entails which proposition?",
+        "options": [
+          "At least one abstainer voted in favour.",
+          "At least one abstainer did not oppose it.",
+          "No abstainer had reservations."
+        ],
+        "key": "At least one abstainer did not oppose it.",
+        "why": "Tidak menentang tidak identik dengan memberi suara mendukung. Not all menjamin setidaknya satu pengecualian."
+      },
+      {
+        "prompt": "Apa arti “not entirely without merit” dalam topik ini?",
+        "options": [
+          "masih memiliki sedikit nilai",
+          "usulan resmi",
+          "kepatuhan"
+        ],
+        "key": "masih memiliki sedikit nilai",
+        "why": "Dalam konteks cakupan negasi dan derajat persetujuan, “not entirely without merit” berarti masih memiliki sedikit nilai."
+      },
+      {
+        "prompt": "Which headline is supported by the six complete files?",
+        "options": [
+          "All branches cleared after correction",
+          "Four branches found to be in breach",
+          "Compliance documented at six branches, status unresolved at four"
+        ],
+        "key": "Compliance documented at six branches, status unresolved at four",
+        "why": "Berkas yang tidak lengkap tidak membuktikan pelanggaran atau kepatuhan empat cabang lainnya."
+      },
+      {
+        "prompt": "What logical move did the first headline make?",
+        "options": [
+          "It turned missing proof of universal compliance into a claim of universal failure.",
+          "It correctly treated uncertainty as a separate category.",
+          "It mistook evidence of universal failure for evidence of partial success."
+        ],
+        "key": "It turned missing proof of universal compliance into a claim of universal failure.",
+        "why": "Tidak ada bukti bahwa semuanya patuh berbeda dari bukti bahwa tidak ada yang patuh."
+      }
+    ],
+    "review": {
+      "prompt": "Which reformulation avoids confusing lack of proof with proof of absence?",
+      "options": [
+        "We could not verify that all payments had arrived.",
+        "We established that every payment was missing.",
+        "We verified that no payments had arrived."
+      ],
+      "key": "We could not verify that all payments had arrived.",
+      "why": "Tidak dapat memverifikasi semua pembayaran tidak menentukan berapa yang belum tiba."
+    },
+    "finalCheck": {
+      "prompt": "Which statement is consistent with “There is no evidence that every file was checked”?",
+      "options": [
+        "There is conclusive evidence that every file was checked.",
+        "It is proven that no file was checked.",
+        "Some files may have been checked."
+      ],
+      "key": "Some files may have been checked.",
+      "why": "Ketiadaan bukti pemeriksaan menyeluruh tidak menutup kemungkinan sebagian berkas diperiksa."
+    }
+  },
+  {
+    "title": "Kesaksian yang dipilih sendiri",
+    "goal": "Mengkritik inferensi dari pengalaman terpilih tanpa menghapus nilai kesaksian.",
+    "rule": "Hardly, let alone dan evidential limits",
+    "note": "Can hardly menunjukkan bahwa suatu kesimpulan sukar dipertahankan. Let alone memperkenalkan klaim kedua yang lebih sulit didukung. Gunakan frasa paralel sesudahnya. Dalam sampel sukarela, tanyakan siapa yang tidak punya alasan atau kesempatan untuk ikut serta.",
+    "example": "The essays can hardly establish frequency, let alone causation.",
+    "exampleMeaning": "Esai-esai itu nyaris tak dapat membuktikan frekuensi, apalagi sebab akibat.",
+    "wrong": "Hardly we can infer a pattern from two letters.",
+    "fixed": "Hardly can we infer a pattern from two letters.",
+    "tip": "Jika hardly berada di awal dan membatasi seluruh predikat, balik modal dan subjek. Pilihan lebih netral adalah We can hardly infer a pattern.",
+    "task": "Sebuah pameran meminta kisah pengunjung yang hidupnya berubah. Tulis catatan metodologis yang mengakui manfaat kisah tersebut tetapi membatasi kesimpulan statistik.",
+    "model": "The accounts illuminate how particular visitors understood the exhibition. They can hardly establish how often such experiences occurred, let alone whether the exhibition alone brought them about. A survey of visitors selected independently of their reaction would address a different and equally valuable question.",
+    "text": "We can hardly invoke the survey as evidence of widespread enthusiasm when the invitation itself described the exercise as a gathering of supporters.",
+    "meaning": "Kita sulit menjadikan survei itu bukti antusiasme luas ketika undangannya sendiri menyebut kegiatan itu pertemuan para pendukung.",
+    "dictation": "The recruitment process may have skewed the sample from the outset.",
+    "reading": "A publisher offered a prize for the most persuasive account of how a particular novel had transformed a reader’s life. The entries were moving, and the winning essay exceptional. The publisher subsequently cited the competition as proof that the novel routinely transformed its readers. Someone whose life had remained stubbornly unchanged, however, would have had to display considerable ingenuity merely to enter. The competition was admirably designed to elicit testimony and singularly ill suited to estimating prevalence.",
+    "translation": "Penerbit menawarkan hadiah bagi kisah paling meyakinkan tentang sebuah novel yang mengubah hidup pembaca. Karya peserta mengharukan dan esai pemenang luar biasa. Penerbit kemudian menjadikan lomba itu bukti bahwa novel tersebut lazim mengubah kehidupan pembaca. Namun, pembaca yang hidupnya sama sekali tidak berubah perlu sangat kreatif hanya untuk bisa ikut. Lomba itu sangat baik untuk menghimpun kesaksian tetapi sangat tidak cocok untuk menaksir seberapa umum pengalaman tersebut.",
+    "id": "en-c2-9",
+    "vocab": [
+      [
+        "invoke",
+        "menggunakan sebagai dasar"
+      ],
+      [
+        "widespread",
+        "meluas"
+      ],
+      [
+        "enthusiasm",
+        "antusiasme"
+      ],
+      [
+        "skew",
+        "membuat tidak seimbang"
+      ],
+      [
+        "from the outset",
+        "sejak awal"
+      ],
+      [
+        "account",
+        "kisah"
+      ],
+      [
+        "moving",
+        "mengharukan"
+      ],
+      [
+        "exceptional",
+        "luar biasa"
+      ],
+      [
+        "stubbornly",
+        "tetap bertahan"
+      ],
+      [
+        "ingenuity",
+        "kecerdikan"
+      ],
+      [
+        "elicit",
+        "memancing"
+      ],
+      [
+        "testimony",
+        "kesaksian"
+      ],
+      [
+        "ill suited",
+        "tidak cocok"
+      ],
+      [
+        "prevalence",
+        "tingkat kelaziman"
+      ],
+      [
+        "recruitment",
+        "perekrutan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What limitation is built into the invitation itself?",
+        "options": [
+          "It frames participation as an activity for supporters.",
+          "It conceals the topic of the gathering.",
+          "It requires every participant to express opposition."
+        ],
+        "key": "It frames participation as an activity for supporters.",
+        "why": "Penyebutan gathering of supporters sudah berpotensi menyeleksi responden sebelum survei berlangsung."
+      },
+      {
+        "prompt": "The accounts can hardly establish frequency, ___ prove causation.",
+        "options": [
+          "in spite of",
+          "let alone",
+          "no sooner"
+        ],
+        "key": "let alone",
+        "why": "Let alone memperkenalkan klaim yang lebih sulit lagi didukung, dengan dua verba sejajar."
+      },
+      {
+        "prompt": "Apa arti “invoke” dalam topik ini?",
+        "options": [
+          "menggunakan sebagai dasar",
+          "meluas",
+          "antusiasme"
+        ],
+        "key": "menggunakan sebagai dasar",
+        "why": "Dalam konteks kesaksian yang dipilih sendiri, “invoke” berarti menggunakan sebagai dasar."
+      },
+      {
+        "prompt": "What does the reference to “considerable ingenuity” imply?",
+        "options": [
+          "An unchanged reader would struggle to satisfy the competition’s premise.",
+          "A neutral reader would be certain to win.",
+          "The contest was designed primarily to assess literary ingenuity."
+        ],
+        "key": "An unchanged reader would struggle to satisfy the competition’s premise.",
+        "why": "Syarat menulis pengalaman perubahan hidup membuat pembaca tanpa perubahan sulit ikut secara jujur."
+      },
+      {
+        "prompt": "Which use of the entries does the passage defend?",
+        "options": [
+          "Exploring how individual readers understand a transformative experience",
+          "Estimating the percentage of readers whose lives changed",
+          "Isolating the novel as the sole cause of each outcome"
+        ],
+        "key": "Exploring how individual readers understand a transformative experience",
+        "why": "Lomba cocok untuk memunculkan kesaksian namun tidak untuk menghitung frekuensi di populasi."
+      }
+    ],
+    "review": {
+      "prompt": "Which claim exceeds what unsolicited testimonials can normally establish alone?",
+      "options": [
+        "At least some customers reported a benefit.",
+        "The testimonials use similar descriptive language.",
+        "Most customers experienced the same benefit."
+      ],
+      "key": "Most customers experienced the same benefit.",
+      "why": "Tanpa sampel yang mewakili, kesaksian sukarela tidak dapat menetapkan pendapat mayoritas."
+    },
+    "finalCheck": {
+      "prompt": "Which follow-up addresses selection at recruitment most directly?",
+      "options": [
+        "Publish only the most representative sounding entries.",
+        "Invite a sample irrespective of whether readers experienced any change.",
+        "Require winning entrants to expand their essays."
+      ],
+      "key": "Invite a sample irrespective of whether readers experienced any change.",
+      "why": "Pemilihan yang tidak bergantung pada pengalaman perubahan memperbaiki masalah di tahap awal."
+    }
+  },
+  {
+    "title": "Menguji klaim yang sama-sama benar",
+    "goal": "Merekonsiliasi jumlah, proporsi, dan standar yang tidak teramati.",
+    "rule": "Absolute counts dan proportional change",
+    "note": "Bedakan a rise in the number accepted dari a rise in the proportion accepted. Gunakan by untuk besarnya perubahan dan to untuk nilai akhir. Periksa penyebut sebelum menilai arah perubahan. Kata stricter mengacu pada standar seleksi dan tidak bisa dibuktikan hanya dengan tingkat penerimaan.",
+    "example": "The number doubled even as the proportion declined.",
+    "exampleMeaning": "Jumlahnya menjadi dua kali lipat sekalipun proporsinya menurun.",
+    "wrong": "The rate fell by half, from 20% to 15%.",
+    "fixed": "The rate fell by a quarter, from 20% to 15%.",
+    "tip": "Penurunan lima poin dari dasar dua puluh adalah penurunan relatif 25 persen. Jika turun setengah, tingkat akhirnya 10 persen.",
+    "task": "Sebuah program menerima 40 dari 200 pelamar lalu 60 dari 400. Buat ringkasan untuk editor. Nyatakan perubahan absolut, relatif, dan apa yang belum diketahui tentang standar.",
+    "model": "The programme admitted twenty more applicants, an increase of fifty per cent. Yet the proportion admitted fell from twenty to fifteen per cent, a decline of five percentage points. The figures do not reveal whether the selection criteria changed or whether the later applicant pool differed in composition.",
+    "text": "The proportion of successful applications fell, even though more projects were funded. The apparent paradox disappears once you realise that the pool of applicants had trebled.",
+    "meaning": "Proporsi permohonan yang berhasil turun meski lebih banyak proyek didanai. Paradoks semu itu hilang ketika diketahui jumlah pemohon menjadi tiga kali lipat.",
+    "dictation": "The denominator changed far more sharply than the numerator.",
+    "reading": "Last year a journal accepted sixty of the three hundred manuscripts it received. This year it accepted ninety out of nine hundred. The editor celebrated a fifty per cent increase in the number of articles accepted. A disappointed contributor pointed out that the acceptance rate had halved. Both statements are correct. Neither establishes that the journal raised its standards, since the range and quality of submissions may also have changed.",
+    "translation": "Tahun lalu jurnal menerima 60 dari 300 naskah untuk diterbitkan. Tahun ini 90 dari 900. Editor merayakan kenaikan 50 persen dalam jumlah artikel yang diterima. Kontributor yang kecewa menunjukkan tingkat penerimaan turun separuh. Keduanya benar. Tidak satu pun membuktikan standar jurnal meningkat karena ragam dan mutu kiriman juga mungkin berubah.",
+    "id": "en-c2-10",
+    "vocab": [
+      [
+        "treble",
+        "menjadi tiga kali lipat"
+      ],
+      [
+        "proportion",
+        "proporsi"
+      ],
+      [
+        "applicant pool",
+        "kumpulan pemohon"
+      ],
+      [
+        "paradox",
+        "paradoks"
+      ],
+      [
+        "denominator",
+        "penyebut"
+      ],
+      [
+        "numerator",
+        "pembilang"
+      ],
+      [
+        "manuscript",
+        "naskah"
+      ],
+      [
+        "acceptance rate",
+        "tingkat penerimaan"
+      ],
+      [
+        "contributor",
+        "penyumbang tulisan"
+      ],
+      [
+        "halve",
+        "turun separuh"
+      ],
+      [
+        "standard",
+        "standar"
+      ],
+      [
+        "submission",
+        "naskah yang diajukan"
+      ],
+      [
+        "range",
+        "keragaman"
+      ],
+      [
+        "sharply",
+        "secara tajam"
+      ],
+      [
+        "disappointed",
+        "kecewa"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "How can more projects be funded while the success rate falls?",
+        "options": [
+          "Every previously successful applicant must have reapplied.",
+          "The number of applications grew faster than the number funded.",
+          "Funding per successful application must have tripled."
+        ],
+        "key": "The number of applications grew faster than the number funded.",
+        "why": "Penyebut naik tiga kali lipat. Pembilang dapat naik dengan laju lebih kecil sehingga proporsi turun."
+      },
+      {
+        "prompt": "A rate fell from 20% to 10%. It fell ___ ten percentage points.",
+        "options": [
+          "to",
+          "by",
+          "at"
+        ],
+        "key": "by",
+        "why": "By menyatakan besar perubahan, sedangkan to menyatakan nilai akhir."
+      },
+      {
+        "prompt": "Apa arti “treble” dalam topik ini?",
+        "options": [
+          "menjadi tiga kali lipat",
+          "kumpulan pemohon",
+          "pembilang"
+        ],
+        "key": "menjadi tiga kali lipat",
+        "why": "Dalam konteks menguji klaim yang sama-sama benar, “treble” berarti menjadi tiga kali lipat."
+      },
+      {
+        "prompt": "What were the journal’s acceptance rates in chronological order?",
+        "options": [
+          "30% and 10%",
+          "20% and 10%",
+          "20% and 15%"
+        ],
+        "key": "20% and 10%",
+        "why": "60 dibagi 300 adalah 20 persen. 90 dibagi 900 adalah 10 persen."
+      },
+      {
+        "prompt": "What would be needed to test whether editorial standards became stricter?",
+        "options": [
+          "A restatement of the raw acceptance totals",
+          "The number of disappointed applicants alone",
+          "Comparable evidence about manuscript quality and the criteria applied"
+        ],
+        "key": "Comparable evidence about manuscript quality and the criteria applied",
+        "why": "Perbedaan tingkat penerimaan belum memisahkan mutu kiriman dari ketatnya seleksi."
+      }
+    ],
+    "review": {
+      "prompt": "Applications treble while awards double. How does the success rate change?",
+      "options": [
+        "It doubles.",
+        "It becomes two thirds of its previous value.",
+        "It falls to one third of its previous value."
+      ],
+      "key": "It becomes two thirds of its previous value.",
+      "why": "Pembilang dikali dua dan penyebut dikali tiga sehingga rasio baru menjadi dua pertiga rasio lama."
+    },
+    "finalCheck": {
+      "prompt": "Awards rose from 40 to 60 while applications rose from 200 to 400. What happened to the success rate?",
+      "options": [
+        "It rose by half relative to its starting level.",
+        "It fell by a quarter relative to its starting level.",
+        "It fell by five per cent relative to its starting level."
+      ],
+      "key": "It fell by a quarter relative to its starting level.",
+      "why": "Dari 20 ke 15 persen berarti turun lima poin persentase atau seperempat dari 20 persen awal."
+    }
+  },
+  {
+    "title": "Arah sebab akibat dalam argumen",
+    "goal": "Membedakan kausalitas terbalik, faktor bersama, dan hubungan timbal balik.",
+    "rule": "Causal attribution dan reciprocal effects",
+    "note": "Brought about menandai penyebab. Coincided with hanya menyebut waktu. May have reinforced one another membuka kemungkinan dua arah. Untuk menguji klaim, nyatakan pembanding yang memisahkan faktor dan jelaskan satu batas yang masih tersisa. Otherwise comparable menuntut penjelasan mengenai hal yang dibuat sebanding.",
+    "example": "Demand may have prompted the investment rather than resulted from it.",
+    "exampleMeaning": "Permintaan mungkin memicu investasi alih-alih muncul sebagai akibatnya.",
+    "wrong": "The two effects are difficult to distinguish them.",
+    "fixed": "The two effects are difficult to distinguish.",
+    "tip": "Dalam pola subjek + be difficult to + verba, subjek sudah dipahami sebagai objek distinguish. Hindari mengulangnya sebagai them.",
+    "task": "Ajukan dua penjelasan berlawanan untuk hubungan antara toko yang buka malam dan jumlah pejalan kaki. Usulkan satu pengujian dan satu keterbatasannya.",
+    "model": "Longer opening hours might attract pedestrians, or shops might extend their hours in response to existing demand. Comparing similar streets before and after a staggered change could help. Differences in evening events would still need to be taken into account.",
+    "text": "The restoration coincided with a surge in visitors. Whether it brought them there, or whether the newly opened railway did, is rather harder to establish.",
+    "meaning": "Pemugaran itu bertepatan dengan lonjakan pengunjung. Yang lebih sulit dipastikan ialah apakah pemugaran atau jalur kereta baru yang mendatangkan mereka.",
+    "dictation": "The available evidence cannot disentangle the two effects.",
+    "reading": "A town introduced a late bus on the same weekend that a cinema reopened. Evening bus use rose sharply. The bus company argued that the new service had revitalised the town centre, while the cinema claimed credit for filling the buses. Each account treats as a cause what the other treats as a consequence. It is conceivable that the two developments reinforced one another. Comparing evenings when the cinema was closed with otherwise similar evenings would at least begin to test that possibility.",
+    "translation": "Sebuah kota membuka layanan bus malam pada akhir pekan yang sama dengan pembukaan kembali bioskop. Penggunaan bus malam melonjak. Perusahaan bus menganggap layanan baru menghidupkan pusat kota, sementara bioskop mengklaim mendatangkan penumpang bus. Hal yang dianggap sebab dalam satu penjelasan dianggap akibat dalam penjelasan lain. Keduanya mungkin saling memperkuat. Membandingkan malam saat bioskop tutup dengan malam lain yang serupa dapat menjadi langkah awal menguji kemungkinan itu.",
+    "id": "en-c2-11",
+    "vocab": [
+      [
+        "disentangle",
+        "memisahkan pengaruh yang bertaut"
+      ],
+      [
+        "restoration",
+        "pemugaran"
+      ],
+      [
+        "coincide with",
+        "bertepatan dengan"
+      ],
+      [
+        "surge",
+        "lonjakan"
+      ],
+      [
+        "revitalise",
+        "menghidupkan kembali"
+      ],
+      [
+        "claim credit",
+        "mengklaim berjasa"
+      ],
+      [
+        "consequence",
+        "akibat"
+      ],
+      [
+        "conceivable",
+        "dapat dibayangkan"
+      ],
+      [
+        "reinforce",
+        "memperkuat"
+      ],
+      [
+        "one another",
+        "satu sama lain"
+      ],
+      [
+        "otherwise similar",
+        "serupa dalam hal lain"
+      ],
+      [
+        "causation",
+        "hubungan sebab akibat"
+      ],
+      [
+        "reverse",
+        "berlawanan arah"
+      ],
+      [
+        "explanation",
+        "penjelasan"
+      ],
+      [
+        "at least",
+        "setidaknya"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What does the speaker leave unresolved?",
+        "options": [
+          "The relative contribution of two developments to visitor growth",
+          "Whether visitor numbers rose during the restoration period",
+          "Whether the railway opened at all"
+        ],
+        "key": "The relative contribution of two developments to visitor growth",
+        "why": "Kebersamaan waktu diketahui tetapi penyebab lonjakan belum dipisahkan."
+      },
+      {
+        "prompt": "The rise coincided ___ the reopening, but causation remains uncertain.",
+        "options": [
+          "to",
+          "with",
+          "for"
+        ],
+        "key": "with",
+        "why": "Coincide with menyatakan kesamaan waktu tanpa klaim kausal."
+      },
+      {
+        "prompt": "Apa arti “disentangle” dalam topik ini?",
+        "options": [
+          "memisahkan pengaruh yang bertaut",
+          "akibat",
+          "memperkuat"
+        ],
+        "key": "memisahkan pengaruh yang bertaut",
+        "why": "Dalam konteks arah sebab akibat dalam argumen, “disentangle” berarti memisahkan pengaruh yang bertaut."
+      },
+      {
+        "prompt": "How do the cinema and bus company reverse each other’s reasoning?",
+        "options": [
+          "Each interprets the other’s success as an effect of its own initiative.",
+          "Each claims the other acted months earlier.",
+          "Both deny that either activity could influence the other."
+        ],
+        "key": "Each interprets the other’s success as an effect of its own initiative.",
+        "why": "Bioskop menganggap dirinya mendatangkan penumpang, sementara operator menganggap bus mendatangkan aktivitas kota."
+      },
+      {
+        "prompt": "Why does the author say the proposed comparison would “begin” to test the possibility?",
+        "options": [
+          "The comparison would automatically isolate every cause.",
+          "The author has already ruled out reciprocal effects.",
+          "Other differences between evenings could still affect demand."
+        ],
+        "key": "Other differences between evenings could still affect demand.",
+        "why": "Begin membatasi kekuatan uji. Malam dengan dan tanpa bioskop masih dapat berbeda karena faktor lain."
+      }
+    ],
+    "review": {
+      "prompt": "Which finding would most directly challenge the claim that the railway alone triggered the rise?",
+      "options": [
+        "Passengers used the new railway after it opened.",
+        "Visitor numbers had begun rising before the railway opened.",
+        "The restoration ended in the same year."
+      ],
+      "key": "Visitor numbers had begun rising before the railway opened.",
+      "why": "Kenaikan yang telah dimulai sebelum pembukaan melemahkan klaim bahwa pembukaan adalah satu-satunya pemicu."
+    },
+    "finalCheck": {
+      "prompt": "Which formulation explicitly permits feedback in both directions?",
+      "options": [
+        "The events merely occurred in the same month.",
+        "The services may have reinforced one another.",
+        "Demand was entirely determined by supply."
+      ],
+      "key": "The services may have reinforced one another.",
+      "why": "Reinforced one another menunjukkan kemungkinan penguatan timbal balik."
+    }
+  },
+  {
+    "title": "Kredibilitas sumber yang berbeda fungsi",
+    "goal": "Menilai kesaksian berdasarkan tujuan dan posisi sumber, bukan sekadar kecocokan detail.",
+    "rule": "Attribution, chronology dan evidential weight",
+    "note": "Bedakan accounts differ as to when dari accounts differ as to why. Gunakan insofar as untuk membatasi aspek yang didukung sumber. Jelaskan perbedaan cakupan waktu, kepentingan pribadi, dan posisi pengamat. Sumber yang bias tentang motif masih bisa akurat tentang urutan kejadian.",
+    "example": "The accounts converge on what happened and diverge on why it happened.",
+    "exampleMeaning": "Kedua keterangan sejalan tentang peristiwa namun berbeda tentang penyebab.",
+    "wrong": "The accounts differ as to why did he leave.",
+    "fixed": "The accounts differ as to why he left.",
+    "tip": "As to why diikuti klausa tak langsung tanpa inversi did he. Perhatikan pula sumber yang berwenang menjelaskan motif.",
+    "task": "Bandingkan notulen dan catatan harian dalam bacaan. Jelaskan mengapa keduanya mungkin benar, lalu tentukan klaim mana yang membutuhkan sumber tambahan.",
+    "model": "The minutes describe a procedural event, whereas the diary records the broader dispute surrounding it. Their estimates of duration are therefore compatible. The secretary is well placed to describe the corridor exchange but has a personal stake in explaining resistance to his own proposal. I would seek independent testimony before accepting his account of his colleagues’ motives.",
+    "text": "The two witnesses agree on the sequence of events. Where they part company is over whether the interruption was accidental or, as one of them puts it, exquisitely timed.",
+    "meaning": "Kedua saksi sepakat tentang urutan peristiwanya. Mereka berbeda pendapat soal apakah interupsi itu kebetulan atau, menurut salah satunya, waktunya diatur dengan sangat tepat.",
+    "dictation": "Their accounts diverge on motive rather than chronology.",
+    "reading": "The minutes state that the proposal was withdrawn after a brief discussion. In a diary entry written that evening, the secretary describes three hours of argument. There is no obvious reason to doubt either account. The minutes cover the formal session, whereas the diary includes a lengthy exchange in the corridor before the meeting began. The diary is revealing about the atmosphere, yet its author was also the proposer. His account of why his colleagues objected deserves particular caution.",
+    "translation": "Notulen menyebut usulan ditarik setelah pembahasan singkat. Dalam catatan harian malam itu, sekretaris menggambarkan perdebatan tiga jam. Tidak ada alasan jelas untuk meragukan salah satunya. Notulen mencakup sesi resmi, sedangkan catatan harian memuat perdebatan panjang di koridor sebelum rapat. Catatan itu menggambarkan suasana, tetapi penulisnya juga pengusul. Penjelasannya tentang alasan keberatan rekan perlu dibaca dengan hati-hati.",
+    "id": "en-c2-12",
+    "vocab": [
+      [
+        "part company",
+        "berbeda pendapat"
+      ],
+      [
+        "witness",
+        "saksi"
+      ],
+      [
+        "sequence",
+        "urutan"
+      ],
+      [
+        "exquisitely timed",
+        "diatur pada saat yang sangat tepat"
+      ],
+      [
+        "diverge",
+        "berbeda"
+      ],
+      [
+        "motive",
+        "motif"
+      ],
+      [
+        "chronology",
+        "kronologi"
+      ],
+      [
+        "minutes",
+        "notulen"
+      ],
+      [
+        "withdraw",
+        "menarik kembali"
+      ],
+      [
+        "diary entry",
+        "catatan harian"
+      ],
+      [
+        "formal session",
+        "sidang resmi"
+      ],
+      [
+        "exchange",
+        "perdebatan atau percakapan"
+      ],
+      [
+        "revealing",
+        "memberi wawasan"
+      ],
+      [
+        "proposer",
+        "pengusul"
+      ],
+      [
+        "caution",
+        "kehati-hatian"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "On what do the witnesses disagree?",
+        "options": [
+          "Whether the interruption was intentional",
+          "Whether an interruption occurred",
+          "The order of the events leading up to it"
+        ],
+        "key": "Whether the interruption was intentional",
+        "why": "Pertentangan accidental dan exquisitely timed menyangkut penafsiran niat."
+      },
+      {
+        "prompt": "The accounts diverge as to why the chair ___ the motion.",
+        "options": [
+          "withdraw to",
+          "did she withdraw",
+          "withdrew"
+        ],
+        "key": "withdrew",
+        "why": "As to why memperkenalkan klausa tak langsung dengan urutan biasa."
+      },
+      {
+        "prompt": "Apa arti “part company” dalam topik ini?",
+        "options": [
+          "kronologi",
+          "berbeda pendapat",
+          "diatur pada saat yang sangat tepat"
+        ],
+        "key": "berbeda pendapat",
+        "why": "Dalam konteks kredibilitas sumber yang berbeda fungsi, “part company” berarti berbeda pendapat."
+      },
+      {
+        "prompt": "How can a short discussion and three hours of argument both be accurately reported?",
+        "options": [
+          "The diary includes informal exchanges outside the formal session.",
+          "The secretary admits inventing the duration.",
+          "The minutes cover several days that the diary omits."
+        ],
+        "key": "The diary includes informal exchanges outside the formal session.",
+        "why": "Dua catatan memakai batas awal peristiwa yang berbeda."
+      },
+      {
+        "prompt": "Which claim in the diary calls for the greatest caution?",
+        "options": [
+          "The fact that the proposal was withdrawn",
+          "The secretary’s explanation of colleagues’ motives",
+          "The existence of the formal meeting"
+        ],
+        "key": "The secretary’s explanation of colleagues’ motives",
+        "why": "Sebagai pengusul, sekretaris memiliki kepentingan dalam menjelaskan motif para penentang."
+      }
+    ],
+    "review": {
+      "prompt": "Two accounts cover different intervals. What should an analyst do first?",
+      "options": [
+        "Average their reported durations immediately.",
+        "Treat the shorter account as less reliable.",
+        "Establish when each account begins and ends."
+      ],
+      "key": "Establish when each account begins and ends.",
+      "why": "Perbandingan durasi membutuhkan titik awal dan akhir yang setara."
+    },
+    "finalCheck": {
+      "prompt": "Which assessment best avoids treating credibility as all or nothing?",
+      "options": [
+        "The official record must capture every informal exchange.",
+        "The diary can illuminate atmosphere while remaining partial on motive.",
+        "A personal stake makes every date in the diary unreliable."
+      ],
+      "key": "The diary can illuminate atmosphere while remaining partial on motive.",
+      "why": "Kredibilitas berkaitan dengan jenis informasi, tujuan pencatatan, dan posisi sumber."
+    }
+  },
+  {
+    "title": "Merundingkan batas yang tampak mutlak",
+    "goal": "Mengenali asumsi tersembunyi yang membuat dua tuntutan tampak bertentangan.",
+    "rule": "Were it not for dan qualified acceptance",
+    "note": "I could live with menyatakan penerimaan bersyarat, bukan antusiasme. Were it not for mengisolasi hambatan yang masih berlaku. Untuk hambatan masa lalu gunakan had it not been for. Dalam negosiasi ubah kendala abstrak menjadi kondisi proses yang bisa diuji.",
+    "example": "Were it not for the overlap, both deadlines would be feasible.",
+    "exampleMeaning": "Jika bukan karena waktunya bertumpang tindih, kedua tenggat mungkin dipenuhi.",
+    "wrong": "Were it not the delay, we could proceed.",
+    "fixed": "Were it not for the delay, we could proceed.",
+    "tip": "Ungkapan bakunya were it not for + frasa benda. Jika diikuti klausa lengkap gunakan if it were not the case that.",
+    "task": "Dua tim bersikeras mempertahankan tenggat dan dua tahap pemeriksaan. Buat usulan yang mengubah urutan kerja tanpa mengabaikan salah satu syarat.",
+    "model": "I could live with the deadline were it not for the assumption that editing must wait until every section is complete. Could we release chapters as they become available? That would allow the first review to begin while the final sections are still being written, leaving both checks intact.",
+    "text": "I could live with the revised timetable, were it not for the rather optimistic assumption that every contributor will deliver a flawless draft at the first attempt.",
+    "meaning": "Saya bisa menerima jadwal revisi itu, kalau saja tidak ada anggapan yang agak kelewat optimistis bahwa semua kontributor akan menghasilkan draf sempurna pada percobaan pertama.",
+    "dictation": "My reservations concern the margin for error rather than the deadline itself.",
+    "reading": "During negotiations the publisher refused to move the publication date, and the authors refused to surrender a second round of corrections. The apparent deadlock rested on an assumption neither party had articulated. Both had taken it for granted that the entire volume had to be typeset before a single chapter could be checked. Once the printer agreed to release proofs in batches, the authors retained both rounds of corrections and the book appeared on schedule.",
+    "translation": "Dalam negosiasi, penerbit menolak menggeser tanggal terbit dan para penulis menolak melepaskan putaran koreksi kedua. Kebuntuan itu bergantung pada asumsi yang tidak diutarakan kedua pihak. Mereka menganggap seluruh buku harus selesai ditata sebelum satu bab pun dapat diperiksa. Setelah percetakan setuju menyerahkan cetak coba bertahap, penulis mempertahankan dua putaran koreksi dan buku terbit tepat waktu.",
+    "id": "en-c2-13",
+    "vocab": [
+      [
+        "live with",
+        "dapat menerima"
+      ],
+      [
+        "flawless",
+        "tanpa cela"
+      ],
+      [
+        "at the first attempt",
+        "pada upaya pertama"
+      ],
+      [
+        "margin for error",
+        "ruang untuk kesalahan"
+      ],
+      [
+        "deadlock",
+        "kebuntuan"
+      ],
+      [
+        "articulate",
+        "mengutarakan"
+      ],
+      [
+        "surrender",
+        "melepaskan"
+      ],
+      [
+        "typeset",
+        "menata huruf"
+      ],
+      [
+        "volume",
+        "jilid buku"
+      ],
+      [
+        "in batches",
+        "secara bertahap per kelompok"
+      ],
+      [
+        "retain",
+        "mempertahankan"
+      ],
+      [
+        "on schedule",
+        "tepat jadwal"
+      ],
+      [
+        "round of corrections",
+        "putaran koreksi"
+      ],
+      [
+        "constraint",
+        "kendala"
+      ],
+      [
+        "underlying assumption",
+        "asumsi yang mendasari"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What prevents the speaker from accepting the schedule as it stands?",
+        "options": [
+          "It gives contributors excessive time to revise.",
+          "It leaves the final publication date unspecified.",
+          "It makes no allowance for imperfect first drafts."
+        ],
+        "key": "It makes no allowance for imperfect first drafts.",
+        "why": "Were it not for menetapkan hambatan berupa asumsi semua draf langsung sempurna."
+      },
+      {
+        "prompt": "Were it not ___ the lack of a contingency plan, I could accept the schedule.",
+        "options": [
+          "of",
+          "with",
+          "for"
+        ],
+        "key": "for",
+        "why": "Were it not for diikuti frasa benda yang menjadi hambatan sekarang."
+      },
+      {
+        "prompt": "Apa arti “live with” dalam topik ini?",
+        "options": [
+          "mempertahankan",
+          "dapat menerima",
+          "kebuntuan"
+        ],
+        "key": "dapat menerima",
+        "why": "Dalam konteks merundingkan batas yang tampak mutlak, “live with” berarti dapat menerima."
+      },
+      {
+        "prompt": "Which assumption sustained the apparent deadlock?",
+        "options": [
+          "The authors required a later publication date.",
+          "The printer refused to supply any proofs.",
+          "Checking could begin only after the entire book was typeset."
+        ],
+        "key": "Checking could begin only after the entire book was typeset.",
+        "why": "Kedua pihak tidak menyadari bahwa proses pemeriksaan bisa berjalan per bagian."
+      },
+      {
+        "prompt": "Why did releasing proofs in batches resolve the conflict?",
+        "options": [
+          "It transferred editorial decisions to the printer.",
+          "It allowed production and checking to overlap.",
+          "It eliminated the second correction round."
+        ],
+        "key": "It allowed production and checking to overlap.",
+        "why": "Pengiriman bertahap mempertahankan tenggat dan jumlah putaran dengan mengubah urutan kerja."
+      }
+    ],
+    "review": {
+      "prompt": "Which conditional identifies a past obstacle rather than a present one?",
+      "options": [
+        "Should a strike occur, we will postpone printing.",
+        "Were it not for the strike, we could print today.",
+        "Had it not been for the strike, the book would have appeared in May."
+      ],
+      "key": "Had it not been for the strike, the book would have appeared in May.",
+      "why": "Had it not been for dan would have appeared merujuk keadaan alternatif lampau."
+    },
+    "finalCheck": {
+      "prompt": "Which statement signals reluctant acceptance rather than enthusiastic support?",
+      "options": [
+        "I could live with that arrangement.",
+        "I endorse it without reservation.",
+        "I rule it out entirely."
+      ],
+      "key": "I could live with that arrangement.",
+      "why": "Could live with berarti bersedia menerima meski bukan pilihan ideal."
+    }
+  },
+  {
+    "title": "Mengembalikan diskusi ke pertanyaan inti",
+    "goal": "Menyela dengan santun sambil memisahkan jawaban yang relevan dari pengalihan isu.",
+    "rule": "Turn-taking dan face-saving reformulation",
+    "note": "If I may menandai permintaan giliran bicara. Akui bagian jawaban yang berguna sebelum membatasi pembahasan, misalnya That clarifies X. What remains unresolved is Y. Hindari mengatribusikan maksud mengelak bila cukup menunjukkan bagian yang belum terjawab.",
+    "example": "That explains how the scheme starts. Who will sustain it?",
+    "exampleMeaning": "Itu menjelaskan bagaimana program dimulai. Siapa yang akan mempertahankannya?",
+    "wrong": "Could you explain us who will maintain the site?",
+    "fixed": "Could you explain to us who will maintain the site?",
+    "tip": "Explain memakai to untuk penerima penjelasan. Pilihan lebih ringkas adalah Could you clarify who will maintain the site?",
+    "task": "Moderator bertanya tentang biaya operasi, tetapi jawaban hanya menyebut hibah awal. Tulis intervensi yang mengakui kontribusi dan meminta angka atau pemilik tanggung jawab.",
+    "model": "If I may, that gives us a useful picture of how the initial purchase will be financed. Could we return to the question of running costs? Specifically, which department will cover annual maintenance once the grant expires, and what provision has it made?",
+    "text": "If I may interrupt for a moment, I think we're in danger of answering a rather different question from the one our colleague actually put to us.",
+    "meaning": "Jika boleh menyela sebentar, saya rasa kita hampir menjawab pertanyaan yang cukup berbeda dari yang sebenarnya diajukan rekan kita.",
+    "dictation": "Perhaps we could return to the distinction you drew earlier.",
+    "reading": "At a public discussion, a resident asked who would be accountable if the proposed garden fell into disrepair. The chair responded with an enthusiastic account of the volunteers who had offered to plant it. Rather than accuse the chair of evasion, the moderator thanked her for clarifying the arrangements for the first season and asked whose budget would cover upkeep in the second. The reformulation secured a specific answer without requiring anyone to concede that the first answer had missed the point.",
+    "translation": "Dalam diskusi publik, warga bertanya siapa yang bertanggung jawab jika kebun usulan terbengkalai. Ketua menjawab antusias tentang relawan yang menawarkan diri menanam. Alih-alih menuduh ketua mengelak, moderator berterima kasih atas penjelasan musim pertama lalu menanyakan anggaran siapa yang membiayai pemeliharaan musim kedua. Perumusan ulang itu menghasilkan jawaban spesifik tanpa membuat siapa pun harus mengakui jawaban pertama meleset.",
+    "id": "en-c2-14",
+    "vocab": [
+      [
+        "put a question to",
+        "mengajukan pertanyaan kepada"
+      ],
+      [
+        "interrupt",
+        "menyela"
+      ],
+      [
+        "draw a distinction",
+        "membedakan dua hal"
+      ],
+      [
+        "accountable",
+        "bertanggung jawab"
+      ],
+      [
+        "fall into disrepair",
+        "menjadi rusak karena terbengkalai"
+      ],
+      [
+        "evasion",
+        "pengelakan"
+      ],
+      [
+        "moderator",
+        "pemandu diskusi"
+      ],
+      [
+        "upkeep",
+        "pemeliharaan"
+      ],
+      [
+        "reformulation",
+        "perumusan ulang"
+      ],
+      [
+        "secure an answer",
+        "berhasil memperoleh jawaban"
+      ],
+      [
+        "concede",
+        "mengakui"
+      ],
+      [
+        "miss the point",
+        "tidak menangkap pokok persoalan"
+      ],
+      [
+        "arrangement",
+        "pengaturan"
+      ],
+      [
+        "clarify",
+        "memperjelas"
+      ],
+      [
+        "redirect",
+        "mengarahkan kembali"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What is the speaker attempting to do by interrupting?",
+        "options": [
+          "Realign the discussion with the original question",
+          "End the meeting before any reply is given",
+          "Disqualify the colleague who asked the question"
+        ],
+        "key": "Realign the discussion with the original question",
+        "why": "We’re in danger of membingkai penyimpangan sebagai masalah bersama dan mengarahkan kembali diskusi."
+      },
+      {
+        "prompt": "Could you explain ___ who will cover the costs?",
+        "options": [
+          "for we",
+          "us directly to",
+          "to us"
+        ],
+        "key": "to us",
+        "why": "Explain memerlukan to sebelum penerima us atau dapat langsung diikuti klausa penjelas."
+      },
+      {
+        "prompt": "Apa arti “put a question to” dalam topik ini?",
+        "options": [
+          "perumusan ulang",
+          "bertanggung jawab",
+          "mengajukan pertanyaan kepada"
+        ],
+        "key": "mengajukan pertanyaan kepada",
+        "why": "Dalam konteks mengembalikan diskusi ke pertanyaan inti, “put a question to” berarti mengajukan pertanyaan kepada."
+      },
+      {
+        "prompt": "How does the moderator preserve the chair’s standing?",
+        "options": [
+          "By recognising the useful part of her reply before narrowing the question",
+          "By abandoning the subject of responsibility",
+          "By declaring her answer evasive in front of the residents"
+        ],
+        "key": "By recognising the useful part of her reply before narrowing the question",
+        "why": "Penyebutan musim pertama mengakui kontribusi ketua sebelum membahas pemeliharaan berikutnya."
+      },
+      {
+        "prompt": "Which distinction makes the follow-up question effective?",
+        "options": [
+          "Public ownership versus private ownership",
+          "Initial planting versus longer-term maintenance",
+          "Voluntary work versus compulsory attendance"
+        ],
+        "key": "Initial planting versus longer-term maintenance",
+        "why": "Pertanyaan awal mengenai tanggung jawab lanjutan, sedangkan jawaban hanya menjelaskan penanaman."
+      }
+    ],
+    "review": {
+      "prompt": "Which reply acknowledges an answer while redirecting attention to the unresolved issue?",
+      "options": [
+        "You have clearly chosen to evade my question.",
+        "That clarifies who will design it. Who will maintain it?",
+        "Let us assume design and maintenance are identical."
+      ],
+      "key": "That clarifies who will design it. Who will maintain it?",
+      "why": "Respons pertama membedakan dua tanggung jawab sambil mengakui manfaat jawaban awal."
+    },
+    "finalCheck": {
+      "prompt": "Which intervention most precisely isolates an unanswered question?",
+      "options": [
+        "Could you repeat the whole presentation?",
+        "You clearly intend to avoid responsibility.",
+        "That covers installation. Who will pay for annual servicing?"
+      ],
+      "key": "That covers installation. Who will pay for annual servicing?",
+      "why": "Pernyataan pertama memisahkan biaya awal dari biaya berulang tanpa menuduh motif."
+    }
+  },
+  {
+    "title": "Komitmen, upaya, dan jaminan",
+    "goal": "Mengubah janji ambigu menjadi tindakan terukur tanpa menjamin hasil di luar kendali.",
+    "rule": "Speech acts dan degrees of commitment",
+    "note": "Explore menyatakan penjajakan. Undertake to menyatakan komitmen bertindak. Guarantee menyatakan jaminan hasil dalam konteks ini. Bedakan we will request confirmation dari we will ensure availability. Tuliskan pelaku, batas waktu, dan hasil yang belum bisa dijanjikan.",
+    "example": "We undertake to contact every applicant, without guaranteeing a place.",
+    "exampleMeaning": "Kami berkomitmen menghubungi setiap pelamar tanpa menjamin tempat.",
+    "wrong": "We undertook contacting each venue by noon.",
+    "fixed": "We undertook to contact each venue by noon.",
+    "tip": "Dalam arti menyanggupi tindakan, gunakan undertake to + verba dasar. Menjanjikan menghubungi tidak sama dengan menjamin persetujuan pihak lain.",
+    "task": "Tulis ulang “We will seek to ensure everyone gets a place” menjadi komitmen yang bisa diperiksa. Jelaskan kapan pembaca mendapat kabar dan apa yang tetap belum pasti.",
+    "model": "We will contact all three venues by Tuesday and share their confirmed capacities on Thursday. If demand exceeds the available places, we will publish a waiting list that afternoon. We cannot guarantee admission until the venues confirm their capacity.",
+    "text": "I'm happy for the summary to say that we explored the possibility. I'd be less happy for readers to infer that we'd undertaken to see it through.",
+    "meaning": "Saya setuju ringkasan menyebut kami menjajaki kemungkinan itu. Namun saya keberatan jika pembaca menyimpulkan kami sudah berjanji melaksanakannya sampai tuntas.",
+    "dictation": "The wording should leave no room for an unintended commitment.",
+    "reading": "A draft statement said the foundation would seek to guarantee rehearsal space for every group. One trustee read this as a promise to make reasonable efforts. Another thought the word guarantee created an expectation of success. The final version specified what the foundation would actually do. It would contact five venues by Friday and publish the replies the following week. Whether any venue could accommodate every group remained explicitly unresolved.",
+    "translation": "Draf pernyataan menyebut yayasan akan berupaya menjamin ruang latihan bagi setiap kelompok. Seorang pengurus membacanya sebagai janji melakukan upaya wajar. Yang lain menilai kata menjamin menimbulkan harapan akan keberhasilan. Versi akhir merinci tindakan yayasan. Yayasan akan menghubungi lima tempat paling lambat Jumat dan menerbitkan jawaban pekan berikutnya. Kemampuan tempat mana pun menampung semua kelompok secara tegas tetap belum dipastikan.",
+    "id": "en-c2-15",
+    "vocab": [
+      [
+        "see through",
+        "melaksanakan hingga tuntas"
+      ],
+      [
+        "explore a possibility",
+        "menjajaki kemungkinan"
+      ],
+      [
+        "infer",
+        "menyimpulkan"
+      ],
+      [
+        "undertake",
+        "menyanggupi"
+      ],
+      [
+        "commitment",
+        "komitmen"
+      ],
+      [
+        "guarantee",
+        "menjamin"
+      ],
+      [
+        "reasonable efforts",
+        "upaya yang wajar"
+      ],
+      [
+        "expectation",
+        "harapan"
+      ],
+      [
+        "specify",
+        "menyebut secara rinci"
+      ],
+      [
+        "venue",
+        "tempat kegiatan"
+      ],
+      [
+        "accommodate",
+        "menampung"
+      ],
+      [
+        "explicitly",
+        "secara tegas"
+      ],
+      [
+        "unresolved",
+        "belum terjawab"
+      ],
+      [
+        "wording",
+        "rumusan kata"
+      ],
+      [
+        "leave room for",
+        "memberi ruang bagi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What distinction does the speaker want the summary to preserve?",
+        "options": [
+          "Exploring an option versus committing to implementation",
+          "Starting work versus completing it late",
+          "Rejecting a plan versus refusing to discuss it"
+        ],
+        "key": "Exploring an option versus committing to implementation",
+        "why": "Explore tidak sama dengan undertake to see it through yang menyiratkan komitmen melaksanakan."
+      },
+      {
+        "prompt": "The foundation undertook ___ the replies within a week.",
+        "options": [
+          "for publishing",
+          "publish to",
+          "to publish"
+        ],
+        "key": "to publish",
+        "why": "Undertake dalam arti berkomitmen diikuti infinitif dengan to."
+      },
+      {
+        "prompt": "Apa arti “see through” dalam topik ini?",
+        "options": [
+          "menampung",
+          "menyanggupi",
+          "melaksanakan hingga tuntas"
+        ],
+        "key": "melaksanakan hingga tuntas",
+        "why": "Dalam konteks komitmen, upaya, dan jaminan, “see through” berarti melaksanakan hingga tuntas."
+      },
+      {
+        "prompt": "Why did the phrase “seek to guarantee” cause difficulty?",
+        "options": [
+          "The trustees disagreed about how many venues existed.",
+          "Its reference to effort sat uneasily beside a word implying an assured outcome.",
+          "The phrase explicitly ruled out contacting new venues."
+        ],
+        "key": "Its reference to effort sat uneasily beside a word implying an assured outcome.",
+        "why": "Seek to menekankan usaha sedangkan guarantee dapat dipahami sebagai janji hasil."
+      },
+      {
+        "prompt": "What can readers verify under the revised statement?",
+        "options": [
+          "Whether the foundation contacts five venues and publishes the replies on time",
+          "Whether the venues have already signed binding agreements",
+          "Whether every group is guaranteed rehearsal space"
+        ],
+        "key": "Whether the foundation contacts five venues and publishes the replies on time",
+        "why": "Tindakan dan waktu dijanjikan secara eksplisit tetapi ketersediaan hasil belum ditentukan."
+      }
+    ],
+    "review": {
+      "prompt": "What distinguishes “undertake to ask” from “guarantee a reply”?",
+      "options": [
+        "The first promises an action, the second a result.",
+        "Both guarantee a third party’s cooperation.",
+        "The first excludes any commitment to act."
+      ],
+      "key": "The first promises an action, the second a result.",
+      "why": "Penanya dapat mengendalikan tindakan bertanya tetapi belum tentu jawaban pihak lain."
+    },
+    "finalCheck": {
+      "prompt": "Which undertaking remains within the organiser’s direct control?",
+      "options": [
+        "All applicants will receive their preferred room.",
+        "Every venue will reply by Friday.",
+        "We will send requests to all listed venues by Friday."
+      ],
+      "key": "We will send requests to all listed venues by Friday.",
+      "why": "Pengiriman permintaan berada dalam kendali penyelenggara, berbeda dengan balasan pihak lain."
+    }
+  },
+  {
+    "title": "Ragam bahasa dan dampak pada penerima",
+    "goal": "Memilih ungkapan yang mempertahankan isi tanpa menyiratkan pesan sosial yang keliru.",
+    "rule": "Register, collocation dan pragmatic fit",
+    "note": "Ungkapan idiomatis bisa benar secara tata bahasa tetapi tidak tepat untuk hubungan penulis dan pembaca. Periksa siapa yang memiliki kuasa, apa yang dipertaruhkan, dan tafsiran alternatif. Gunakan tindakan konkret untuk menunjukkan empati daripada jaminan kosong atau keakraban yang tidak diminta.",
+    "example": "We welcome a revised submission addressing the panel’s comments.",
+    "exampleMeaning": "Kami menyambut pengajuan revisi yang menanggapi masukan panel.",
+    "wrong": "Your application failed. Better luck next time!",
+    "fixed": "We were unable to offer you a place this year. We welcome a revised application.",
+    "tip": "Masalahnya ialah kesan seleksi berdasarkan untung-untungan. Versi baru menyatakan hasil dan peluang mengajukan revisi tanpa janji keberhasilan.",
+    "task": "Tulis dua versi pesan penolakan usul, satu untuk rekan dekat dan satu untuk pelamar eksternal. Jelaskan perbedaan satu pilihan kata.",
+    "model": "Colleague: We can’t take this on in June, but let’s revisit it once the studio is free. Applicant: We are unable to schedule your project in June. We would welcome a revised proposal for September. The invitation to revisit the idea assumes an ongoing relationship, whereas the external response specifies the next step without promising acceptance.",
+    "text": "The phrase is perfectly idiomatic in a conversation between colleagues. In a letter to someone whose application has just been rejected, it strikes a distinctly unfortunate note.",
+    "meaning": "Ungkapan itu sangat wajar dalam percakapan antarrekan. Dalam surat kepada seseorang yang permohonannya baru ditolak, nadanya terasa sangat tidak tepat.",
+    "dictation": "A change of register need not entail a loss of precision.",
+    "reading": "The first rejection letter advised unsuccessful candidates to try their luck again. Someone in the office defended the phrase as warm and encouraging. Several candidates heard something rather different. If selection was a matter of luck, what was the point of revising their portfolios? The revised letter invited candidates to apply again and identified two aspects of the assessment on which feedback was available. The change preserved the invitation while removing an unintended suggestion of arbitrariness.",
+    "translation": "Surat penolakan awal menyarankan kandidat yang gagal untuk mencoba peruntungan lagi. Seorang staf membela ungkapan itu sebagai ramah dan menyemangati. Beberapa kandidat menangkap makna berbeda. Jika seleksi adalah soal keberuntungan, apa gunanya memperbaiki portofolio? Surat revisi mengundang mereka melamar kembali dan menyebut dua aspek penilaian yang bisa diberi umpan balik. Undangan tetap ada tanpa kesan keputusan sewenang-wenang.",
+    "id": "en-c2-16",
+    "vocab": [
+      [
+        "strike a note",
+        "menimbulkan kesan tertentu"
+      ],
+      [
+        "idiomatic",
+        "lazim dalam bahasa tersebut"
+      ],
+      [
+        "register",
+        "ragam bahasa"
+      ],
+      [
+        "precision",
+        "ketepatan"
+      ],
+      [
+        "rejection letter",
+        "surat penolakan"
+      ],
+      [
+        "try one’s luck",
+        "mencoba peruntungan"
+      ],
+      [
+        "encouraging",
+        "membangkitkan semangat"
+      ],
+      [
+        "selection",
+        "seleksi"
+      ],
+      [
+        "revise",
+        "memperbaiki"
+      ],
+      [
+        "portfolio",
+        "portofolio"
+      ],
+      [
+        "assessment",
+        "penilaian"
+      ],
+      [
+        "feedback",
+        "umpan balik"
+      ],
+      [
+        "preserve",
+        "mempertahankan"
+      ],
+      [
+        "unintended",
+        "tidak disengaja"
+      ],
+      [
+        "arbitrariness",
+        "kesewenang-wenangan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Why does the speaker find the phrase unsuitable despite its idiomaticity?",
+        "options": [
+          "The recipient is unlikely to know its literal meaning.",
+          "The relationship and occasion alter its social effect.",
+          "The expression is ungrammatical in all contexts."
+        ],
+        "key": "The relationship and occasion alter its social effect.",
+        "why": "Ragam yang sesuai untuk rekan sejawat dapat terdengar tidak peka dalam surat penolakan."
+      },
+      {
+        "prompt": "The expression strikes an unfortunate ___ in a formal refusal.",
+        "options": [
+          "soundly",
+          "note",
+          "chorded"
+        ],
+        "key": "note",
+        "why": "Strike a note merupakan kolokasi untuk nada atau kesan yang ditimbulkan."
+      },
+      {
+        "prompt": "Apa arti “strike a note” dalam topik ini?",
+        "options": [
+          "surat penolakan",
+          "menimbulkan kesan tertentu",
+          "tidak disengaja"
+        ],
+        "key": "menimbulkan kesan tertentu",
+        "why": "Dalam konteks ragam bahasa dan dampak pada penerima, “strike a note” berarti menimbulkan kesan tertentu."
+      },
+      {
+        "prompt": "What did “try their luck” inadvertently call into question?",
+        "options": [
+          "Whether the assessment panel could read portfolios",
+          "Whether future applications would be accepted at all",
+          "Whether revising a portfolio could meaningfully affect selection"
+        ],
+        "key": "Whether revising a portfolio could meaningfully affect selection",
+        "why": "Jika hasil bergantung pada nasib, memperbaiki portofolio terasa tidak berguna."
+      },
+      {
+        "prompt": "What makes the revised invitation more credible?",
+        "options": [
+          "It identifies concrete areas on which applicants can obtain feedback.",
+          "It suppresses any invitation to reapply.",
+          "It guarantees a place to anyone who applies again."
+        ],
+        "key": "It identifies concrete areas on which applicants can obtain feedback.",
+        "why": "Adanya umpan balik spesifik memberi alasan rasional untuk memperbaiki lamaran."
+      }
+    ],
+    "review": {
+      "prompt": "Which phrase is most appropriate in a formal letter offering specific feedback?",
+      "options": [
+        "We can provide comments on the two criteria listed below.",
+        "You will certainly succeed if you try again.",
+        "Tough break, better luck next time."
+      ],
+      "key": "We can provide comments on the two criteria listed below.",
+      "why": "Pilihan pertama konkret dan tidak menyiratkan proses acak atau menjamin penerimaan."
+    },
+    "finalCheck": {
+      "prompt": "Which response is both encouraging and careful not to promise acceptance?",
+      "options": [
+        "Better luck next time, whatever you send.",
+        "Your next application is certain to succeed.",
+        "We welcome a revised submission addressing the panel’s comments."
+      ],
+      "key": "We welcome a revised submission addressing the panel’s comments.",
+      "why": "Welcome memberi peluang tanpa menjamin hasil dan menyebut dasar revisi yang konkret."
+    }
+  },
+  {
+    "title": "Ketika pengulangan mengubah makna",
+    "goal": "Membaca ironi temporal, motif, dan perubahan fungsi bahasa dalam prosa.",
+    "rule": "Refrain, deixis dan paradox",
+    "note": "Kata seperti tomorrow memperoleh acuan dari waktu pengucapannya. Ketika tulisan yang semula dihapus setiap hari diawetkan, hubungan antara tanggal dan janji ikut berubah. Bedakan kontradiksi logis dari paradoks sastra yang memanfaatkan dua arti satu kata. Tautkan penafsiran pada detail yang dapat ditunjuk.",
+    "example": "The promise survived precisely because it could no longer be renewed.",
+    "exampleMeaning": "Janji itu bertahan justru karena tak bisa diperbarui lagi.",
+    "wrong": "The ending is powerful because the writer repeats the repetition.",
+    "fixed": "The ending turns a renewable promise into a permanent inscription.",
+    "tip": "Versi awal hanya mengulang istilah. Versi revisi menjelaskan fungsi perubahan konteks yang menghasilkan efek sastra.",
+    "task": "Tulis pembacaan dekat 110–140 kata tentang papan toko. Tafsirkan fungsi tomorrow, penghapusan tulisan, dan peran kaca. Akui satu kemungkinan tafsiran lain.",
+    "model": "The word tomorrow initially moves with the speaker. Each morning the baker renews a promise whose date changes even though its wording does not. Erasing the message is therefore part of keeping it alive. Once the slate is placed behind glass, its surface becomes permanent while its connection to a particular morning becomes uncertain. The new owner may simply intend to honour a familiar ritual, and the neighbours might welcome that gesture. Yet the final sentence makes preservation sound oddly destructive. The glass protects the chalk while preventing the small act of erasure on which the promise depended. What survives is the appearance of continuity after the practice itself has ended.",
+    "text": "On a first reading, the refrain sounds reassuring. By the time the same words recur in the final stanza, I find it almost impossible to hear them as anything other than a threat.",
+    "meaning": "Saat dibaca pertama kali, larik berulang terasa menenangkan. Ketika kata yang sama muncul pada bait terakhir, saya hampir tidak bisa mendengarnya selain sebagai ancaman.",
+    "dictation": "The repetition acquires its force from a shift in perspective.",
+    "reading": "Every morning, before the shutters went up, the baker chalked the words back tomorrow on a small slate. Every evening she wiped them off. The neighbours found the ritual comforting, though nobody could recall a day on which she had failed to open. When the shop finally changed hands, the new owner preserved the slate behind glass, complete with its last inscription. For the first time in forty years, the promise could no longer be erased or kept.",
+    "translation": "Setiap pagi sebelum membuka penutup toko, pembuat roti menulis kembali besok di papan kecil. Setiap malam ia menghapusnya. Tetangga merasa tenteram melihat ritual itu, meski tak seorang pun ingat pernah melihat toko tutup sehari pun. Ketika toko akhirnya berganti pemilik, pemilik baru menyimpan papan di balik kaca beserta tulisan terakhir. Untuk pertama kali dalam empat puluh tahun, janji itu tidak bisa lagi dihapus ataupun ditepati.",
+    "id": "en-c2-17",
+    "vocab": [
+      [
+        "refrain",
+        "larik berulang"
+      ],
+      [
+        "reassuring",
+        "menenangkan"
+      ],
+      [
+        "recur",
+        "muncul kembali"
+      ],
+      [
+        "stanza",
+        "bait"
+      ],
+      [
+        "shutter",
+        "penutup toko"
+      ],
+      [
+        "chalk",
+        "menulis dengan kapur"
+      ],
+      [
+        "slate",
+        "papan batu"
+      ],
+      [
+        "wipe off",
+        "menghapus"
+      ],
+      [
+        "ritual",
+        "kebiasaan berulang"
+      ],
+      [
+        "recall",
+        "mengingat"
+      ],
+      [
+        "change hands",
+        "berganti pemilik"
+      ],
+      [
+        "inscription",
+        "tulisan yang tertera"
+      ],
+      [
+        "erase",
+        "menghilangkan tulisan"
+      ],
+      [
+        "keep a promise",
+        "menepati janji"
+      ],
+      [
+        "perspective",
+        "sudut pandang"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What changes between the first and final occurrences of the refrain?",
+        "options": [
+          "The force the listener attributes to unchanged wording",
+          "The literal wording of the final line",
+          "The identity of the speaker explicitly named in the recording"
+        ],
+        "key": "The force the listener attributes to unchanged wording",
+        "why": "Kata yang sama terasa mengancam setelah konteks bergeser."
+      },
+      {
+        "prompt": "The promise could neither be erased ___ kept.",
+        "options": [
+          "and neither",
+          "nor",
+          "or else"
+        ],
+        "key": "nor",
+        "why": "Neither berpasangan dengan nor untuk dua unsur sejajar yang berbagi be."
+      },
+      {
+        "prompt": "Apa arti “refrain” dalam topik ini?",
+        "options": [
+          "sudut pandang",
+          "larik berulang",
+          "menulis dengan kapur"
+        ],
+        "key": "larik berulang",
+        "why": "Dalam konteks ketika pengulangan mengubah makna, “refrain” berarti larik berulang."
+      },
+      {
+        "prompt": "Why is the baker’s daily erasure significant?",
+        "options": [
+          "It enables the same promise to be made afresh with a new temporal reference.",
+          "It conceals repeated failures to open the shop.",
+          "It gradually removes the wording from the neighbours’ memories."
+        ],
+        "key": "It enables the same promise to be made afresh with a new temporal reference.",
+        "why": "Tomorrow mengacu pada hari berbeda setiap kali ditulis. Penghapusan membuka ruang bagi pembaruan."
+      },
+      {
+        "prompt": "What is paradoxical about putting the slate behind glass?",
+        "options": [
+          "It allows the promise to be rewritten more frequently.",
+          "It confirms that the bakery never changed ownership.",
+          "It safeguards the inscription while ending the practice that gave it meaning."
+        ],
+        "key": "It safeguards the inscription while ending the practice that gave it meaning.",
+        "why": "Kaca mengawetkan tulisan tetapi menghentikan siklus menulis, menghapus, dan menepati janji."
+      }
+    ],
+    "review": {
+      "prompt": "Why can the reference of “tomorrow” change while the spelling remains constant?",
+      "options": [
+        "Its temporal reference depends on the occasion of use.",
+        "It always refers to a fixed calendar date.",
+        "It has no meaning outside poetry."
+      ],
+      "key": "Its temporal reference depends on the occasion of use.",
+      "why": "Tomorrow adalah deiksis waktu yang berubah mengikuti hari pengucapan."
+    },
+    "finalCheck": {
+      "prompt": "Which interpretation goes beyond what the ending establishes?",
+      "options": [
+        "The preserved message can no longer be renewed in the old way.",
+        "The same words now function as a memorial.",
+        "The new owner deliberately set out to mock the baker."
+      ],
+      "key": "The new owner deliberately set out to mock the baker.",
+      "why": "Dampak tindakan terlihat jelas tetapi niat mengejek tidak dinyatakan atau dibuktikan."
+    }
+  },
+  {
+    "title": "Kesetiaan terjemahan dan efek panggung",
+    "goal": "Membela keputusan terjemahan dengan membedakan makna, irama, dan fungsi.",
+    "rule": "Functional equivalence dan marked repetition",
+    "note": "Tentukan efek yang hendak dipertahankan sebelum mengganti idiom. Pengulangan yang terasa canggung dalam esai bisa menjadi alat pengaturan waktu dalam komedi. Jelaskan kehilangan yang muncul dari pilihanmu. Bedakan pembaca yang dapat membaca ulang dari pendengar yang harus menangkap dialog seketika.",
+    "example": "The line works on stage precisely because the audience can predict it.",
+    "exampleMeaning": "Kalimat itu berfungsi di panggung justru karena penonton bisa menebaknya.",
+    "wrong": "The translation is faithful with the original wording.",
+    "fixed": "The translation is faithful to the original wording.",
+    "tip": "Faithful berpasangan dengan to. Tentukan apakah kesetiaan itu menyangkut kata-kata, nada, atau dampak terhadap penonton.",
+    "task": "Tulis catatan penerjemah 100–130 kata. Pilih apakah respons petugas dalam bacaan harus diulang persis dan nyatakan satu kerugian serta cara mengujinya dalam latihan panggung.",
+    "model": "I would keep the clerk’s answer identical on each occasion, even if an editor found the repetition inelegant. The clerk treats every absurd request as a routine matter, and the audience gradually learns to supply the response before the actor speaks. Varying the wording would make the dialogue more natural but would interrupt that pattern of anticipation. I would, however, replace the unfamiliar title with a local equivalent of similar formality. The risk is that the new title might introduce an unintended association. During rehearsal I would compare both versions before different audiences and note whether laughter begins before or after the reply.",
+    "text": "A translation that reproduces every pun may nevertheless miss the joke. In this case, the character's stubborn refusal to be amusing is precisely what makes the scene funny.",
+    "meaning": "Terjemahan yang mereproduksi setiap permainan kata masih bisa kehilangan kelucuannya. Dalam kasus ini, keengganan tokoh untuk melucu justru membuat adegan itu lucu.",
+    "dictation": "Literal fidelity can come at the expense of dramatic effect.",
+    "reading": "In the original comedy, a clerk responds to increasingly absurd requests with the same impeccably formal sentence. One translation varies the wording to avoid repetition. Another retains the identical sentence but replaces an unfamiliar title with a locally recognisable equivalent. On the page, the first version reads more elegantly. In performance, the second gets the bigger laugh. By the third request, the audience has learnt to anticipate the reply, and the actor needs only to draw breath.",
+    "translation": "Dalam komedi asli, juru tulis menanggapi permintaan yang semakin absurd dengan kalimat formal yang selalu sama. Satu terjemahan memvariasikan kata agar tidak berulang. Versi lain mempertahankan kalimat sama tetapi mengganti gelar asing dengan padanan setempat. Di atas kertas versi pertama lebih elegan. Saat dipentaskan versi kedua lebih mengundang tawa. Menjelang permintaan ketiga, penonton sudah mengantisipasi jawaban dan aktor cukup menarik napas.",
+    "id": "en-c2-18",
+    "vocab": [
+      [
+        "pun",
+        "permainan kata"
+      ],
+      [
+        "at the expense of",
+        "dengan mengorbankan"
+      ],
+      [
+        "fidelity",
+        "kesetiaan pada teks"
+      ],
+      [
+        "dramatic effect",
+        "efek pementasan"
+      ],
+      [
+        "clerk",
+        "juru tulis"
+      ],
+      [
+        "absurd",
+        "tidak masuk akal"
+      ],
+      [
+        "impeccably",
+        "secara sempurna"
+      ],
+      [
+        "retain",
+        "mempertahankan"
+      ],
+      [
+        "equivalent",
+        "padanan"
+      ],
+      [
+        "elegantly",
+        "dengan anggun"
+      ],
+      [
+        "anticipate",
+        "mengantisipasi"
+      ],
+      [
+        "draw breath",
+        "menarik napas"
+      ],
+      [
+        "repetition",
+        "pengulangan"
+      ],
+      [
+        "stubborn",
+        "keras kepala"
+      ],
+      [
+        "comic timing",
+        "pengaturan waktu untuk efek komedi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What might be lost even when every pun is reproduced?",
+        "options": [
+          "The literal presence of every play on words",
+          "The humour arising from the character’s determination to remain solemn",
+          "The ability to distinguish between the two translators"
+        ],
+        "key": "The humour arising from the character’s determination to remain solemn",
+        "why": "Kelucuan bergantung pada kesungguhan tokoh yang menolak melucu, bukan hanya permainan kata."
+      },
+      {
+        "prompt": "The adaptation remains faithful ___ the rhythm of the exchange.",
+        "options": [
+          "for",
+          "to",
+          "with"
+        ],
+        "key": "to",
+        "why": "Faithful to menyebut unsur yang dipertahankan oleh adaptasi."
+      },
+      {
+        "prompt": "Apa arti “pun” dalam topik ini?",
+        "options": [
+          "pengaturan waktu untuk efek komedi",
+          "permainan kata",
+          "mengantisipasi"
+        ],
+        "key": "permainan kata",
+        "why": "Dalam konteks kesetiaan terjemahan dan efek panggung, “pun” berarti permainan kata."
+      },
+      {
+        "prompt": "How does the second translator combine adaptation and repetition?",
+        "options": [
+          "By localising a title while keeping the response invariant",
+          "By varying the sentence but preserving the foreign title",
+          "By replacing the reply with a different joke each time"
+        ],
+        "key": "By localising a title while keeping the response invariant",
+        "why": "Gelar disesuaikan dengan audiens setempat tetapi respons dibuat identik."
+      },
+      {
+        "prompt": "Why might drawing breath alone elicit laughter?",
+        "options": [
+          "The audience has learnt to anticipate the recurring answer.",
+          "The audience is reading the translated script aloud.",
+          "The actor has abandoned the established pattern entirely."
+        ],
+        "key": "The audience has learnt to anticipate the recurring answer.",
+        "why": "Pengulangan membangun ekspektasi sehingga isyarat awal cukup memicu respons."
+      }
+    ],
+    "review": {
+      "prompt": "What would best test whether repetition supports a joke in performance?",
+      "options": [
+        "Compare audience reactions to otherwise equivalent rehearsals with fixed and varied wording.",
+        "Count the number of synonyms in the dictionary.",
+        "Ask readers to select the longest version."
+      ],
+      "key": "Compare audience reactions to otherwise equivalent rehearsals with fixed and varied wording.",
+      "why": "Perbandingan pementasan menguji dampak pengulangan dalam medium yang relevan."
+    },
+    "finalCheck": {
+      "prompt": "Which evaluation is most sensitive to the difference between page and stage?",
+      "options": [
+        "Variation may improve silent reading yet disrupt comic timing.",
+        "A translated title necessarily destroys every comic effect.",
+        "Elegance on the page guarantees laughter in performance."
+      ],
+      "key": "Variation may improve silent reading yet disrupt comic timing.",
+      "why": "Jawaban pertama mengakui bahwa keberhasilan dapat diukur berbeda menurut medium."
+    }
+  },
+  {
+    "title": "Argumen dari ketiadaan bukti",
+    "goal": "Menjelaskan kapan kesunyian catatan bermakna dan kapan tidak.",
+    "rule": "Argument from silence dan modal calibration",
+    "note": "Sebelum memakai ketiadaan dokumen sebagai bukti, tanyakan apakah peristiwa biasanya dicatat dan apakah catatan itu akan disimpan. Need not imply membantah keniscayaan, sedangkan cannot have happened menutup kemungkinan. Triangulasikan arsip dengan saksi sambil menjaga batas ingatan pribadi.",
+    "example": "A gap in the correspondence need not signal a break in contact.",
+    "exampleMeaning": "Kekosongan dalam surat-menyurat belum tentu berarti kontak terputus.",
+    "wrong": "No surviving letter proves that no one ever complained.",
+    "fixed": "The surviving letters alone do not establish how often workers complained.",
+    "tip": "Versi awal rawan dua tafsir tentang lingkup no dan klaim buktinya. Versi baru menyebut sumber sekaligus batas kesimpulan.",
+    "task": "Tulis evaluasi sumber 130–160 kata tentang arsip pabrik. Jelaskan jalur seleksi, batas kesaksian, dan satu sumber pembanding beserta keterbatasannya.",
+    "model": "The factory archive preserves decisions about record keeping as well as traces of working life. A letter addressed to a director had a route into permanent storage that a note handed to a supervisor lacked. The scarcity of complaints among surviving letters therefore tells us more about formal correspondence than about the workforce as a whole. The retired supervisor’s recollection supports the possibility of a separate channel, but his experience may have been confined to one department or period. I would compare the correspondence with minutes from workers’ meetings, looking for grievances that participants said they had already raised with supervisors. Those minutes would introduce their own bias towards issues considered suitable for collective discussion. Agreement across the sources would strengthen a claim about reporting practices without establishing a precise rate of dissatisfaction.",
+    "text": "The strongest objection to the archive isn't that it preserves too much. It's that, by presenting whatever happened to survive as representative, it may lend an accidental selection the authority of a deliberate one.",
+    "meaning": "Keberatan terkuat terhadap arsip itu bukan karena terlalu banyak menyimpan. Dengan menyajikan apa pun yang kebetulan tersisa sebagai sesuatu yang mewakili keseluruhan, arsip berisiko memberi pilihan kebetulan kewibawaan seperti hasil seleksi sengaja.",
+    "dictation": "An absence in the record need not imply an absence in practice.",
+    "reading": "A historian found almost no complaints about working conditions in the factory’s surviving correspondence. The company had preserved letters addressed to its directors but routinely discarded notes handed to supervisors on the workshop floor. A retired supervisor recalled receiving several such notes a week. His recollection cannot establish how common dissatisfaction was across the workforce. It does, however, suggest that the route by which a complaint travelled affected its chances of surviving in the archive.",
+    "translation": "Sejarawan hampir tidak menemukan keluhan kondisi kerja dalam surat pabrik yang masih tersimpan. Perusahaan menyimpan surat kepada direksi tetapi rutin membuang catatan yang diserahkan kepada penyelia di ruang kerja. Seorang mantan penyelia ingat menerima beberapa catatan semacam itu tiap minggu. Ingatannya tidak dapat memastikan seberapa luas ketidakpuasan pekerja. Namun, hal itu mengisyaratkan jalur penyampaian keluhan memengaruhi peluangnya bertahan di arsip.",
+    "id": "en-c2-19",
+    "vocab": [
+      [
+        "lend authority to",
+        "memberi kewibawaan pada"
+      ],
+      [
+        "archive",
+        "arsip"
+      ],
+      [
+        "representative",
+        "mewakili keseluruhan"
+      ],
+      [
+        "deliberate",
+        "disengaja"
+      ],
+      [
+        "correspondence",
+        "surat-menyurat"
+      ],
+      [
+        "surviving",
+        "masih tersimpan"
+      ],
+      [
+        "discard",
+        "membuang"
+      ],
+      [
+        "supervisor",
+        "penyelia"
+      ],
+      [
+        "workshop floor",
+        "area kerja produksi"
+      ],
+      [
+        "recollection",
+        "ingatan"
+      ],
+      [
+        "dissatisfaction",
+        "ketidakpuasan"
+      ],
+      [
+        "workforce",
+        "seluruh tenaga kerja"
+      ],
+      [
+        "in practice",
+        "dalam kenyataan"
+      ],
+      [
+        "preservation",
+        "pelestarian"
+      ],
+      [
+        "inference",
+        "penarikan kesimpulan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What danger does the speaker identify in the archive’s presentation?",
+        "options": [
+          "Preserving too many records inevitably distorts their content.",
+          "Accidental survival may be mistaken for considered selection.",
+          "A curated selection necessarily excludes every useful source."
+        ],
+        "key": "Accidental survival may be mistaken for considered selection.",
+        "why": "What happened to survive menyoroti proses kebetulan yang bisa disalahartikan sebagai seleksi representatif."
+      },
+      {
+        "prompt": "An absence of surviving complaints need not ___ an absence of dissatisfaction.",
+        "options": [
+          "to imply",
+          "imply",
+          "implies"
+        ],
+        "key": "imply",
+        "why": "Need not sebagai modal diikuti verba dasar dan menyangkal keharusan inferensi."
+      },
+      {
+        "prompt": "Apa arti “lend authority to” dalam topik ini?",
+        "options": [
+          "penarikan kesimpulan",
+          "dalam kenyataan",
+          "memberi kewibawaan pada"
+        ],
+        "key": "memberi kewibawaan pada",
+        "why": "Dalam konteks argumen dari ketiadaan bukti, “lend authority to” berarti memberi kewibawaan pada."
+      },
+      {
+        "prompt": "What feature of the factory’s record keeping most directly limits the inference?",
+        "options": [
+          "Retention depended on the route by which concerns were communicated.",
+          "The director retrospectively removed all critical passages.",
+          "The factory preserved all notes regardless of recipient."
+        ],
+        "key": "Retention depended on the route by which concerns were communicated.",
+        "why": "Surat kepada direksi disimpan sedangkan catatan ke penyelia dibuang. Jalur komunikasi memengaruhi peluang tersimpan."
+      },
+      {
+        "prompt": "What does the supervisor’s recollection support without establishing?",
+        "options": [
+          "The complete absence of written grievances",
+          "The exact proportion of dissatisfied employees",
+          "The existence of an underrepresented channel, without a reliable workforce-wide rate"
+        ],
+        "key": "The existence of an underrepresented channel, without a reliable workforce-wide rate",
+        "why": "Kesaksian menguatkan adanya jalur lain tetapi tidak menyediakan ukuran populasi keseluruhan."
+      }
+    ],
+    "review": {
+      "prompt": "What should be checked before treating a missing file as evidence that no incident occurred?",
+      "options": [
+        "Whether the archive has an attractive catalogue",
+        "Whether an incident would have generated a retained record",
+        "Whether a surviving file uses formal language"
+      ],
+      "key": "Whether an incident would have generated a retained record",
+      "why": "Ketiadaan jejak harus dinilai terhadap proses pembuatan dan penyimpanan catatan."
+    },
+    "finalCheck": {
+      "prompt": "When would silence in an archive provide stronger evidence of non-occurrence?",
+      "options": [
+        "When such events were routinely recorded and the relevant records reliably preserved",
+        "When only one participant’s recollection survives",
+        "When most informal reports were routinely discarded"
+      ],
+      "key": "When such events were routinely recorded and the relevant records reliably preserved",
+      "why": "Inferensi lebih kuat jika suatu peristiwa seharusnya menghasilkan catatan yang bertahan."
+    }
+  },
+  {
+    "title": "Proyek akhir • Membela keputusan di bawah ketidakpastian",
+    "goal": "Menggabungkan sumber, mengubah register, dan membela kebijakan yang dapat direvisi.",
+    "rule": "Synthesis, rebuttal dan revision criteria",
+    "note": "Pisahkan pengamatan dari penjelasan, lalu uji penjelasan saingan. Berikan argumen terbaik untuk kebijakan yang tidak kamu pilih. Usulkan pengujian yang menghormati kendala sumber daya dan jelaskan bukti yang akan mengubah keputusan. Saat menyampaikan hasil ke publik, pertahankan batas kepastian meski istilah teknis disederhanakan.",
+    "example": "Our recommendation is provisional and should be revisited if the disparity persists under comparable conditions.",
+    "exampleMeaning": "Rekomendasi kami bersifat sementara dan perlu ditinjau kembali bila perbedaan bertahan dalam kondisi sebanding.",
+    "wrong": "Since the panels differed, their criteria must be incompatible.",
+    "fixed": "The divergence may reflect different criteria, unequal access to the texts, or both.",
+    "tip": "Perbedaan hasil tidak mengidentifikasi satu penyebab. Versi revisi menyebut penjelasan alternatif yang dapat diuji.",
+    "task": "Tulis memo 280–320 kata berdasarkan bacaan penghargaan terjemahan. Gunakan angka kesepakatan, uraikan dua penjelasan, dan bela satu pilihan uji coba sesuai anggaran. Bahas keberatan terkuat dan kriteria revisi. Ringkas untuk publik dalam dua kalimat, lalu pertahankan usulan secara lisan selama empat menit.",
+    "model": "I recommend retaining a single published shortlist for one further cycle while extending the judging period so that both panels can assess the same complete works. Last year the panels agreed on only two of six titles. That divergence deserves attention, but it cannot by itself establish that professional and public judgements are incompatible. The translators had access to the originals and the complete translations. Readers encountered only opening chapters. An arresting opening may conceal an uneven ending, while a demanding opening may acquire significance only in retrospect. The strongest argument for publishing separate lists immediately is that readers deserve a visible voice even when their priorities differ from those of specialists. I accept that principle. My reservation is that separate lists might give a temporary difference in reading conditions the appearance of a permanent division in taste. For the pilot, I would extend the timetable rather than reduce the number of eligible books. Reducing the field might exclude precisely the unconventional titles on which the panels have most to teach each other. Both groups should receive the complete translations and the same supporting material. Where readers cannot assess the original language, the organisers should record that limitation rather than pretend that identical documents guarantee identical expertise. Before discussion, each judge should rank the books and explain two decisions in writing. The board could then examine both the overlap in rankings and the reasons given for disagreement. If substantial differences persist and the explanations consistently reveal distinct priorities, I would support two published lists in the following cycle. If the rankings converge, I would retain one list and publish contrasting commentaries alongside it. Either way, the organisers should disclose the pilot’s limits and invite the readers to respond before adopting a permanent policy.",
+    "text": "The temptation is to treat the disagreement as a choice between access and quality. I'd resist that framing until we've established whose access and which dimension of quality are actually at stake.",
+    "meaning": "Kita tergoda menganggap perselisihan ini sebagai pilihan antara akses dan mutu. Saya akan menolak kerangka itu sebelum jelas akses siapa dan aspek mutu mana yang sebenarnya dipertaruhkan.",
+    "dictation": "The recommendation must remain open to revision in the light of contrary evidence.",
+    "reading": "A translation prize is considering replacing its single published shortlist with two lists, one selected by professional translators and the other by readers. Last year the two groups agreed on only two of six titles. The translators valued stylistic precision, whereas readers frequently praised accessibility. Yet the readers had seen only opening chapters, while the translators had read complete works alongside the originals. A pilot with identical reading materials would require a smaller pool of books or a longer judging period. The organisers can afford one change, but not both.",
+    "translation": "Penghargaan terjemahan mempertimbangkan mengganti satu daftar finalis dengan dua daftar, pilihan penerjemah profesional dan pembaca. Tahun lalu kedua kelompok sepakat hanya pada dua dari enam judul. Penerjemah mengutamakan ketepatan gaya, sedangkan pembaca sering memuji kemudahan memahami teks. Namun, pembaca hanya melihat bab pembuka, sementara penerjemah membaca karya lengkap beserta naskah asli. Uji dengan bahan bacaan yang sama membutuhkan lebih sedikit buku atau periode penilaian lebih panjang. Penyelenggara hanya mampu membiayai salah satu perubahan.",
+    "id": "en-c2-20",
+    "vocab": [
+      [
+        "at stake",
+        "dipertaruhkan"
+      ],
+      [
+        "framing",
+        "cara membingkai persoalan"
+      ],
+      [
+        "dimension",
+        "aspek"
+      ],
+      [
+        "contrary evidence",
+        "bukti yang bertentangan"
+      ],
+      [
+        "shortlist",
+        "daftar finalis"
+      ],
+      [
+        "stylistic precision",
+        "ketepatan gaya"
+      ],
+      [
+        "accessibility",
+        "kemudahan dipahami"
+      ],
+      [
+        "alongside",
+        "berdampingan"
+      ],
+      [
+        "judging period",
+        "periode penjurian"
+      ],
+      [
+        "afford",
+        "mampu membiayai"
+      ],
+      [
+        "revision",
+        "peninjauan ulang"
+      ],
+      [
+        "in the light of",
+        "dengan mempertimbangkan"
+      ],
+      [
+        "pilot",
+        "uji coba"
+      ],
+      [
+        "pool of books",
+        "kumpulan buku kandidat"
+      ],
+      [
+        "resist",
+        "menolak"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What does the speaker want clarified before accepting the proposed trade-off?",
+        "options": [
+          "Which of the two values can be dismissed immediately",
+          "Which people and which aspects of quality the terms refer to",
+          "Whether the two labels have identical dictionary definitions"
+        ],
+        "key": "Which people and which aspects of quality the terms refer to",
+        "why": "Whose access dan which dimension meminta penentuan cakupan sebelum menerima pertentangan."
+      },
+      {
+        "prompt": "The policy should be reconsidered in the light ___ contradictory findings.",
+        "options": [
+          "for",
+          "to",
+          "of"
+        ],
+        "key": "of",
+        "why": "In the light of mengantar bukti atau keadaan yang perlu dipertimbangkan."
+      },
+      {
+        "prompt": "Apa arti “at stake” dalam topik ini?",
+        "options": [
+          "berdampingan",
+          "kumpulan buku kandidat",
+          "dipertaruhkan"
+        ],
+        "key": "dipertaruhkan",
+        "why": "Dalam konteks proyek akhir • membela keputusan di bawah ketidakpastian, “at stake” berarti dipertaruhkan."
+      },
+      {
+        "prompt": "Why is the overlap of two titles insufficient to establish incompatible tastes?",
+        "options": [
+          "The panels assessed materially different amounts of text.",
+          "Both panels examined identical chapters under identical conditions.",
+          "The identities of all judges were disclosed."
+        ],
+        "key": "The panels assessed materially different amounts of text.",
+        "why": "Perbedaan bahan bacaan memberi penjelasan saingan atas perbedaan penilaian."
+      },
+      {
+        "prompt": "Which proposal respects the stated resource constraint and directly tests the comparison?",
+        "options": [
+          "Keep unequal excerpts and infer expertise from title overlap alone.",
+          "Extend the judging period while retaining the current pool and equalising reading materials.",
+          "Extend the period and reduce the pool simultaneously."
+        ],
+        "key": "Extend the judging period while retaining the current pool and equalising reading materials.",
+        "why": "Pilihan pertama menggunakan satu perubahan yang mampu dibiayai dan menyamakan bahan penilaian."
+      }
+    ],
+    "review": {
+      "prompt": "Which distinction is essential when comparing two judging panels?",
+      "options": [
+        "The order of the judges’ surnames versus the order of the titles",
+        "The number of pages in the announcement versus its design",
+        "A difference in evidence available versus a difference in evaluative priorities"
+      ],
+      "key": "A difference in evidence available versus a difference in evaluative priorities",
+      "why": "Bahan yang berbeda dan preferensi yang berbeda dapat menghasilkan observasi sama sehingga perlu dibedakan."
+    },
+    "finalCheck": {
+      "prompt": "Which statement makes a recommendation genuinely revisable?",
+      "options": [
+        "Whatever the trial finds, publish two lists.",
+        "If rankings converge after equal reading access, retain one list and publish contrasting rationales.",
+        "Maintain the current system because it already exists."
+      ],
+      "key": "If rankings converge after equal reading access, retain one list and publish contrasting rationales.",
+      "why": "Kondisi yang dapat diamati dihubungkan dengan tindakan yang akan dipilih bila bukti berubah."
+    }
+  }
+]

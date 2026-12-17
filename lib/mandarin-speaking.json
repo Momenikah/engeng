@@ -1,0 +1,202 @@
+{
+  "zh-hsk7-9-1": {
+    "seconds": 60,
+    "prompt": "Sebagai editor, jelaskan mengapa dua kesimpulan ekstrem tentang banjir sama-sama lemah.",
+    "checks": [
+      "Saya menyebut kekosongan arsip selama 30 tahun.",
+      "Saya menjelaskan mengapa tahun banjir belum diketahui.",
+      "Saya membedakan bukti yang hilang dari bukti bahwa banjir tidak terjadi."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/1.mp3"
+  },
+  "zh-hsk7-9-2": {
+    "seconds": 60,
+    "prompt": "Jelaskan laporan pabrik tanpa melihat angka di teks. Gunakan 按…计算 dua kali.",
+    "checks": [
+      "Saya menyebut biaya satuan turun dari 10 ke 8 yuan.",
+      "Saya membandingkan biaya total 100.000 dan 120.000 yuan.",
+      "Saya menjelaskan peran kenaikan volume produksi sebesar 50 persen."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/2.mp3"
+  },
+  "zh-hsk7-9-3": {
+    "seconds": 40,
+    "prompt": "Tanggapi usul pembatasan minuman dingin dalam rapat warga.",
+    "checks": [
+      "Saya memisahkan korelasi dari sebab akibat.",
+      "Saya menjelaskan peran suhu dan jumlah pengunjung.",
+      "Saya mengusulkan perbandingan hari dengan jumlah wisatawan yang serupa."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/3.mp3"
+  },
+  "zh-hsk7-9-4": {
+    "seconds": 45,
+    "prompt": "Sebagai pemeriksa brosur, jelaskan apa yang perlu dikoreksi sebelum dicetak.",
+    "checks": [
+      "Saya menyebut 54 dari 60 peserta yang selesai.",
+      "Saya tidak mengasumsikan sikap 40 peserta lain.",
+      "Saya mengajukan pertanyaan netral tentang alasan berhenti."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/4.mp3"
+  },
+  "zh-hsk7-9-5": {
+    "seconds": 45,
+    "prompt": "Bela keputusan membuka sebagian kecil lapisan mural di depan kurator.",
+    "checks": [
+      "Saya membedakan tiga lapisan lukisan.",
+      "Saya menjelaskan risiko membuka seluruh lapisan tertua.",
+      "Saya menjelaskan manfaat bidang kecil bagi pengunjung."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/5.mp3"
+  },
+  "zh-hsk7-9-6": {
+    "seconds": 30,
+    "prompt": "Sampaikan balasan penerbit melalui telepon dengan bahasa hormat.",
+    "checks": [
+      "Saya memberi alasan jadwal penuh dengan 鉴于.",
+      "Saya menjaga sifat sementara penolakan dengan 尚难.",
+      "Saya mengundang pengiriman revisi tanpa menjamin penerbitan."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/6.mp3"
+  },
+  "zh-hsk7-9-7": {
+    "seconds": 40,
+    "prompt": "Laporkan insiden papan petunjuk kepada petugas kota tanpa menyindir.",
+    "checks": [
+      "Saya menyebut nama gang yang hilang.",
+      "Saya menyampaikan dampaknya bagi pendatang.",
+      "Saya menerangkan kritik di balik 周到 dengan nada netral."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/7.mp3"
+  },
+  "zh-hsk7-9-8": {
+    "seconds": 30,
+    "prompt": "Sampaikan perkembangan drainase dalam konferensi pers singkat.",
+    "checks": [
+      "Saya mengakui perbaikan saat hujan ringan.",
+      "Saya menjelaskan bahwa hujan lebat belum menguji fasilitas.",
+      "Saya membatasi klaim dengan 谈不上."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/8.mp3"
+  },
+  "zh-hsk7-9-9": {
+    "seconds": 30,
+    "prompt": "Terjemahkan pesan pembeli dari tugas menulis tanpa melihat contoh. Ulangi sekali dengan tempo rapat.",
+    "checks": [
+      "Saya mempertahankan kelonggaran tanggal kirim.",
+      "Saya menegaskan larangan menurunkan standar mutu.",
+      "Saya membedakan 可以商量 dan 不能降低 saat mengucapkannya."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/9.mp3"
+  },
+  "zh-hsk7-9-10": {
+    "seconds": 45,
+    "prompt": "Jelaskan prosedur pengajuan susulan kepada pemohon yang mengalami gangguan teknis.",
+    "checks": [
+      "Saya menyebut gangguan sistem dan bukti tangkapan layar.",
+      "Saya menghitung dua hari kerja sejak sistem pulih.",
+      "Saya menyebut siapa yang berwenang menerima permohonan."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/10.mp3"
+  },
+  "zh-hsk7-9-11": {
+    "seconds": 60,
+    "prompt": "Bandingkan makna kursi dan sumpit seolah sedang memandu klub sastra.",
+    "checks": [
+      "Saya menjelaskan kesan awal tentang kursi kosong.",
+      "Saya mengaitkan tempat sumpit dengan ingatan tentang nenek.",
+      "Saya mendukung tafsiran dengan detail dari kedua sumber."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/11.mp3"
+  },
+  "zh-hsk7-9-12": {
+    "seconds": 60,
+    "prompt": "Beri komentar sebagai editor yang menilai keandalan ingatan ketua rombongan.",
+    "checks": [
+      "Saya membandingkan ingatan rinci dan ingatan samar.",
+      "Saya menyebut apa yang dibuktikan tanda tangan.",
+      "Saya menyatakan batas bukti tentang niat ketua."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/12.mp3"
+  },
+  "zh-hsk7-9-13": {
+    "seconds": 45,
+    "prompt": "Usulkan dua kemungkinan lanjutan cerita di depan pintu.",
+    "checks": [
+      "Saya mengaitkan latihan meminta maaf dengan kesiapan mengetuk.",
+      "Saya menjelaskan kemungkinan lain dari kertas yang basah.",
+      "Saya menandai dugaan dengan 或许 atau 也可能."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/13.mp3"
+  },
+  "zh-hsk7-9-14": {
+    "seconds": 60,
+    "prompt": "Pandulah pendengar mengikuti pergantian adegan melalui bunyi lonceng.",
+    "checks": [
+      "Saya mengurutkan pagi, siang, dan menjelang malam.",
+      "Saya menghubungkan pembelian terakhir dengan kukusan kosong.",
+      "Saya membiarkan pemilik uang logam tetap tidak diketahui."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/14.mp3"
+  },
+  "zh-hsk7-9-15": {
+    "seconds": 45,
+    "prompt": "Tutup bacaan dan ceritakan kembali tiga tahap perjalanan Dokter Lin.",
+    "checks": [
+      "Saya mempertahankan jeda sepekan tanpa jawaban.",
+      "Saya menceritakan serah terima dan kunjungan pasien.",
+      "Saya menyebut keberangkatan tanpa menduga motifnya."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/15.mp3"
+  },
+  "zh-hsk7-9-16": {
+    "seconds": 60,
+    "prompt": "Koreksi klaim perubahan pikiran responden dan usulkan desain survei lanjutan.",
+    "checks": [
+      "Saya membedakan mau mencoba dan mau membayar.",
+      "Saya menyatakan selisih 40 poin persentase.",
+      "Saya mengusulkan pertanyaan yang sama untuk orang yang sama."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/16.mp3"
+  },
+  "zh-hsk7-9-17": {
+    "seconds": 60,
+    "prompt": "Jelaskan kepada kedua pihak mengapa hitungan durasi masing-masing masuk akal.",
+    "checks": [
+      "Saya membedakan tanggal kontrak dan awal pekerjaan.",
+      "Saya menunjukkan waktu tunggu naik 15 hari dan pengerjaan turun 10 hari.",
+      "Saya menyimpulkan total waktu naik dari 50 ke 55 hari."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/17.mp3"
+  },
+  "zh-hsk7-9-18": {
+    "seconds": 60,
+    "prompt": "Bantah usulan mengganti seluruh kelas dengan video tanpa mengabaikan manfaatnya.",
+    "checks": [
+      "Saya mengakui manfaat menonton ulang.",
+      "Saya memberi contoh keterampilan yang memerlukan jawaban spontan.",
+      "Saya mengajukan solusi yang menggabungkan kedua metode."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/18.mp3"
+  },
+  "zh-hsk7-9-19": {
+    "seconds": 45,
+    "prompt": "Bacakan keputusan sementara sebagai moderator dengar pendapat.",
+    "checks": [
+      "Saya membedakan pukul delapan dan pukul sembilan malam.",
+      "Saya menyatakan kewajiban pedagang dan konsesi warga.",
+      "Saya menyebut masa uji sebulan serta peninjauan keluhan bersama."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/19.mp3"
+  },
+  "zh-hsk7-9-20": {
+    "seconds": 120,
+    "prompt": "Presentasikan sintesis dan rekomendasi dalam Mandarin. Setelah waktu habis, terjemahkan inti rekomendasi ke bahasa Indonesia.",
+    "checks": [
+      "Saya membedakan 8.000 dokumen tersedia dari 6.000 tambahan.",
+      "Saya menyatakan 15 persen sebagai hasil sampel, lalu menanggapi satu keberatan.",
+      "Saya mengusulkan ukuran keberhasilan dan mengalihbahasakan rekomendasi utama."
+    ],
+    "audio": "/materials/zh-hsk7-9/model/20.mp3"
+  }
+}

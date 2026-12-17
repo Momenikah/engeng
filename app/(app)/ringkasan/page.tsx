@@ -101,12 +101,12 @@ export default async function RingkasanPage({
             Belum ada aktivitas pada rentang ini
           </p>
           <p className="muted mx-auto mt-1 max-w-sm text-sm">
-            Buka satu materi atau kerjakan satu paket latihan soal — rekapnya
+            Selesaikan satu materi atau kerjakan satu paket latihan soal — rekapnya
             akan langsung muncul di sini.
           </p>
           <div className="mt-5 flex justify-center gap-2">
             <Link href="/materials" className="btn btn-primary">
-              Buka Video Pelajaran
+              Buka Materi
             </Link>
             <Link href="/quiz" className="btn btn-ghost">
               Latihan soal
@@ -236,13 +236,13 @@ export default async function RingkasanPage({
             <section className="card p-5">
               <h2 className="mb-1 font-semibold">Belum dipelajari</h2>
               <p className="muted mb-4 text-sm">
-                {s.notStudied.length} materi berikut belum pernah kamu buka.
+                {s.notStudied.length} materi berikut belum kamu selesaikan.
               </p>
               <div className="flex flex-wrap gap-2">
                 {s.notStudied.map((m) => (
                   <Link
                     key={m.id}
-                    href={`/materials?q=${encodeURIComponent(m.title)}`}
+                    href={m.url}
                     className="rounded-lg border px-3 py-2 text-sm transition-colors hover:border-[var(--line-strong)]"
                     style={{ borderColor: "var(--line)" }}
                   >

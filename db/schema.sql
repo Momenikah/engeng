@@ -83,7 +83,7 @@ create table if not exists learning_audio (
   owner_id uuid not null references users(id) on delete cascade,
   title text not null,
   text text not null,
-  language text not null check (language in ('en','zh','ja','ar','ko')),
+  language text not null,
   voice text not null,
   model text not null,
   speed double precision not null,
@@ -91,4 +91,8 @@ create table if not exists learning_audio (
   context text not null default '',
   created_at timestamptz not null default now()
 );
+-- Update the existing constraint and fresh installations atomically.
+alter table learning_audio
+  drop constraint if exists learning_audio_language_check,
+  add constraint learning_audio_language_check check (language in ('en','zh','ja','ar','ko','de','nl','tr'));
 create index if not exists learning_audio_owner_idx on learning_audio(owner_id, created_at desc);

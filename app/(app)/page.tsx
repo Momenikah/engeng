@@ -35,13 +35,13 @@ export default async function DashboardPage() {
   const nextQuiz = QUIZZES.find((q) => !done.has(q.id));
 
   const tiles = [
-    ...(Object.keys(counts) as MaterialKind[]).map((k) => ({
+    ...(Object.keys(counts) as MaterialKind[]).filter(k => counts[k] > 0).map((k) => ({
       key: k,
       icon: KIND_ICON[k],
       color: KIND_COLOR[k],
       value: counts[k],
       label: KIND_LABEL[k],
-      href: `/materials?kind=${k}`,
+      href: "/materials",
     })),
     {
       key: "quiz",
@@ -58,11 +58,11 @@ export default async function DashboardPage() {
       <header>
         <h1 className="page-title">Halo, {me.fullName} 👋</h1>
         <p className="muted text-sm">
-          Semua materi dan latihan soal sudah tersedia — tinggal dipakai.
+          Lanjutkan belajar atau pilih paket soal untuk menguji kemampuanmu.
         </p>
       </header>
 
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3">
         {tiles.map((t, i) => (
           <Link
             key={t.key}
@@ -126,7 +126,7 @@ export default async function DashboardPage() {
             {MATERIALS.slice(0, 5).map((m) => (
               <li key={m.id}>
                 <Link
-                  href="/materials"
+                  href={m.url}
                   className="flex items-center gap-3 rounded-lg px-2 py-2 text-sm transition-colors hover:bg-[var(--bg-soft)]"
                 >
                   <span

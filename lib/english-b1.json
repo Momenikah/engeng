@@ -1,0 +1,3062 @@
+[
+  {
+    "title": "Dulu dan sekarang",
+    "goal": "Menjelaskan perubahan kebiasaan dan lingkungan.",
+    "rule": "Used to dan simple past",
+    "note": "Gunakan used to + kata kerja dasar untuk kebiasaan atau keadaan lama yang kini berubah. Simple past juga bisa menyatakan kejadian tunggal. Bedakan I used to walk yang berarti dulu biasa berjalan dan I’m used to walking yang berarti sudah terbiasa berjalan.",
+    "example": "Did you use to live near the station?",
+    "exampleMeaning": "Apakah dulu kamu tinggal dekat stasiun?",
+    "wrong": "I didn’t used to drive.",
+    "fixed": "I didn’t use to drive.",
+    "tip": "Sesudah did atau didn’t gunakan use, karena did sudah menandai waktu lampau.",
+    "task": "Bandingkan lingkungan masa kecil dengan keadaan sekarang. Sebutkan satu perubahan positif dan satu hal yang dirindukan.",
+    "model": "I used to live above a noisy shop. We didn’t use to have a garden. Now I grow flowers near my front door, but I miss talking to customers after school.",
+    "text": "I used to spend hours in traffic. Since I moved closer to work, I walk there in ten minutes. I still miss my old neighbours, though.",
+    "meaning": "Dulu saya menghabiskan berjam-jam di tengah kemacetan. Sejak pindah ke dekat kantor, saya berjalan ke sana dalam sepuluh menit. Namun, saya masih merindukan tetangga lama.",
+    "dictation": "We used to share a small office.",
+    "reading": "When I was a child, our street used to be full of cars. Parents worried about traffic, so few children played outside. Last spring the council agreed to close the street to cars for two hours every Sunday. At first, some residents complained about parking. Now even those neighbours bring chairs outside and chat while the children play.",
+    "translation": "Saat saya kecil, jalan kami dulu penuh mobil. Orang tua khawatir dengan lalu lintas sehingga hanya sedikit anak bermain di luar. Musim semi lalu pemerintah setempat setuju menutup jalan itu bagi mobil selama dua jam setiap Minggu. Awalnya beberapa warga mengeluhkan parkir. Sekarang bahkan tetangga itu membawa kursi ke luar dan mengobrol sambil anak-anak bermain.",
+    "id": "en-b1-1",
+    "vocab": [
+      [
+        "traffic",
+        "lalu lintas"
+      ],
+      [
+        "used to",
+        "dulu biasa"
+      ],
+      [
+        "neighbour",
+        "tetangga"
+      ],
+      [
+        "move house",
+        "pindah rumah"
+      ],
+      [
+        "council",
+        "pemerintah setempat"
+      ],
+      [
+        "resident",
+        "warga"
+      ],
+      [
+        "complain",
+        "mengeluh"
+      ],
+      [
+        "parking",
+        "parkir"
+      ],
+      [
+        "at first",
+        "awalnya"
+      ],
+      [
+        "miss",
+        "merindukan"
+      ],
+      [
+        "though",
+        "meskipun begitu"
+      ],
+      [
+        "worry",
+        "khawatir"
+      ],
+      [
+        "agree",
+        "setuju"
+      ],
+      [
+        "chat",
+        "mengobrol"
+      ],
+      [
+        "spring",
+        "musim semi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang masih dirindukan setelah pindah?",
+        "options": [
+          "Perjalanan panjang",
+          "Tetangga lama",
+          "Kantor lama"
+        ],
+        "key": "Tetangga lama",
+        "why": "Though memperkenalkan hal yang tetap dirindukan meski perjalanan kini lebih singkat."
+      },
+      {
+        "prompt": "We ___ live above a shop, but now we live near the sea.",
+        "options": [
+          "are used",
+          "used to",
+          "use to"
+        ],
+        "key": "used to",
+        "why": "Used to diikuti bentuk dasar live untuk kondisi lama."
+      },
+      {
+        "prompt": "Apa arti “traffic” dalam topik ini?",
+        "options": [
+          "awalnya",
+          "khawatir",
+          "lalu lintas"
+        ],
+        "key": "lalu lintas",
+        "why": "Dalam konteks dulu dan sekarang, “traffic” berarti lalu lintas."
+      },
+      {
+        "prompt": "Kapan mobil dilarang melewati jalan itu?",
+        "options": [
+          "Dua jam setiap Minggu",
+          "Sepanjang akhir pekan",
+          "Setiap pagi"
+        ],
+        "key": "Dua jam setiap Minggu",
+        "why": "For two hours menunjukkan durasi dan every Sunday menunjukkan frekuensi."
+      },
+      {
+        "prompt": "Apa bukti sikap warga yang keberatan mulai berubah?",
+        "options": [
+          "Mereka menjual mobil",
+          "Mereka menolak duduk di jalan",
+          "Mereka ikut mengobrol di luar"
+        ],
+        "key": "Mereka ikut mengobrol di luar",
+        "why": "Even those neighbours merujuk pada warga yang awalnya mengeluh."
+      }
+    ],
+    "review": {
+      "prompt": "I’m used to working late. Apa maknanya?",
+      "options": [
+        "Saya sudah terbiasa bekerja hingga larut",
+        "Saya dulu bekerja hingga larut tetapi sekarang tidak",
+        "Saya baru akan mulai bekerja"
+      ],
+      "key": "Saya sudah terbiasa bekerja hingga larut",
+      "why": "Be used to + bentuk -ing menunjukkan keadaan sudah terbiasa."
+    },
+    "finalCheck": {
+      "prompt": "Did your parents ___ work together?",
+      "options": [
+        "were used to",
+        "used to",
+        "use to"
+      ],
+      "key": "use to",
+      "why": "Sesudah did, gunakan use to tanpa akhiran d."
+    }
+  },
+  {
+    "title": "Perjalanan karier",
+    "goal": "Membedakan keadaan yang berlanjut dari peristiwa yang selesai.",
+    "rule": "Present perfect dan simple past",
+    "note": "Gunakan have atau has + bentuk ketiga untuk keadaan yang dimulai dahulu dan masih berlaku. Since menandai titik awal, for menyatakan durasi. Gunakan simple past dengan waktu yang sudah selesai seperti last month.",
+    "example": "I joined in May and have worked here ever since.",
+    "exampleMeaning": "Saya bergabung pada bulan Mei dan bekerja di sini sejak saat itu.",
+    "wrong": "She has worked here since three years.",
+    "fixed": "She has worked here for three years.",
+    "tip": "Three years menyatakan durasi. Gunakan since jika acuannya titik awal seperti 2022.",
+    "task": "Ceritakan awal suatu pekerjaan atau hobi, berapa lama berlangsung, dan satu pencapaian pada waktu tertentu.",
+    "model": "I joined the drama club in June. I’ve been a member for six months. Last week I played the main character for the first time, and my parents came to watch.",
+    "text": "I've worked at the bookshop for three years. I started as a weekend assistant, but last month I became responsible for ordering new books.",
+    "meaning": "Saya sudah bekerja di toko buku selama tiga tahun. Awalnya saya asisten akhir pekan, tetapi bulan lalu saya mulai bertanggung jawab memesan buku baru.",
+    "dictation": "She has lived here since March.",
+    "reading": "Our local radio station has been on air since two thousand and twelve. At first, it only broadcast music. Five years ago, a listener suggested a weekly programme about local jobs. The programme has helped dozens of people find work since then. Last Friday, a former listener returned to the studio to offer a job at her own company.",
+    "translation": "Stasiun radio lokal kami mengudara sejak 2012. Awalnya hanya menyiarkan musik. Lima tahun lalu, seorang pendengar mengusulkan acara mingguan tentang pekerjaan lokal. Sejak itu acara tersebut membantu puluhan orang mendapat pekerjaan. Jumat lalu, seorang mantan pendengar kembali ke studio untuk menawarkan pekerjaan di perusahaannya sendiri.",
+    "id": "en-b1-2",
+    "vocab": [
+      [
+        "responsible for",
+        "bertanggung jawab atas"
+      ],
+      [
+        "assistant",
+        "asisten"
+      ],
+      [
+        "order",
+        "memesan"
+      ],
+      [
+        "since",
+        "sejak"
+      ],
+      [
+        "on air",
+        "mengudara"
+      ],
+      [
+        "broadcast",
+        "menyiarkan"
+      ],
+      [
+        "listener",
+        "pendengar"
+      ],
+      [
+        "suggest",
+        "mengusulkan"
+      ],
+      [
+        "weekly",
+        "mingguan"
+      ],
+      [
+        "dozens of",
+        "puluhan"
+      ],
+      [
+        "former",
+        "mantan"
+      ],
+      [
+        "company",
+        "perusahaan"
+      ],
+      [
+        "offer",
+        "menawarkan"
+      ],
+      [
+        "local",
+        "setempat"
+      ],
+      [
+        "until now",
+        "hingga sekarang"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa tanggung jawab baru pegawai toko buku?",
+        "options": [
+          "Menyiar di radio",
+          "Melayani hanya pada akhir pekan",
+          "Memesan buku"
+        ],
+        "key": "Memesan buku",
+        "why": "Last month memperkenalkan perubahan peran menjadi responsible for ordering new books."
+      },
+      {
+        "prompt": "I’ve worked here ___ September.",
+        "options": [
+          "for",
+          "since",
+          "during all"
+        ],
+        "key": "since",
+        "why": "September menjadi titik awal keadaan yang masih berlanjut."
+      },
+      {
+        "prompt": "Apa arti “responsible for” dalam topik ini?",
+        "options": [
+          "bertanggung jawab atas",
+          "pendengar",
+          "setempat"
+        ],
+        "key": "bertanggung jawab atas",
+        "why": "Dalam konteks perjalanan karier, “responsible for” berarti bertanggung jawab atas."
+      },
+      {
+        "prompt": "Siapa pencetus acara lowongan kerja?",
+        "options": [
+          "Seorang pendengar",
+          "Penyiar musik",
+          "Pemilik radio"
+        ],
+        "key": "Seorang pendengar",
+        "why": "A listener suggested berarti gagasan berasal dari pendengar."
+      },
+      {
+        "prompt": "Apa tujuan mantan pendengar kembali ke studio?",
+        "options": [
+          "Melamar sebagai penyiar",
+          "Menawarkan pekerjaan",
+          "Meminta program dihentikan"
+        ],
+        "key": "Menawarkan pekerjaan",
+        "why": "To offer a job menunjukkan tujuan kedatangannya."
+      }
+    ],
+    "review": {
+      "prompt": "How long ___ your current manager? (kenal hingga sekarang)",
+      "options": [
+        "did you knew",
+        "have you been knowing",
+        "have you known"
+      ],
+      "key": "have you known",
+      "why": "Know merupakan kata kerja keadaan dan biasanya memakai present perfect simple."
+    },
+    "finalCheck": {
+      "prompt": "We ___ the company in 2018 and still work here.",
+      "options": [
+        "join",
+        "joined",
+        "have joined"
+      ],
+      "key": "joined",
+      "why": "In 2018 menyatakan waktu lampau yang sudah selesai."
+    }
+  },
+  {
+    "title": "Laporan perkembangan proyek",
+    "goal": "Menekankan proses, durasi, dan hasil yang terukur.",
+    "rule": "Present perfect continuous",
+    "note": "Pakai have atau has been + bentuk -ing untuk proses yang berlangsung hingga sekarang atau baru berhenti dengan dampak yang masih tampak. Gunakan present perfect simple untuk menghitung hasil selesai. Kata keadaan seperti know biasanya memakai bentuk simple.",
+    "example": "I’ve been writing all morning. I’ve finished three pages.",
+    "exampleMeaning": "Saya menulis sepanjang pagi. Tiga halaman sudah selesai.",
+    "wrong": "He has been work since noon.",
+    "fixed": "He has been working since noon.",
+    "tip": "Been dalam pola continuous perlu diikuti bentuk -ing. Bedakan kegiatan dengan jumlah hasilnya.",
+    "task": "Kirim kabar kepada tim. Sebutkan durasi kerja, dua hasil terukur, dan hal yang belum selesai.",
+    "model": "We’ve been preparing the exhibition for a month. We’ve printed thirty photographs and invited five schools. We’re still waiting for permission to use the hall.",
+    "text": "My hands are covered in paint because I've been decorating the kitchen all morning. I've finished two walls, but the ceiling still needs another coat.",
+    "meaning": "Tangan saya penuh cat karena saya mengecat dapur sepanjang pagi. Dua dinding sudah selesai, tetapi langit-langit masih perlu satu lapisan lagi.",
+    "dictation": "They have been working since sunrise.",
+    "reading": "For the past six weeks, volunteers have been turning an empty shop into a reading room. They have collected more than four hundred books and built six shelves. The opening was planned for Saturday. However, rain has been coming through the roof, so the team has decided to delay the opening until the building is dry.",
+    "translation": "Selama enam minggu terakhir, para relawan mengubah toko kosong menjadi ruang baca. Mereka telah mengumpulkan lebih dari 400 buku dan membuat enam rak. Pembukaan direncanakan hari Sabtu. Namun, air hujan terus masuk melalui atap sehingga tim memutuskan menunda pembukaan sampai bangunan kering.",
+    "id": "en-b1-3",
+    "vocab": [
+      [
+        "ceiling",
+        "langit-langit"
+      ],
+      [
+        "paint",
+        "cat"
+      ],
+      [
+        "decorate",
+        "mendekorasi"
+      ],
+      [
+        "coat",
+        "lapisan cat"
+      ],
+      [
+        "volunteer",
+        "relawan"
+      ],
+      [
+        "empty",
+        "kosong"
+      ],
+      [
+        "collect",
+        "mengumpulkan"
+      ],
+      [
+        "shelf",
+        "rak"
+      ],
+      [
+        "opening",
+        "pembukaan"
+      ],
+      [
+        "delay",
+        "menunda"
+      ],
+      [
+        "roof",
+        "atap"
+      ],
+      [
+        "dry",
+        "kering"
+      ],
+      [
+        "turn into",
+        "mengubah menjadi"
+      ],
+      [
+        "progress",
+        "kemajuan"
+      ],
+      [
+        "recently",
+        "belakangan ini"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagian dapur mana yang perlu dicat lagi?",
+        "options": [
+          "Lantai",
+          "Dua dinding",
+          "Langit-langit"
+        ],
+        "key": "Langit-langit",
+        "why": "Another coat berarti satu lapisan tambahan pada ceiling."
+      },
+      {
+        "prompt": "Why are your hands dirty? I ___ in the garden all morning.",
+        "options": [
+          "am work",
+          "have been working",
+          "have been work"
+        ],
+        "key": "have been working",
+        "why": "Kegiatan sepanjang pagi meninggalkan dampak yang masih tampak."
+      },
+      {
+        "prompt": "Apa arti “ceiling” dalam topik ini?",
+        "options": [
+          "pembukaan",
+          "langit-langit",
+          "lapisan cat"
+        ],
+        "key": "langit-langit",
+        "why": "Dalam konteks laporan perkembangan proyek, “ceiling” berarti langit-langit."
+      },
+      {
+        "prompt": "Hasil kerja mana yang sudah selesai?",
+        "options": [
+          "Atap selesai diperbaiki",
+          "Pembukaan telah berlangsung",
+          "Enam rak telah dibuat"
+        ],
+        "key": "Enam rak telah dibuat",
+        "why": "Have built six shelves menyebut hasil konkret."
+      },
+      {
+        "prompt": "Apa syarat agar ruang baca dapat dibuka?",
+        "options": [
+          "Koleksi mencapai seribu buku",
+          "Toko sebelah tutup",
+          "Bangunannya sudah kering"
+        ],
+        "key": "Bangunannya sudah kering",
+        "why": "Until the building is dry menetapkan batas penundaan."
+      }
+    ],
+    "review": {
+      "prompt": "Your shoes are muddy. Where ___?",
+      "options": [
+        "you have been walking",
+        "have you been walking",
+        "have you walking"
+      ],
+      "key": "have you been walking",
+      "why": "Bukti kondisi sepatu saat ini mendukung pertanyaan tentang kegiatan yang baru berlangsung."
+    },
+    "finalCheck": {
+      "prompt": "Pilih bentuk yang menekankan jumlah laporan yang selesai hingga kini.",
+      "options": [
+        "I’ve written five reports.",
+        "I’ve been write five reports.",
+        "I write five reports yesterday."
+      ],
+      "key": "I’ve written five reports.",
+      "why": "Have written dan jumlah five menekankan hasil yang sudah selesai."
+    }
+  },
+  {
+    "title": "Menyusun urutan kejadian",
+    "goal": "Menceritakan latar, kejadian utama, dan peristiwa sebelumnya.",
+    "rule": "Past perfect dalam narasi",
+    "note": "Gunakan was atau were + bentuk -ing untuk latar. Simple past menggerakkan cerita. Untuk melihat kembali kejadian yang sudah selesai sebelum titik lampau itu, gunakan had + bentuk ketiga. Setelah urutan jelas, lanjutkan cerita dengan simple past.",
+    "example": "When I called, the office had already closed.",
+    "exampleMeaning": "Ketika saya menelepon, kantor sudah tutup.",
+    "wrong": "The bus had went before I got there.",
+    "fixed": "The bus had gone before I got there.",
+    "tip": "Setelah had gunakan gone, bentuk ketiga go. Went adalah bentuk lampau sederhana.",
+    "task": "Tuliskan kisah kehilangan barang. Mulai dari saat kamu sadar barang hilang, lalu jelaskan kejadian sebelumnya dan penyelesaiannya.",
+    "model": "I was getting on the train when I noticed my bag was missing. I had put it under a seat in the waiting room. I ran back and found it there.",
+    "text": "By the time we reached the cinema, the film had already started. We had bought tickets online, so at least we didn't have to queue.",
+    "meaning": "Saat kami tiba di bioskop, film sudah mulai. Kami sudah membeli tiket daring sehingga setidaknya kami tidak perlu mengantre.",
+    "dictation": "The train had left before we arrived.",
+    "reading": "I was walking towards the bus stop when I realised I had left my camera in the café. I ran back, but the waiter had already cleared my table. Just as I was about to leave, he called my name. He had recognised me from a photograph on the camera and had put it somewhere safe.",
+    "translation": "Saya sedang menuju halte ketika sadar kamera saya tertinggal di kafe. Saya berlari kembali, tetapi pelayan sudah membersihkan meja saya. Tepat saat saya hendak pergi, ia memanggil nama saya. Ia mengenali saya dari foto di kamera dan sudah menyimpannya di tempat aman.",
+    "id": "en-b1-4",
+    "vocab": [
+      [
+        "queue",
+        "mengantre"
+      ],
+      [
+        "by the time",
+        "pada saat"
+      ],
+      [
+        "at least",
+        "setidaknya"
+      ],
+      [
+        "reach",
+        "tiba di"
+      ],
+      [
+        "realise",
+        "menyadari"
+      ],
+      [
+        "clear a table",
+        "membereskan meja"
+      ],
+      [
+        "recognise",
+        "mengenali"
+      ],
+      [
+        "safe",
+        "aman"
+      ],
+      [
+        "be about to",
+        "akan segera"
+      ],
+      [
+        "towards",
+        "menuju"
+      ],
+      [
+        "waiter",
+        "pelayan"
+      ],
+      [
+        "already",
+        "sudah"
+      ],
+      [
+        "leave behind",
+        "meninggalkan tanpa sengaja"
+      ],
+      [
+        "earlier",
+        "lebih awal"
+      ],
+      [
+        "afterwards",
+        "setelah itu"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa keuntungan membeli tiket bioskop secara daring?",
+        "options": [
+          "Film menunggu mereka",
+          "Tidak perlu mengantre",
+          "Mendapat potongan harga"
+        ],
+        "key": "Tidak perlu mengantre",
+        "why": "At least menunjukkan satu keuntungan meskipun mereka terlambat."
+      },
+      {
+        "prompt": "By the time we arrived, the guests ___ already left.",
+        "options": [
+          "are",
+          "were",
+          "had"
+        ],
+        "key": "had",
+        "why": "Had left menunjukkan kejadian yang lebih dahulu selesai."
+      },
+      {
+        "prompt": "Apa arti “queue” dalam topik ini?",
+        "options": [
+          "meninggalkan tanpa sengaja",
+          "menyadari",
+          "mengantre"
+        ],
+        "key": "mengantre",
+        "why": "Dalam konteks menyusun urutan kejadian, “queue” berarti mengantre."
+      },
+      {
+        "prompt": "Kapan narator sadar kameranya tertinggal?",
+        "options": [
+          "Saat baru masuk kafe",
+          "Setelah naik bus",
+          "Saat berjalan menuju halte"
+        ],
+        "key": "Saat berjalan menuju halte",
+        "why": "Was walking towards the bus stop adalah latar ketika ia sadar."
+      },
+      {
+        "prompt": "Bagaimana pelayan mengenali pemilik kamera?",
+        "options": [
+          "Membaca kartu nama",
+          "Melihat foto di kamera",
+          "Menelepon halte"
+        ],
+        "key": "Melihat foto di kamera",
+        "why": "From a photograph menunjukkan sumber informasi pelayan."
+      }
+    ],
+    "review": {
+      "prompt": "When I got home, my flatmate had cooked dinner. Mana yang lebih dahulu?",
+      "options": [
+        "Saya sampai di rumah",
+        "Teman serumah selesai memasak",
+        "Kami makan bersama"
+      ],
+      "key": "Teman serumah selesai memasak",
+      "why": "Had cooked menunjukkan tindakan yang selesai sebelum kepulangan."
+    },
+    "finalCheck": {
+      "prompt": "I opened the box and saw that someone ___ the glass before delivery.",
+      "options": [
+        "has break",
+        "was break",
+        "had broken"
+      ],
+      "key": "had broken",
+      "why": "Kerusakan terjadi sebelum kotak dibuka dan memakai had broken."
+    }
+  },
+  {
+    "title": "Setuju tanpa mengabaikan perbedaan",
+    "goal": "Mengakui alasan lawan bicara dan menawarkan jalan tengah.",
+    "rule": "Agree with, agree on dan agree to",
+    "note": "Gunakan agree with untuk orang atau pendapat, agree on untuk hal yang disepakati bersama, dan agree to + kata kerja untuk tindakan yang disetujui. Awali sanggahan dengan I see your point lalu beri alasan atau usulan.",
+    "example": "We agree on the goal, but I disagree with the plan.",
+    "exampleMeaning": "Kita sepakat tentang tujuannya, tetapi saya tidak setuju dengan rencananya.",
+    "wrong": "I am agree with your idea.",
+    "fixed": "I agree with your idea.",
+    "tip": "Agree adalah kata kerja, jadi tidak memerlukan am. Untuk bentuk negatif gunakan don’t agree.",
+    "task": "Tanggapi usul menghapus semua tugas kelompok. Akui satu kendala, pertahankan satu manfaat, dan usulkan kompromi.",
+    "model": "I see your point about different schedules. However, group tasks teach us to listen to others. Why don’t we keep one group project and let students choose their meeting times?",
+    "text": "I see your point about the price, but I think the later train is worth the extra cost. We won't need to take a taxi to the station.",
+    "meaning": "Saya memahami pendapatmu soal harga, tetapi menurut saya kereta yang lebih siang sepadan dengan biaya tambahannya. Kita tidak perlu naik taksi ke stasiun.",
+    "dictation": "I agree with you about the cost.",
+    "reading": "Some students want our college café to stop selling hot food and offer cheaper sandwiches instead. I understand why price matters. However, many students travel a long way and depend on a hot lunch. In my view, the café should keep one affordable hot dish each day and offer a wider choice of sandwiches.",
+    "translation": "Sebagian mahasiswa ingin kafe kampus berhenti menjual makanan panas dan menggantinya dengan roti lapis yang lebih murah. Saya paham pentingnya harga. Namun, banyak mahasiswa menempuh perjalanan jauh dan mengandalkan makan siang hangat. Menurut saya, kafe sebaiknya tetap menawarkan satu hidangan panas terjangkau setiap hari dan memperbanyak pilihan roti lapis.",
+    "id": "en-b1-5",
+    "vocab": [
+      [
+        "worth",
+        "sepadan dengan"
+      ],
+      [
+        "extra cost",
+        "biaya tambahan"
+      ],
+      [
+        "point",
+        "pendapat"
+      ],
+      [
+        "in my view",
+        "menurut saya"
+      ],
+      [
+        "college",
+        "perguruan tinggi"
+      ],
+      [
+        "instead",
+        "sebagai gantinya"
+      ],
+      [
+        "matter",
+        "penting"
+      ],
+      [
+        "depend on",
+        "mengandalkan"
+      ],
+      [
+        "affordable",
+        "terjangkau"
+      ],
+      [
+        "dish",
+        "hidangan"
+      ],
+      [
+        "choice",
+        "pilihan"
+      ],
+      [
+        "agree with",
+        "setuju dengan"
+      ],
+      [
+        "disagree",
+        "tidak setuju"
+      ],
+      [
+        "reason",
+        "alasan"
+      ],
+      [
+        "alternative",
+        "pilihan lain"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa tiket yang lebih mahal dianggap sepadan?",
+        "options": [
+          "Bisa memilih tempat duduk",
+          "Termasuk makanan",
+          "Mereka tidak perlu naik taksi"
+        ],
+        "key": "Mereka tidak perlu naik taksi",
+        "why": "Penghematan biaya menuju stasiun menjadi alasan menerima harga tiket lebih tinggi."
+      },
+      {
+        "prompt": "I agree ___ your opinion on the price.",
+        "options": [
+          "with",
+          "at",
+          "to do"
+        ],
+        "key": "with",
+        "why": "Agree with dipakai untuk pendapat atau orang."
+      },
+      {
+        "prompt": "Apa arti “worth” dalam topik ini?",
+        "options": [
+          "penting",
+          "pilihan",
+          "sepadan dengan"
+        ],
+        "key": "sepadan dengan",
+        "why": "Dalam konteks setuju tanpa mengabaikan perbedaan, “worth” berarti sepadan dengan."
+      },
+      {
+        "prompt": "Apa kepentingan mahasiswa yang bepergian jauh?",
+        "options": [
+          "Membeli tiket bus",
+          "Mendapat makan siang hangat",
+          "Makan di luar kampus"
+        ],
+        "key": "Mendapat makan siang hangat",
+        "why": "Depend on berarti mengandalkan makanan hangat dari kafe."
+      },
+      {
+        "prompt": "Solusi apa yang mengakomodasi kedua kelompok mahasiswa?",
+        "options": [
+          "Satu hidangan panas murah dan lebih banyak pilihan roti lapis",
+          "Menghapus semua hidangan panas",
+          "Hanya menjual makanan mahal"
+        ],
+        "key": "Satu hidangan panas murah dan lebih banyak pilihan roti lapis",
+        "why": "Usul terakhir mempertahankan hidangan hangat sekaligus menambah pilihan."
+      }
+    ],
+    "review": {
+      "prompt": "The volunteers agreed ___ the room after the event.",
+      "options": [
+        "cleaning to",
+        "with clean",
+        "to clean"
+      ],
+      "key": "to clean",
+      "why": "Agree to diikuti kata kerja dasar untuk tindakan yang disetujui."
+    },
+    "finalCheck": {
+      "prompt": "After two meetings, we finally agreed ___ a date.",
+      "options": [
+        "for to",
+        "on",
+        "with to"
+      ],
+      "key": "on",
+      "why": "Agree on menyatakan hal yang diputuskan bersama."
+    }
+  },
+  {
+    "title": "Menjelaskan dua sisi peristiwa",
+    "goal": "Menghubungkan fakta yang bertentangan tanpa kehilangan alur.",
+    "rule": "Although, despite dan however",
+    "note": "Although diikuti klausa dengan subjek dan kata kerja. Despite diikuti frasa benda atau kegiatan berakhiran -ing. Untuk dua kalimat terpisah, awali kalimat kedua dengan However diikuti koma. Hindari although dan but untuk menghubungkan dua bagian yang sama.",
+    "example": "Despite feeling nervous, I enjoyed the interview.",
+    "exampleMeaning": "Meski gugup, saya menikmati wawancara itu.",
+    "wrong": "Although it was late, but we stayed.",
+    "fixed": "Although it was late, we stayed.",
+    "tip": "Although sudah menunjukkan pertentangan. Pilihan lain adalah It was late, but we stayed.",
+    "task": "Tulis ulasan singkat tentang acara yang punya kekurangan tetapi tetap menyenangkan. Pakai dua penghubung kontras.",
+    "model": "Although the hall was crowded, the music was wonderful. The food was expensive. However, the organisers offered free drinks, and the staff were helpful.",
+    "text": "Although the new sports centre is smaller, I prefer it because the staff are friendly. Besides, the entrance fee includes a swimming lesson.",
+    "meaning": "Walaupun pusat olahraga baru lebih kecil, saya lebih menyukainya karena stafnya ramah. Selain itu, biaya masuk mencakup satu pelajaran renang.",
+    "dictation": "Despite the rain we enjoyed the match.",
+    "reading": "The outdoor film festival attracted fewer people than last year because of strong winds. Although ticket sales fell, the organisers made a small profit. A local company provided the screen for free, so costs were lower than expected. Next year the festival will move to a courtyard where the audience will be protected from the wind.",
+    "translation": "Festival film luar ruangan menarik lebih sedikit orang dibanding tahun lalu karena angin kencang. Walaupun penjualan tiket turun, penyelenggara memperoleh sedikit keuntungan. Perusahaan lokal menyediakan layar gratis sehingga biaya lebih rendah dari perkiraan. Tahun depan festival akan pindah ke halaman yang melindungi penonton dari angin.",
+    "id": "en-b1-6",
+    "vocab": [
+      [
+        "entrance fee",
+        "biaya masuk"
+      ],
+      [
+        "although",
+        "walaupun"
+      ],
+      [
+        "besides",
+        "selain itu"
+      ],
+      [
+        "include",
+        "mencakup"
+      ],
+      [
+        "attract",
+        "menarik"
+      ],
+      [
+        "organiser",
+        "penyelenggara"
+      ],
+      [
+        "profit",
+        "keuntungan"
+      ],
+      [
+        "screen",
+        "layar"
+      ],
+      [
+        "audience",
+        "penonton"
+      ],
+      [
+        "courtyard",
+        "halaman dalam"
+      ],
+      [
+        "protect",
+        "melindungi"
+      ],
+      [
+        "expected",
+        "diperkirakan"
+      ],
+      [
+        "despite",
+        "meskipun"
+      ],
+      [
+        "outdoor",
+        "luar ruangan"
+      ],
+      [
+        "ticket sales",
+        "penjualan tiket"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa manfaat yang sudah termasuk biaya masuk pusat olahraga?",
+        "options": [
+          "Makan siang",
+          "Sewa peralatan",
+          "Satu sesi renang"
+        ],
+        "key": "Satu sesi renang",
+        "why": "Includes menandai layanan yang tidak membutuhkan biaya terpisah."
+      },
+      {
+        "prompt": "___ the heavy rain, the concert went ahead.",
+        "options": [
+          "However",
+          "Despite",
+          "Although"
+        ],
+        "key": "Despite",
+        "why": "The heavy rain adalah frasa benda sehingga cocok dengan despite."
+      },
+      {
+        "prompt": "Apa arti “entrance fee” dalam topik ini?",
+        "options": [
+          "selain itu",
+          "penjualan tiket",
+          "biaya masuk"
+        ],
+        "key": "biaya masuk",
+        "why": "Dalam konteks menjelaskan dua sisi peristiwa, “entrance fee” berarti biaya masuk."
+      },
+      {
+        "prompt": "Mengapa festival tetap untung meski penjualan turun?",
+        "options": [
+          "Tiket menjadi dua kali lebih mahal",
+          "Layar disediakan gratis",
+          "Pengunjung bertambah banyak"
+        ],
+        "key": "Layar disediakan gratis",
+        "why": "Biaya yang lebih rendah memungkinkan keuntungan kecil."
+      },
+      {
+        "prompt": "Apa kaitan halaman dalam dengan masalah tahun ini?",
+        "options": [
+          "Memperpanjang film",
+          "Memperbesar layar",
+          "Mengurangi paparan angin"
+        ],
+        "key": "Mengurangi paparan angin",
+        "why": "Protected from the wind menjawab kendala angin kencang."
+      }
+    ],
+    "review": {
+      "prompt": "Despite ___ tired, Maya finished her report.",
+      "options": [
+        "she felt",
+        "feel",
+        "feeling"
+      ],
+      "key": "feeling",
+      "why": "Despite dapat diikuti bentuk -ing."
+    },
+    "finalCheck": {
+      "prompt": "___ we missed the opening, we enjoyed the rest of the film.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because of"
+      ],
+      "key": "Although",
+      "why": "We missed the opening memiliki subjek dan predikat sehingga membutuhkan although."
+    }
+  },
+  {
+    "title": "Membandingkan pilihan belajar",
+    "goal": "Menyatakan perbedaan kecil, besar, dan kesetaraan.",
+    "rule": "As … as dan penguat perbandingan",
+    "note": "As + kata sifat dasar + as menunjukkan kesetaraan. Not as … as berarti kurang dibandingkan pilihan lain. Gunakan slightly untuk selisih kecil, much atau far untuk selisih besar sebelum bentuk komparatif. Twice as long berarti dua kali durasinya.",
+    "example": "The online class is nearly as useful as the workshop.",
+    "exampleMeaning": "Kelas daring itu hampir sama bermanfaatnya dengan lokakarya.",
+    "wrong": "This course is very cheaper.",
+    "fixed": "This course is much cheaper.",
+    "tip": "Very bisa menguatkan cheap, sedangkan much menguatkan cheaper.",
+    "task": "Bandingkan kelas daring dengan kelas langsung dari segi waktu dan biaya. Jelaskan pilihan berdasarkan kebutuhanmu.",
+    "model": "The evening class costs almost as much as the online course. The journey is much longer than I expected, so I prefer studying online after work.",
+    "text": "The flat near the river isn't as spacious as the one downtown. On the other hand, it's much quieter and only slightly more expensive.",
+    "meaning": "Apartemen dekat sungai tidak seluas yang di pusat kota. Di sisi lain, apartemen itu jauh lebih tenang dan hanya sedikit lebih mahal.",
+    "dictation": "My new laptop is twice as fast.",
+    "reading": "We compared two evening courses. The online course was nearly as expensive as the classroom course, but it included recordings of every session. The classroom course offered more speaking practice. Since my shifts change every week, I chose the online option. My colleague chose the other course because she wanted to meet people in person.",
+    "translation": "Kami membandingkan dua kursus malam. Biaya kursus daring hampir semahal kelas tatap muka, tetapi mencakup rekaman setiap sesi. Kelas tatap muka menawarkan lebih banyak latihan berbicara. Karena jadwal kerja saya berubah setiap minggu, saya memilih kursus daring. Rekan saya memilih kelas lainnya karena ingin bertemu orang secara langsung.",
+    "id": "en-b1-7",
+    "vocab": [
+      [
+        "spacious",
+        "luas"
+      ],
+      [
+        "downtown",
+        "pusat kota"
+      ],
+      [
+        "on the other hand",
+        "di sisi lain"
+      ],
+      [
+        "slightly",
+        "sedikit"
+      ],
+      [
+        "compare",
+        "membandingkan"
+      ],
+      [
+        "nearly",
+        "hampir"
+      ],
+      [
+        "recording",
+        "rekaman"
+      ],
+      [
+        "shift",
+        "giliran kerja"
+      ],
+      [
+        "option",
+        "pilihan"
+      ],
+      [
+        "colleague",
+        "rekan kerja"
+      ],
+      [
+        "in person",
+        "secara langsung"
+      ],
+      [
+        "session",
+        "sesi"
+      ],
+      [
+        "twice as fast",
+        "dua kali lebih cepat"
+      ],
+      [
+        "similar",
+        "serupa"
+      ],
+      [
+        "difference",
+        "perbedaan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Bagaimana selisih harga apartemen dekat sungai?",
+        "options": [
+          "Jauh lebih murah",
+          "Sama persis",
+          "Sedikit lebih mahal"
+        ],
+        "key": "Sedikit lebih mahal",
+        "why": "Slightly membatasi besarnya perbedaan."
+      },
+      {
+        "prompt": "The old hall is not as ___ as the new one.",
+        "options": [
+          "large",
+          "largest",
+          "larger"
+        ],
+        "key": "large",
+        "why": "Di antara as dan as gunakan bentuk dasar kata sifat."
+      },
+      {
+        "prompt": "Apa arti “spacious” dalam topik ini?",
+        "options": [
+          "luas",
+          "membandingkan",
+          "secara langsung"
+        ],
+        "key": "luas",
+        "why": "Dalam konteks membandingkan pilihan belajar, “spacious” berarti luas."
+      },
+      {
+        "prompt": "Mengapa penulis memilih kursus daring?",
+        "options": [
+          "Lebih banyak praktik langsung",
+          "Kursus itu jauh lebih murah",
+          "Jadwal kerjanya berubah dan ada rekaman"
+        ],
+        "key": "Jadwal kerjanya berubah dan ada rekaman",
+        "why": "Rekaman setiap sesi membantu penulis yang jam kerjanya tidak tetap."
+      },
+      {
+        "prompt": "Keunggulan apa yang dicari rekan penulis?",
+        "options": [
+          "Belajar tanpa teman",
+          "Interaksi tatap muka",
+          "Kemudahan mengulang video"
+        ],
+        "key": "Interaksi tatap muka",
+        "why": "In person berarti bertemu secara langsung."
+      }
+    ],
+    "review": {
+      "prompt": "The rent rose from 500 to 505. Pilih deskripsi paling tepat.",
+      "options": [
+        "It is slightly higher.",
+        "It is twice as high.",
+        "It is much lower."
+      ],
+      "key": "It is slightly higher.",
+      "why": "Kenaikan satu persen cocok dengan slightly higher."
+    },
+    "finalCheck": {
+      "prompt": "A takes ten minutes. B takes twenty. B takes ___ A.",
+      "options": [
+        "twice longer as",
+        "twice as long as",
+        "as twice long than"
+      ],
+      "key": "twice as long as",
+      "why": "Dua puluh menit adalah dua kali durasi sepuluh menit."
+    }
+  },
+  {
+    "title": "Jika saya bisa mengubah sesuatu",
+    "goal": "Membahas situasi imajiner dan memberi saran.",
+    "rule": "Second conditional",
+    "note": "Pola if + simple past dan would + kata kerja dasar menyatakan situasi yang dibayangkan sekarang atau nanti. Bentuk lampau di sini menandai jarak dari kenyataan. If I were you sering dipakai untuk menyampaikan saran.",
+    "example": "If I had more space, I would grow vegetables.",
+    "exampleMeaning": "Jika punya lebih banyak tempat, saya akan menanam sayur.",
+    "wrong": "If I would have time, I would volunteer.",
+    "fixed": "If I had time, I would volunteer.",
+    "tip": "Dalam pola pengandaian biasa, would berada pada hasil. Gunakan had pada bagian syarat.",
+    "task": "Andaikan kamu memimpin sekolah sehari. Usulkan dua perubahan dan jelaskan siapa yang terbantu.",
+    "model": "If I were in charge, I would open a quiet study room. I would also move the first lesson to nine so students from distant villages could arrive on time.",
+    "text": "If I had a spare room, I'd turn it into a studio. For now, I have to clear the dinner table every time I want to draw.",
+    "meaning": "Jika punya kamar kosong, saya akan mengubahnya menjadi studio. Saat ini saya harus membereskan meja makan setiap kali ingin menggambar.",
+    "dictation": "What would you do if you moved abroad?",
+    "reading": "Imagine you could change one thing about your school. In our survey, most students said they would start lessons an hour later. Teachers preferred a longer lunch break. If I were in charge, I would try both ideas for a week and ask everyone how they felt before making a permanent change.",
+    "translation": "Bayangkan kamu bisa mengubah satu hal di sekolahmu. Dalam survei kami, sebagian besar siswa mengatakan mereka akan memulai pelajaran satu jam lebih siang. Guru lebih memilih istirahat makan siang lebih panjang. Jika saya yang memimpin, saya akan mencoba kedua gagasan selama seminggu dan meminta pendapat semua orang sebelum membuat perubahan permanen.",
+    "id": "en-b1-8",
+    "vocab": [
+      [
+        "spare room",
+        "kamar kosong"
+      ],
+      [
+        "studio",
+        "ruang kerja seni"
+      ],
+      [
+        "for now",
+        "untuk sementara"
+      ],
+      [
+        "abroad",
+        "di luar negeri"
+      ],
+      [
+        "imagine",
+        "membayangkan"
+      ],
+      [
+        "survey",
+        "survei"
+      ],
+      [
+        "prefer",
+        "lebih suka"
+      ],
+      [
+        "in charge",
+        "memimpin"
+      ],
+      [
+        "permanent",
+        "permanen"
+      ],
+      [
+        "break",
+        "istirahat"
+      ],
+      [
+        "idea",
+        "gagasan"
+      ],
+      [
+        "change",
+        "mengubah"
+      ],
+      [
+        "try out",
+        "mencoba"
+      ],
+      [
+        "decision",
+        "keputusan"
+      ],
+      [
+        "possibility",
+        "kemungkinan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang menunjukkan pembicara belum punya studio sendiri?",
+        "options": [
+          "Ia menyewa studio terpisah",
+          "Ia harus membereskan meja makan untuk menggambar",
+          "Ia berhenti menggambar"
+        ],
+        "key": "Ia harus membereskan meja makan untuk menggambar",
+        "why": "For now mengenalkan keadaan sebenarnya yang berbeda dari impiannya."
+      },
+      {
+        "prompt": "If I ___ you, I would discuss it with the teacher.",
+        "options": [
+          "were",
+          "would be",
+          "am being"
+        ],
+        "key": "were",
+        "why": "If I were you adalah pola saran yang umum."
+      },
+      {
+        "prompt": "Apa arti “spare room” dalam topik ini?",
+        "options": [
+          "keputusan",
+          "survei",
+          "kamar kosong"
+        ],
+        "key": "kamar kosong",
+        "why": "Dalam konteks jika saya bisa mengubah sesuatu, “spare room” berarti kamar kosong."
+      },
+      {
+        "prompt": "Perubahan apa yang paling banyak diinginkan siswa?",
+        "options": [
+          "Mulai pelajaran satu jam lebih siang",
+          "Sekolah selesai satu jam lebih pagi",
+          "Istirahat lebih lama"
+        ],
+        "key": "Mulai pelajaran satu jam lebih siang",
+        "why": "Most students menunjukkan pilihan mayoritas siswa, berbeda dari pilihan guru."
+      },
+      {
+        "prompt": "Mengapa penulis ingin mencoba kedua ide selama seminggu?",
+        "options": [
+          "Mengumpulkan pendapat sebelum keputusan permanen",
+          "Menghapus survei",
+          "Membatalkan semua pelajaran"
+        ],
+        "key": "Mengumpulkan pendapat sebelum keputusan permanen",
+        "why": "Penulis akan menanyakan pengalaman semua orang sebelum mengubah jadwal secara tetap."
+      }
+    ],
+    "review": {
+      "prompt": "What would you do if you ___ your ticket? (andaikan)",
+      "options": [
+        "would lose",
+        "lost",
+        "will lose"
+      ],
+      "key": "lost",
+      "why": "Dalam second conditional bagian if menggunakan simple past."
+    },
+    "finalCheck": {
+      "prompt": "If we had a bigger budget, we ___ more books.",
+      "options": [
+        "will bought",
+        "buying",
+        "would buy"
+      ],
+      "key": "would buy",
+      "why": "Hasil situasi imajiner memakai would dan bentuk dasar."
+    }
+  },
+  {
+    "title": "Meminta informasi dengan sopan",
+    "goal": "Mengajukan pertanyaan tidak langsung kepada petugas.",
+    "rule": "Indirect questions",
+    "note": "Setelah Could you tell me atau Do you know, susun bagian pertanyaan seperti pernyataan. Pertahankan kata tanya seperti where. Untuk pertanyaan ya atau tidak, masukkan if atau whether. Hapus do atau does dari pertanyaan bagian dalam.",
+    "example": "Could you tell me whether the ticket includes lunch?",
+    "exampleMeaning": "Bisakah Anda memberi tahu apakah tiketnya termasuk makan siang?",
+    "wrong": "Do you know where is the gate?",
+    "fixed": "Do you know where the gate is?",
+    "tip": "Setelah where, subjek the gate mendahului is. Pertanyaan langsungnya Where is the gate?",
+    "task": "Tulis pesan kepada penyelenggara tur. Tanyakan titik temu dan apakah ada fasilitas antar-jemput dengan dua pertanyaan tidak langsung.",
+    "model": "Hello, I’m joining your tour on Sunday. Could you tell me where the group meets? I’d also like to know whether you provide transport from the station.",
+    "text": "Excuse me, could you tell me where the replacement bus leaves from? The notice says the main entrance, but that's closed for repairs.",
+    "meaning": "Permisi, bisakah Anda memberi tahu saya dari mana bus pengganti berangkat? Pengumuman menyebut pintu utama, tetapi pintu itu ditutup untuk perbaikan.",
+    "dictation": "Do you know when the next bus leaves?",
+    "reading": "Dear guest, thank you for asking about our evening tour. We can confirm that the tour still runs on Fridays. However, the starting point has moved to the east gate. Could you let us know whether anyone in your group needs a seat on the shuttle bus? We need the final number by Thursday afternoon.",
+    "translation": "Tamu yang terhormat, terima kasih telah menanyakan tur malam kami. Tur masih berlangsung setiap Jumat. Namun, titik awalnya pindah ke gerbang timur. Bisakah Anda memberi tahu apakah ada anggota rombongan yang membutuhkan kursi di bus antar-jemput? Kami perlu jumlah akhir paling lambat Kamis sore.",
+    "id": "en-b1-9",
+    "vocab": [
+      [
+        "replacement bus",
+        "bus pengganti"
+      ],
+      [
+        "notice",
+        "pengumuman"
+      ],
+      [
+        "entrance",
+        "pintu masuk"
+      ],
+      [
+        "repairs",
+        "perbaikan"
+      ],
+      [
+        "confirm",
+        "mengonfirmasi"
+      ],
+      [
+        "starting point",
+        "titik awal"
+      ],
+      [
+        "east gate",
+        "gerbang timur"
+      ],
+      [
+        "shuttle bus",
+        "bus antar-jemput"
+      ],
+      [
+        "whether",
+        "apakah"
+      ],
+      [
+        "final number",
+        "jumlah akhir"
+      ],
+      [
+        "guest",
+        "tamu"
+      ],
+      [
+        "run",
+        "beroperasi"
+      ],
+      [
+        "let us know",
+        "beri tahu kami"
+      ],
+      [
+        "nearby",
+        "di sekitar"
+      ],
+      [
+        "enquiry",
+        "permintaan informasi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa masalah dengan informasi keberangkatan bus pengganti?",
+        "options": [
+          "Bus sudah penuh",
+          "Tidak ada pengumuman",
+          "Pintu utama sedang ditutup"
+        ],
+        "key": "Pintu utama sedang ditutup",
+        "why": "Notice menyebut pintu utama yang justru sedang diperbaiki."
+      },
+      {
+        "prompt": "Could you tell me where ___?",
+        "options": [
+          "the tour starts",
+          "starts the tour",
+          "does the tour start"
+        ],
+        "key": "the tour starts",
+        "why": "Dalam pertanyaan tidak langsung, the tour mendahului starts."
+      },
+      {
+        "prompt": "Apa arti “replacement bus” dalam topik ini?",
+        "options": [
+          "perbaikan",
+          "pintu masuk",
+          "bus pengganti"
+        ],
+        "key": "bus pengganti",
+        "why": "Dalam konteks meminta informasi dengan sopan, “replacement bus” berarti bus pengganti."
+      },
+      {
+        "prompt": "Apa perubahan pada tur Jumat?",
+        "options": [
+          "Titik awal pindah ke gerbang timur",
+          "Peserta wajib naik bus",
+          "Tur hanya berjalan Kamis"
+        ],
+        "key": "Titik awal pindah ke gerbang timur",
+        "why": "However memperkenalkan perubahan lokasi meski jadwal hari tetap."
+      },
+      {
+        "prompt": "Mengapa pengelola meminta balasan sebelum tur?",
+        "options": [
+          "Menentukan jumlah kursi antar-jemput",
+          "Mengubah tanggal tur",
+          "Memilih pemandu"
+        ],
+        "key": "Menentukan jumlah kursi antar-jemput",
+        "why": "The final number mengacu pada orang yang membutuhkan kursi."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih pertanyaan tidak langsung yang tepat tentang harga.",
+      "options": [
+        "Could you tell me how much it costs?",
+        "Could you tell me how much does it cost?",
+        "Could you tell me how much costs it?"
+      ],
+      "key": "Could you tell me how much it costs?",
+      "why": "Urutan klausa di dalam pertanyaan ialah subjek it lalu costs."
+    },
+    "finalCheck": {
+      "prompt": "Do you know ___ the hotel offers breakfast? (apakah)",
+      "options": [
+        "whether",
+        "what time does",
+        "which is"
+      ],
+      "key": "whether",
+      "why": "Whether memperkenalkan pertanyaan dengan jawaban ya atau tidak."
+    }
+  },
+  {
+    "title": "Menyampaikan pesan orang lain",
+    "goal": "Melaporkan perkataan dan permintaan dengan sudut pandang yang tepat.",
+    "rule": "Reported speech",
+    "note": "Say dapat langsung diikuti isi pesan, sedangkan tell memerlukan penerima seperti me atau us. Saat melaporkan ucapan dari waktu lampau, is sering berubah menjadi was dan will menjadi would. Untuk permintaan gunakan asked + orang + to. Sesuaikan kata ganti dengan pembicara.",
+    "example": "Mia said she would call. She asked me to wait.",
+    "exampleMeaning": "Mia mengatakan ia akan menelepon. Ia meminta saya menunggu.",
+    "wrong": "He told that the room was ready.",
+    "fixed": "He told us that the room was ready.",
+    "tip": "Sebutkan penerima setelah told atau gunakan He said that the room was ready.",
+    "task": "Laporkan pesan manajer “The hall is full. Please wait outside. I will call you.” kepada teman.",
+    "model": "The manager said that the hall was full. She asked us to wait outside and told us that she would call us.",
+    "text": "The receptionist said that our room was ready. She asked us to leave our bags downstairs and told us the lift was out of order.",
+    "meaning": "Resepsionis mengatakan kamar kami siap. Ia meminta kami meninggalkan tas di bawah dan memberi tahu bahwa lift rusak.",
+    "dictation": "He told me that the meeting was over.",
+    "reading": "When the coach broke down, the driver told us that another coach was on its way. He asked everyone to stay nearby. A passenger called the theatre and explained that we would be late. The manager said she could not delay the show, but she offered us seats near the door so we could enter quietly.",
+    "translation": "Ketika bus wisata mogok, sopir mengatakan bus lain sedang menuju lokasi. Ia meminta semua orang tetap di dekat situ. Seorang penumpang menelepon teater dan menjelaskan bahwa kami akan terlambat. Manajer mengatakan ia tidak bisa menunda pertunjukan, tetapi menawarkan kursi dekat pintu agar kami bisa masuk tanpa berisik.",
+    "id": "en-b1-10",
+    "vocab": [
+      [
+        "out of order",
+        "rusak"
+      ],
+      [
+        "receptionist",
+        "resepsionis"
+      ],
+      [
+        "downstairs",
+        "di lantai bawah"
+      ],
+      [
+        "coach",
+        "bus wisata"
+      ],
+      [
+        "break down",
+        "mogok"
+      ],
+      [
+        "on the way",
+        "dalam perjalanan"
+      ],
+      [
+        "passenger",
+        "penumpang"
+      ],
+      [
+        "explain",
+        "menjelaskan"
+      ],
+      [
+        "manager",
+        "manajer"
+      ],
+      [
+        "delay",
+        "menunda"
+      ],
+      [
+        "quietly",
+        "dengan tenang"
+      ],
+      [
+        "enter",
+        "masuk"
+      ],
+      [
+        "ask someone to",
+        "meminta seseorang untuk"
+      ],
+      [
+        "report",
+        "melaporkan"
+      ],
+      [
+        "message",
+        "pesan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang diminta resepsionis terkait koper?",
+        "options": [
+          "Mengambilnya dari kamar",
+          "Membawanya ke lift",
+          "Meninggalkannya di lantai bawah"
+        ],
+        "key": "Meninggalkannya di lantai bawah",
+        "why": "Asked us to leave our bags downstairs merupakan permintaan."
+      },
+      {
+        "prompt": "The driver ___ us that another coach was coming.",
+        "options": [
+          "told",
+          "spoke",
+          "said"
+        ],
+        "key": "told",
+        "why": "Told langsung diikuti penerima pesan, yaitu us."
+      },
+      {
+        "prompt": "Apa arti “out of order” dalam topik ini?",
+        "options": [
+          "melaporkan",
+          "rusak",
+          "menunda"
+        ],
+        "key": "rusak",
+        "why": "Dalam konteks menyampaikan pesan orang lain, “out of order” berarti rusak."
+      },
+      {
+        "prompt": "Mengapa penumpang menelepon teater?",
+        "options": [
+          "Meminta bus baru",
+          "Membatalkan seluruh pertunjukan",
+          "Memberi tahu keterlambatan"
+        ],
+        "key": "Memberi tahu keterlambatan",
+        "why": "Explained that we would be late menyampaikan dampak bus mogok."
+      },
+      {
+        "prompt": "Bagaimana manajer membantu tanpa menunda pertunjukan?",
+        "options": [
+          "Menawarkan kursi dekat pintu",
+          "Memindahkan panggung",
+          "Mengganti pemain"
+        ],
+        "key": "Menawarkan kursi dekat pintu",
+        "why": "Kursi dekat pintu membuat rombongan bisa masuk tanpa banyak gangguan."
+      }
+    ],
+    "review": {
+      "prompt": "Nina said, “I will come.” Laporkan dengan pergeseran waktu.",
+      "options": [
+        "Nina said me to come.",
+        "Nina said she would come.",
+        "Nina told she will came."
+      ],
+      "key": "Nina said she would come.",
+      "why": "Will menjadi would dan I merujuk pada Nina."
+    },
+    "finalCheck": {
+      "prompt": "Ubah “Please stay here” menjadi laporan permintaan. She asked us ___.",
+      "options": [
+        "staying there",
+        "stay there",
+        "to stay there"
+      ],
+      "key": "to stay there",
+      "why": "Pola permintaan adalah asked + penerima + to dan kata kerja."
+    }
+  },
+  {
+    "title": "Proses dan pelayanan",
+    "goal": "Menjelaskan proses ketika tindakan lebih penting daripada pelaku.",
+    "rule": "Passive voice",
+    "note": "Tempatkan penerima tindakan sebagai subjek. Pilih bentuk be sesuai waktu, lalu gunakan kata kerja bentuk ketiga. Is sent menunjukkan rutinitas, was sent masa lampau dan will be sent masa depan. Tambahkan by hanya jika pelaku penting.",
+    "example": "The furniture was made by local artists.",
+    "exampleMeaning": "Perabot itu dibuat oleh seniman setempat.",
+    "wrong": "The books were took away.",
+    "fixed": "The books were taken away.",
+    "tip": "Bentuk pasif membutuhkan taken, bukan took. Penanda lampau sudah ada pada were.",
+    "task": "Jelaskan proses peminjaman barang dalam tiga tahap. Gunakan bentuk pasif untuk rutinitas, kejadian kemarin, dan rencana besok.",
+    "model": "Each request is checked by a volunteer. My request was accepted yesterday. The equipment will be delivered to my office tomorrow.",
+    "text": "My order was delivered yesterday, but the mirror was broken. I've sent photos to the shop, and a replacement will be sent on Monday.",
+    "meaning": "Pesanan saya dikirim kemarin, tetapi cerminnya pecah. Saya sudah mengirim foto ke toko dan penggantinya akan dikirim Senin.",
+    "dictation": "The parcel was left at reception.",
+    "reading": "Last year, hundreds of books were damaged when a pipe burst in the town library. The rarest books were taken to a specialist workshop. Most have now been repaired, and a selection will be displayed next month. Visitors will also be shown how wet pages are dried without damaging the paper.",
+    "translation": "Tahun lalu ratusan buku rusak ketika pipa pecah di perpustakaan kota. Buku paling langka dibawa ke bengkel khusus. Sebagian besar kini sudah diperbaiki dan beberapa akan dipamerkan bulan depan. Pengunjung juga akan diperlihatkan cara mengeringkan halaman basah tanpa merusak kertas.",
+    "id": "en-b1-11",
+    "vocab": [
+      [
+        "deliver",
+        "mengantarkan"
+      ],
+      [
+        "mirror",
+        "cermin"
+      ],
+      [
+        "replacement",
+        "barang pengganti"
+      ],
+      [
+        "parcel",
+        "paket"
+      ],
+      [
+        "damage",
+        "merusak"
+      ],
+      [
+        "burst",
+        "pecah"
+      ],
+      [
+        "rare",
+        "langka"
+      ],
+      [
+        "workshop",
+        "bengkel"
+      ],
+      [
+        "specialist",
+        "ahli"
+      ],
+      [
+        "repair",
+        "memperbaiki"
+      ],
+      [
+        "selection",
+        "barang pilihan"
+      ],
+      [
+        "display",
+        "memamerkan"
+      ],
+      [
+        "pipe",
+        "pipa"
+      ],
+      [
+        "reception",
+        "meja penerima tamu"
+      ],
+      [
+        "wet",
+        "basah"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa langkah toko berikutnya terkait cermin pecah?",
+        "options": [
+          "Menolak pesanan",
+          "Meminta foto minggu depan",
+          "Mengirim pengganti pada hari Senin"
+        ],
+        "key": "Mengirim pengganti pada hari Senin",
+        "why": "Will be sent menunjukkan tindakan yang dijadwalkan."
+      },
+      {
+        "prompt": "The rare books ___ to a workshop last year.",
+        "options": [
+          "was taken",
+          "were taken",
+          "were took"
+        ],
+        "key": "were taken",
+        "why": "Books jamak membutuhkan were dan bentuk ketiga taken."
+      },
+      {
+        "prompt": "Apa arti “deliver” dalam topik ini?",
+        "options": [
+          "mengantarkan",
+          "memamerkan",
+          "barang pilihan"
+        ],
+        "key": "mengantarkan",
+        "why": "Dalam konteks proses dan pelayanan, “deliver” berarti mengantarkan."
+      },
+      {
+        "prompt": "Apa penyebab kerusakan buku perpustakaan?",
+        "options": [
+          "Atap dicat",
+          "Pipa pecah",
+          "Kebakaran"
+        ],
+        "key": "Pipa pecah",
+        "why": "A pipe burst berarti sebuah pipa pecah."
+      },
+      {
+        "prompt": "Apa yang bisa dipelajari pengunjung selain melihat koleksi?",
+        "options": [
+          "Cara mengeringkan halaman basah",
+          "Cara memasang pipa",
+          "Cara menjual buku"
+        ],
+        "key": "Cara mengeringkan halaman basah",
+        "why": "Will also be shown memperkenalkan demonstrasi tambahan."
+      }
+    ],
+    "review": {
+      "prompt": "People make these bowls by hand. Pilih bentuk pasif.",
+      "options": [
+        "These bowls were make by hand.",
+        "These bowls are made by hand.",
+        "These bowls make by hand."
+      ],
+      "key": "These bowls are made by hand.",
+      "why": "Present simple pasif untuk benda jamak memakai are made."
+    },
+    "finalCheck": {
+      "prompt": "The results ___ tomorrow. (akan diumumkan)",
+      "options": [
+        "will be announced",
+        "will be announce",
+        "will announce themselves"
+      ],
+      "key": "will be announced",
+      "why": "Pasif masa depan memakai will be dan bentuk ketiga announced."
+    }
+  },
+  {
+    "title": "Mengingat dan mencoba strategi",
+    "goal": "Memilih bentuk kata kerja agar maksud tidak berubah.",
+    "rule": "Gerund dan infinitive",
+    "note": "Avoid, suggest dan keep diikuti kegiatan berbentuk -ing. Decide dan manage memakai to + kata kerja dasar. Remember doing berarti ingat pernah melakukan sesuatu. Remember to do berarti ingat untuk melakukan tugas. Stop doing berarti menghentikan kegiatan itu.",
+    "example": "I remember locking the door. Remember to take the key.",
+    "exampleMeaning": "Saya ingat sudah mengunci pintu. Jangan lupa membawa kunci.",
+    "wrong": "My tutor suggested to practise aloud.",
+    "fixed": "My tutor suggested practising aloud.",
+    "tip": "Gunakan suggest + bentuk -ing atau suggest that I practise. Jangan gunakan suggest to practise.",
+    "task": "Ceritakan strategi belajar yang semula kamu hindari, saran teman, dan apa yang akhirnya berhasil dilakukan.",
+    "model": "I avoided listening to the news in English. My friend suggested starting with the weather report. I decided to try it and managed to understand the main points.",
+    "text": "I tried to call the hotel, but nobody answered. I remember booking a room with a balcony, so I've decided to check the confirmation email.",
+    "meaning": "Saya mencoba menelepon hotel, tetapi tidak ada yang menjawab. Saya ingat memesan kamar dengan balkon, jadi saya memutuskan memeriksa surel konfirmasi.",
+    "dictation": "Please remember to bring your receipt.",
+    "reading": "I used to avoid speaking English on the phone because I was afraid of making mistakes. My tutor suggested writing down three useful phrases before each call. At first I kept reading my notes. After a month, I stopped using them and even managed to change a booking without asking a friend for help.",
+    "translation": "Dulu saya menghindari berbicara bahasa Inggris lewat telepon karena takut salah. Tutor saya menyarankan menulis tiga ungkapan berguna sebelum tiap panggilan. Awalnya saya terus membaca catatan. Setelah sebulan saya berhenti menggunakannya dan bahkan berhasil mengubah pemesanan tanpa meminta bantuan teman.",
+    "id": "en-b1-12",
+    "vocab": [
+      [
+        "confirmation",
+        "konfirmasi"
+      ],
+      [
+        "booking",
+        "pemesanan"
+      ],
+      [
+        "balcony",
+        "balkon"
+      ],
+      [
+        "remember",
+        "mengingat"
+      ],
+      [
+        "avoid",
+        "menghindari"
+      ],
+      [
+        "afraid",
+        "takut"
+      ],
+      [
+        "mistake",
+        "kesalahan"
+      ],
+      [
+        "tutor",
+        "pembimbing"
+      ],
+      [
+        "write down",
+        "mencatat"
+      ],
+      [
+        "phrase",
+        "ungkapan"
+      ],
+      [
+        "manage to",
+        "berhasil"
+      ],
+      [
+        "keep doing",
+        "terus melakukan"
+      ],
+      [
+        "decide",
+        "memutuskan"
+      ],
+      [
+        "receipt",
+        "struk"
+      ],
+      [
+        "ask for help",
+        "meminta bantuan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pembicara akan memeriksa surel konfirmasi?",
+        "options": [
+          "Ingin mengganti kota",
+          "Tidak ingat nama sendiri",
+          "Hotel tidak menjawab telepon"
+        ],
+        "key": "Hotel tidak menjawab telepon",
+        "why": "Setelah gagal menelepon, pembicara mencari bukti pemesanan kamar berbalkon."
+      },
+      {
+        "prompt": "She avoided ___ the same mistake.",
+        "options": [
+          "make",
+          "making",
+          "to make"
+        ],
+        "key": "making",
+        "why": "Avoid diikuti kegiatan dalam bentuk -ing."
+      },
+      {
+        "prompt": "Apa arti “confirmation” dalam topik ini?",
+        "options": [
+          "terus melakukan",
+          "balkon",
+          "konfirmasi"
+        ],
+        "key": "konfirmasi",
+        "why": "Dalam konteks mengingat dan mencoba strategi, “confirmation” berarti konfirmasi."
+      },
+      {
+        "prompt": "Apa tujuan menulis tiga ungkapan sebelum menelepon?",
+        "options": [
+          "Mengganti nomor telepon",
+          "Membantu berbicara meski takut salah",
+          "Menghindari semua panggilan"
+        ],
+        "key": "Membantu berbicara meski takut salah",
+        "why": "Saran tutor membantu narator yang semula menghindari percakapan telepon."
+      },
+      {
+        "prompt": "Apa bukti narator semakin mandiri?",
+        "options": [
+          "Berhasil mengubah pemesanan tanpa teman",
+          "Menyerahkan telepon kepada tutor",
+          "Menambah panjang catatan"
+        ],
+        "key": "Berhasil mengubah pemesanan tanpa teman",
+        "why": "Without asking a friend menunjukkan kemajuan dalam kemandirian."
+      }
+    ],
+    "review": {
+      "prompt": "I stopped ___ coffee at night because I couldn’t sleep. (berhenti minum)",
+      "options": [
+        "drink",
+        "to drink",
+        "drinking"
+      ],
+      "key": "drinking",
+      "why": "Stop drinking menghentikan kebiasaan. Stop to drink berarti berhenti melakukan hal lain untuk minum."
+    },
+    "finalCheck": {
+      "prompt": "I remember ___ the door, so I know it is locked. (ingat sudah mengunci)",
+      "options": [
+        "locking",
+        "to locking",
+        "lock"
+      ],
+      "key": "locking",
+      "why": "Remember doing mengacu pada ingatan atas tindakan yang sudah dilakukan."
+    }
+  },
+  {
+    "title": "Menarik kesimpulan dari petunjuk",
+    "goal": "Membedakan kesimpulan kuat, dugaan, dan ketidakmungkinan.",
+    "rule": "Must, might dan can’t untuk dugaan",
+    "note": "Gunakan must saat bukti mendukung kesimpulan kuat, might atau could untuk kemungkinan, dan can’t bila bukti bertentangan. Ikuti modal dengan bentuk dasar. Untuk dugaan kegiatan yang sedang berlangsung gunakan be + bentuk -ing.",
+    "example": "The floor is wet. Someone might be cleaning upstairs.",
+    "exampleMeaning": "Lantainya basah. Mungkin ada yang sedang membersihkan lantai di atas.",
+    "wrong": "He might is at home.",
+    "fixed": "He might be at home.",
+    "tip": "Setelah might gunakan be untuk semua subjek. Dalam konteks ini must berarti pasti, bukan kewajiban.",
+    "task": "Lihat ruangan kosong dengan lampu menyala dan secangkir kopi panas. Buat dua dugaan serta jelaskan bukti yang mendukungnya.",
+    "model": "Someone must be nearby because the coffee is still hot. They might be looking for a book in the next room. I can hear a cupboard opening.",
+    "text": "The shop can't be closed for the day. The lights are on and I can hear people inside. They might be getting ready for a delivery.",
+    "meaning": "Toko itu rasanya tidak mungkin sudah tutup untuk hari ini. Lampunya menyala dan saya mendengar orang di dalam. Mungkin mereka sedang bersiap menerima kiriman.",
+    "dictation": "The keys must be in my other bag.",
+    "reading": "There was a bicycle outside the bakery this morning with a warm loaf in the basket. The owner could not be far away. At first I thought it might belong to a customer. Then the baker came out wearing a helmet. He explained that he had started taking bread to customers who lived nearby.",
+    "translation": "Pagi ini ada sepeda di luar toko roti dengan roti hangat di keranjang. Pemiliknya pasti tidak jauh. Awalnya saya pikir mungkin milik pelanggan. Lalu pembuat roti keluar memakai helm. Ia menjelaskan bahwa ia mulai mengantar roti ke pelanggan di sekitar.",
+    "id": "en-b1-13",
+    "vocab": [
+      [
+        "delivery",
+        "pengiriman"
+      ],
+      [
+        "might",
+        "mungkin"
+      ],
+      [
+        "inside",
+        "di dalam"
+      ],
+      [
+        "get ready",
+        "bersiap"
+      ],
+      [
+        "bakery",
+        "toko roti"
+      ],
+      [
+        "loaf",
+        "sebuah roti utuh"
+      ],
+      [
+        "basket",
+        "keranjang"
+      ],
+      [
+        "owner",
+        "pemilik"
+      ],
+      [
+        "belong to",
+        "milik"
+      ],
+      [
+        "customer",
+        "pelanggan"
+      ],
+      [
+        "helmet",
+        "helm"
+      ],
+      [
+        "baker",
+        "pembuat roti"
+      ],
+      [
+        "far away",
+        "jauh"
+      ],
+      [
+        "evidence",
+        "bukti"
+      ],
+      [
+        "guess",
+        "menebak"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa dugaan pembicara tentang orang di dalam toko?",
+        "options": [
+          "Mereka pindah ke toko lain",
+          "Mereka tidur",
+          "Mereka bersiap menerima kiriman"
+        ],
+        "key": "Mereka bersiap menerima kiriman",
+        "why": "Might be getting ready menunjukkan kemungkinan, bukan kepastian."
+      },
+      {
+        "prompt": "That ___ be Leo. He is abroad and this is a live event here. (tidak mungkin)",
+        "options": [
+          "must",
+          "can’t",
+          "should definitely"
+        ],
+        "key": "can’t",
+        "why": "Keberadaan Leo di luar negeri bertentangan dengan dugaan bahwa ia hadir di sini."
+      },
+      {
+        "prompt": "Apa arti “delivery” dalam topik ini?",
+        "options": [
+          "pengiriman",
+          "menebak",
+          "milik"
+        ],
+        "key": "pengiriman",
+        "why": "Dalam konteks menarik kesimpulan dari petunjuk, “delivery” berarti pengiriman."
+      },
+      {
+        "prompt": "Mengapa narator menduga pemilik sepeda belum jauh?",
+        "options": [
+          "Roda sepeda rusak",
+          "Toko sudah tutup",
+          "Roti di keranjang masih hangat"
+        ],
+        "key": "Roti di keranjang masih hangat",
+        "why": "Warm merupakan petunjuk bahwa roti baru diletakkan di sana."
+      },
+      {
+        "prompt": "Apa fungsi sepeda yang tersirat dari penjelasan pembuat roti?",
+        "options": [
+          "Mengantar pesanan sekitar toko",
+          "Mengikuti perlombaan",
+          "Membawa pelanggan"
+        ],
+        "key": "Mengantar pesanan sekitar toko",
+        "why": "Taking bread to customers nearby menunjukkan kegiatan pengiriman."
+      }
+    ],
+    "review": {
+      "prompt": "You’ve walked thirty kilometres without a break. You ___ be tired. (dugaan kuat)",
+      "options": [
+        "must",
+        "are",
+        "can’t"
+      ],
+      "key": "must",
+      "why": "Must be menyatakan kesimpulan kuat berdasarkan jarak yang ditempuh."
+    },
+    "finalCheck": {
+      "prompt": "I’m not sure, but they ___ be waiting outside. (mungkin)",
+      "options": [
+        "are",
+        "must definitely",
+        "might"
+      ],
+      "key": "might",
+      "why": "Might cocok dengan ketidakpastian yang dinyatakan."
+    }
+  },
+  {
+    "title": "Kewajiban dalam kegiatan bersama",
+    "goal": "Menceritakan aturan dan izin pada kegiatan yang sudah berlalu.",
+    "rule": "Had to dan was allowed to",
+    "note": "Gunakan had to untuk kewajiban lampau. Didn’t have to berarti tidak wajib, tanpa memastikan apakah tindakan dilakukan. Wasn’t atau weren’t allowed to menyatakan larangan. Was supposed to menunjukkan hal yang diharapkan atau direncanakan.",
+    "example": "We were allowed to leave early, but we had to tidy up first.",
+    "exampleMeaning": "Kami boleh pergi lebih awal, tetapi harus beres-beres dahulu.",
+    "wrong": "We didn’t had to pay.",
+    "fixed": "We didn’t have to pay.",
+    "tip": "Didn’t sudah menyatakan masa lampau. Setelahnya gunakan have, bukan had.",
+    "task": "Jelaskan aturan sebuah acara yang pernah kamu ikuti. Sertakan kewajiban, larangan, dan hal yang tidak wajib dilakukan.",
+    "model": "We had to arrive before eight. We weren’t allowed to bring drinks into the theatre, but we didn’t have to buy a programme.",
+    "text": "We were supposed to bring our own tools, but the organiser had some spare ones. I didn't have to go home to get mine after all.",
+    "meaning": "Kami seharusnya membawa peralatan sendiri, tetapi penyelenggara punya cadangan. Akhirnya saya tidak perlu pulang mengambil peralatan saya.",
+    "dictation": "We had to change our plans.",
+    "reading": "On our first day at the community garden, we had to attend a short introduction. We were allowed to choose our own vegetables, but we were not allowed to use the large machines. Children could join the planting activity as long as an adult stayed with them. Nobody had to pay for seeds.",
+    "translation": "Pada hari pertama di kebun warga, kami wajib mengikuti pengantar singkat. Kami boleh memilih sayuran sendiri, tetapi tidak boleh menggunakan mesin besar. Anak-anak bisa ikut menanam asalkan didampingi orang dewasa. Tidak ada yang harus membayar benih.",
+    "id": "en-b1-14",
+    "vocab": [
+      [
+        "be supposed to",
+        "seharusnya"
+      ],
+      [
+        "tool",
+        "peralatan"
+      ],
+      [
+        "spare",
+        "cadangan"
+      ],
+      [
+        "after all",
+        "ternyata pada akhirnya"
+      ],
+      [
+        "attend",
+        "menghadiri"
+      ],
+      [
+        "introduction",
+        "pengantar"
+      ],
+      [
+        "be allowed to",
+        "diizinkan"
+      ],
+      [
+        "machine",
+        "mesin"
+      ],
+      [
+        "planting",
+        "penanaman"
+      ],
+      [
+        "adult",
+        "orang dewasa"
+      ],
+      [
+        "seed",
+        "benih"
+      ],
+      [
+        "as long as",
+        "asalkan"
+      ],
+      [
+        "community garden",
+        "kebun warga"
+      ],
+      [
+        "permission",
+        "izin"
+      ],
+      [
+        "requirement",
+        "persyaratan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Mengapa pembicara tidak perlu mengambil alat di rumah?",
+        "options": [
+          "Acara dibatalkan",
+          "Tempatnya terlalu jauh",
+          "Ada peralatan cadangan"
+        ],
+        "key": "Ada peralatan cadangan",
+        "why": "Spare ones menggantikan alat yang tertinggal."
+      },
+      {
+        "prompt": "We ___ wear gloves yesterday because it was a rule.",
+        "options": [
+          "have to yesterday",
+          "must to",
+          "had to"
+        ],
+        "key": "had to",
+        "why": "Kewajiban pada hari kemarin dinyatakan dengan had to."
+      },
+      {
+        "prompt": "Apa arti “be supposed to” dalam topik ini?",
+        "options": [
+          "seharusnya",
+          "menghadiri",
+          "persyaratan"
+        ],
+        "key": "seharusnya",
+        "why": "Dalam konteks kewajiban dalam kegiatan bersama, “be supposed to” berarti seharusnya."
+      },
+      {
+        "prompt": "Kegiatan mana yang diwajibkan pada hari pertama?",
+        "options": [
+          "Menggunakan mesin besar",
+          "Mengikuti pengantar singkat",
+          "Membeli benih"
+        ],
+        "key": "Mengikuti pengantar singkat",
+        "why": "Had to attend menunjukkan kewajiban lampau."
+      },
+      {
+        "prompt": "Dalam kondisi apa anak-anak boleh ikut menanam?",
+        "options": [
+          "Didampingi orang dewasa",
+          "Membawa alat berat",
+          "Sudah membayar"
+        ],
+        "key": "Didampingi orang dewasa",
+        "why": "As long as memperkenalkan syarat pendampingan."
+      }
+    ],
+    "review": {
+      "prompt": "We didn’t have to buy lunch. Apa yang dapat disimpulkan?",
+      "options": [
+        "Membeli makan siang tidak wajib",
+        "Kami pasti membeli makan siang",
+        "Membeli makan siang dilarang"
+      ],
+      "key": "Membeli makan siang tidak wajib",
+      "why": "Tidak ada kewajiban tidak memberi kepastian apakah pembelian dilakukan."
+    },
+    "finalCheck": {
+      "prompt": "We weren’t allowed to take photos. Apa artinya?",
+      "options": [
+        "Kami tidak diizinkan memotret",
+        "Kami tidak wajib memotret",
+        "Kami lupa memotret"
+      ],
+      "key": "Kami tidak diizinkan memotret",
+      "why": "Weren’t allowed to menyatakan larangan, berbeda dari didn’t have to."
+    }
+  },
+  {
+    "title": "Cerita di balik sebuah tempat",
+    "goal": "Membedakan informasi penentu dan informasi tambahan.",
+    "rule": "Defining dan non-defining clauses",
+    "note": "Tanpa koma, klausa membantu mengidentifikasi benda atau orang yang dimaksud. Gunakan koma untuk informasi tambahan tentang sesuatu yang sudah jelas. Gunakan who untuk orang dan which untuk benda. Jangan gunakan that dalam klausa tambahan berkoma. Whose menunjukkan hubungan kepemilikan.",
+    "example": "Mira, whose father built this house, still lives here.",
+    "exampleMeaning": "Mira, yang ayahnya membangun rumah ini, masih tinggal di sini.",
+    "wrong": "Our hotel, that opened in May, is full.",
+    "fixed": "Our hotel, which opened in May, is full.",
+    "tip": "Keterangan di antara dua koma merupakan informasi tambahan. Untuk benda pilih which.",
+    "task": "Tulis tentang bangunan bersejarah atau tempat yang kamu kenal. Sertakan satu keterangan penentu dan satu tambahan.",
+    "model": "The building that stands beside the river used to be a cinema. My aunt, who worked there for years, remembers selling tickets at the entrance.",
+    "text": "My uncle, who lives on the coast, has opened a small guesthouse. The room that faces the sea is already booked for the whole summer.",
+    "meaning": "Paman saya, yang tinggal di pesisir, membuka penginapan kecil. Kamar yang menghadap laut sudah dipesan sepanjang musim panas.",
+    "dictation": "The woman who called earlier is my manager.",
+    "reading": "The old mill, which closed in the eighties, has become a centre for local artists. The woman who designed the new entrance grew up nearby. Her father was one of the workers whose jobs disappeared when the mill closed. She kept the original doors because they reminded her of him.",
+    "translation": "Pabrik lama itu, yang tutup pada tahun delapan puluhan, kini menjadi pusat seniman lokal. Perempuan yang merancang pintu masuk baru tumbuh di sekitar sana. Ayahnya termasuk pekerja yang kehilangan pekerjaan saat pabrik tutup. Ia mempertahankan pintu asli karena mengingatkannya pada sang ayah.",
+    "id": "en-b1-15",
+    "vocab": [
+      [
+        "guesthouse",
+        "penginapan"
+      ],
+      [
+        "coast",
+        "pesisir"
+      ],
+      [
+        "face",
+        "menghadap"
+      ],
+      [
+        "booked",
+        "sudah dipesan"
+      ],
+      [
+        "mill",
+        "pabrik"
+      ],
+      [
+        "artist",
+        "seniman"
+      ],
+      [
+        "design",
+        "merancang"
+      ],
+      [
+        "grow up",
+        "tumbuh dewasa"
+      ],
+      [
+        "worker",
+        "pekerja"
+      ],
+      [
+        "disappear",
+        "menghilang"
+      ],
+      [
+        "original",
+        "asli"
+      ],
+      [
+        "remind",
+        "mengingatkan"
+      ],
+      [
+        "whose",
+        "yang memiliki"
+      ],
+      [
+        "entrance",
+        "pintu masuk"
+      ],
+      [
+        "whole",
+        "seluruh"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Kamar mana yang sudah dipesan sepanjang musim panas?",
+        "options": [
+          "Kamar termurah",
+          "Semua kamar",
+          "Kamar menghadap laut"
+        ],
+        "key": "Kamar menghadap laut",
+        "why": "That faces the sea menentukan kamar yang dimaksud."
+      },
+      {
+        "prompt": "The painter ___ work won the prize lives nearby.",
+        "options": [
+          "where",
+          "which",
+          "whose"
+        ],
+        "key": "whose",
+        "why": "Whose menghubungkan painter dengan work miliknya."
+      },
+      {
+        "prompt": "Apa arti “guesthouse” dalam topik ini?",
+        "options": [
+          "yang memiliki",
+          "penginapan",
+          "pekerja"
+        ],
+        "key": "penginapan",
+        "why": "Dalam konteks cerita di balik sebuah tempat, “guesthouse” berarti penginapan."
+      },
+      {
+        "prompt": "Apa fungsi baru pabrik lama?",
+        "options": [
+          "Penginapan",
+          "Pusat kegiatan seniman",
+          "Pabrik pintu"
+        ],
+        "key": "Pusat kegiatan seniman",
+        "why": "Has become menandai perubahan fungsi menjadi pusat seniman."
+      },
+      {
+        "prompt": "Mengapa pintu asli dipertahankan?",
+        "options": [
+          "Mengingatkan perancang pada ayahnya",
+          "Tidak tersedia pintu lain",
+          "Pabrik masih beroperasi"
+        ],
+        "key": "Mengingatkan perancang pada ayahnya",
+        "why": "Him dalam reminded her of him merujuk pada sang ayah."
+      }
+    ],
+    "review": {
+      "prompt": "The students who arrived early got seats. Siapa yang dinyatakan mendapat kursi?",
+      "options": [
+        "Siswa yang datang awal",
+        "Semua guru",
+        "Seluruh siswa tanpa kecuali"
+      ],
+      "key": "Siswa yang datang awal",
+      "why": "Klausa who arrived early membatasi kelompok yang dimaksud."
+    },
+    "finalCheck": {
+      "prompt": "The station, ___ opened in June, is already busy.",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "key": "which",
+      "why": "Informasi tambahan berkoma tentang benda menggunakan which."
+    }
+  },
+  {
+    "title": "Mengatur kegiatan warga",
+    "goal": "Memahami kata kerja berpartikel dalam pesan sehari-hari.",
+    "rule": "Phrasal verbs",
+    "note": "Beberapa gabungan seperti put off dapat dipisahkan. Untuk objek kata ganti, letakkan it atau them di tengah, misalnya put it off. Gabungan lain seperti look after tidak dipisah. Pelajari gabungan beserta objek dan maknanya.",
+    "example": "We set up a club. We set it up last year.",
+    "exampleMeaning": "Kami membentuk klub. Kami membentuknya tahun lalu.",
+    "wrong": "Please pick up them at noon.",
+    "fixed": "Please pick them up at noon.",
+    "tip": "Pick up dapat dipisahkan. Kata ganti them harus berada di antara pick dan up.",
+    "task": "Beri kabar tentang perubahan jadwal kerja bakti dan minta bantuan mengambil perlengkapan. Gunakan tiga phrasal verbs.",
+    "model": "We’ve put off the clean-up because we’ve run out of bags. Could you pick some up tomorrow? I’ll pay you back when we meet.",
+    "text": "We've run out of paper, so I've put off printing the leaflets. Could you pick some up on your way here? I'll pay you back tomorrow.",
+    "meaning": "Kertas kami habis, jadi saya menunda pencetakan selebaran. Bisakah kamu membelikan kertas dalam perjalanan ke sini? Saya akan mengganti uangmu besok.",
+    "dictation": "Please turn it off before you leave.",
+    "reading": "Our neighbourhood set up a group to look after a small park. We planned to clean it up on Saturday, but a storm forced us to put the event off. When the sun came out on Sunday, thirty people turned up. We filled twelve bags with rubbish and gave away plants to everyone who helped.",
+    "translation": "Warga kami membentuk kelompok untuk merawat taman kecil. Kami berencana membersihkannya pada Sabtu, tetapi badai memaksa kami menunda acara. Ketika matahari muncul pada Minggu, tiga puluh orang datang. Kami mengisi dua belas kantong sampah dan membagikan tanaman kepada semua yang membantu.",
+    "id": "en-b1-16",
+    "vocab": [
+      [
+        "run out of",
+        "kehabisan"
+      ],
+      [
+        "put off",
+        "menunda"
+      ],
+      [
+        "leaflet",
+        "selebaran"
+      ],
+      [
+        "pick up",
+        "mengambil atau membelikan"
+      ],
+      [
+        "pay back",
+        "mengganti uang"
+      ],
+      [
+        "set up",
+        "membentuk"
+      ],
+      [
+        "look after",
+        "merawat"
+      ],
+      [
+        "clean up",
+        "membersihkan"
+      ],
+      [
+        "storm",
+        "badai"
+      ],
+      [
+        "turn up",
+        "datang"
+      ],
+      [
+        "give away",
+        "membagikan gratis"
+      ],
+      [
+        "rubbish",
+        "sampah"
+      ],
+      [
+        "fill",
+        "mengisi"
+      ],
+      [
+        "neighbourhood",
+        "lingkungan sekitar"
+      ],
+      [
+        "force",
+        "memaksa"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa yang diminta pembicara untuk dibelikan?",
+        "options": [
+          "Tinta",
+          "Kertas",
+          "Mesin cetak"
+        ],
+        "key": "Kertas",
+        "why": "Some merujuk pada paper yang sudah habis."
+      },
+      {
+        "prompt": "The lights are still on. Please ___.",
+        "options": [
+          "turn off them",
+          "turn them off",
+          "turn they off"
+        ],
+        "key": "turn them off",
+        "why": "Kata ganti objek them harus berada di tengah turn dan off."
+      },
+      {
+        "prompt": "Apa arti “run out of” dalam topik ini?",
+        "options": [
+          "kehabisan",
+          "mengambil atau membelikan",
+          "menunda"
+        ],
+        "key": "kehabisan",
+        "why": "Dalam konteks mengatur kegiatan warga, “run out of” berarti kehabisan."
+      },
+      {
+        "prompt": "Mengapa kegiatan bersih-bersih berubah hari?",
+        "options": [
+          "Tidak ada relawan",
+          "Ada badai",
+          "Tanaman belum tiba"
+        ],
+        "key": "Ada badai",
+        "why": "A storm forced us to put the event off berarti badai memaksa penundaan."
+      },
+      {
+        "prompt": "Apa yang diberikan kepada warga yang membantu?",
+        "options": [
+          "Tanaman",
+          "Kantong sampah penuh",
+          "Uang"
+        ],
+        "key": "Tanaman",
+        "why": "Gave away plants berarti membagikan tanaman secara gratis."
+      }
+    ],
+    "review": {
+      "prompt": "We had to put it off until Monday. Apa yang terjadi?",
+      "options": [
+        "Acara dibatalkan selamanya",
+        "Acara ditunda hingga Senin",
+        "Acara dimajukan ke hari ini"
+      ],
+      "key": "Acara ditunda hingga Senin",
+      "why": "Put off berarti menunda pelaksanaan."
+    },
+    "finalCheck": {
+      "prompt": "Who will ___ your cat while you travel? (merawat)",
+      "options": [
+        "look after",
+        "put off",
+        "turn up"
+      ],
+      "key": "look after",
+      "why": "Look after berarti merawat dan tidak dapat dipisahkan."
+    }
+  },
+  {
+    "title": "Mengantisipasi perubahan perjalanan",
+    "goal": "Menjelaskan batas waktu dan syarat dengan tepat.",
+    "rule": "Unless, until dan as soon as",
+    "note": "Unless bermakna if not untuk pengecualian. Until menunjukkan batas akhir suatu keadaan. As soon as menunjukkan tindakan segera setelah hal lain terjadi. Untuk rencana masa depan, gunakan present simple sesudah penghubung ini dan will pada hasil.",
+    "example": "We’ll wait until the rain stops.",
+    "exampleMeaning": "Kami akan menunggu sampai hujan berhenti.",
+    "wrong": "I’ll call as soon as I will know.",
+    "fixed": "I’ll call as soon as I know.",
+    "tip": "Setelah as soon as gunakan know meski waktunya di masa depan.",
+    "task": "Tulis pengumuman perjalanan yang menjelaskan syarat pembatalan, waktu pemberitahuan, dan tindakan peserta selama menunggu.",
+    "model": "We’ll leave at six unless the road is closed. We’ll send a message as soon as we hear from the driver. Please wait indoors until the bus arrives.",
+    "text": "Unless we receive enough bookings by Wednesday, we'll cancel the workshop. If that happens, everyone who has paid will get a full refund.",
+    "meaning": "Jika sampai Rabu kami belum menerima cukup pemesanan, lokakarya akan dibatalkan. Jika itu terjadi, semua yang sudah membayar akan mendapat pengembalian penuh.",
+    "dictation": "I will text you as soon as I arrive.",
+    "reading": "The island ferry will leave at eight unless the wind gets stronger. As soon as the captain confirms the trip, we will send passengers a message. Please stay near the harbour until you hear from us. If the crossing is cancelled, your ticket will be valid on the next available service.",
+    "translation": "Feri ke pulau akan berangkat pukul delapan kecuali angin bertambah kencang. Begitu kapten mengonfirmasi perjalanan, kami akan mengirim pesan. Tetaplah di dekat pelabuhan sampai ada kabar. Jika penyeberangan dibatalkan, tiket berlaku pada layanan berikutnya yang tersedia.",
+    "id": "en-b1-17",
+    "vocab": [
+      [
+        "unless",
+        "kecuali jika"
+      ],
+      [
+        "receive",
+        "menerima"
+      ],
+      [
+        "workshop",
+        "lokakarya"
+      ],
+      [
+        "refund",
+        "pengembalian uang"
+      ],
+      [
+        "ferry",
+        "feri"
+      ],
+      [
+        "wind",
+        "angin"
+      ],
+      [
+        "captain",
+        "kapten"
+      ],
+      [
+        "harbour",
+        "pelabuhan"
+      ],
+      [
+        "crossing",
+        "penyeberangan"
+      ],
+      [
+        "valid",
+        "berlaku"
+      ],
+      [
+        "available",
+        "tersedia"
+      ],
+      [
+        "as soon as",
+        "segera setelah"
+      ],
+      [
+        "until",
+        "sampai"
+      ],
+      [
+        "cancel",
+        "membatalkan"
+      ],
+      [
+        "service",
+        "layanan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa syarat agar lokakarya tidak dibatalkan karena jumlah peserta?",
+        "options": [
+          "Peserta meminta pengembalian",
+          "Cukup pemesanan paling lambat Rabu",
+          "Semua orang datang hari Rabu"
+        ],
+        "key": "Cukup pemesanan paling lambat Rabu",
+        "why": "Unless memperkenalkan hal yang mencegah pembatalan."
+      },
+      {
+        "prompt": "We’ll stay here until the driver ___.",
+        "options": [
+          "will arrive",
+          "arrives",
+          "arriving"
+        ],
+        "key": "arrives",
+        "why": "Until diikuti present simple saat merujuk waktu mendatang."
+      },
+      {
+        "prompt": "Apa arti “unless” dalam topik ini?",
+        "options": [
+          "penyeberangan",
+          "segera setelah",
+          "kecuali jika"
+        ],
+        "key": "kecuali jika",
+        "why": "Dalam konteks mengantisipasi perubahan perjalanan, “unless” berarti kecuali jika."
+      },
+      {
+        "prompt": "Kapan pesan tentang feri akan dikirim?",
+        "options": [
+          "Segera setelah ada konfirmasi kapten",
+          "Setelah penumpang tiba di pulau",
+          "Tepat tengah malam"
+        ],
+        "key": "Segera setelah ada konfirmasi kapten",
+        "why": "As soon as menunjukkan tindakan segera setelah konfirmasi."
+      },
+      {
+        "prompt": "Bagaimana nasib tiket jika penyeberangan batal?",
+        "options": [
+          "Wajib dibeli ulang",
+          "Langsung hangus",
+          "Berlaku untuk layanan berikutnya yang tersedia"
+        ],
+        "key": "Berlaku untuk layanan berikutnya yang tersedia",
+        "why": "Valid berarti masih dapat dipakai."
+      }
+    ],
+    "review": {
+      "prompt": "I’ll let you know as soon as the office ___.",
+      "options": [
+        "opening",
+        "opens",
+        "will open"
+      ],
+      "key": "opens",
+      "why": "Present simple mengikuti as soon as meskipun hasilnya di masa depan."
+    },
+    "finalCheck": {
+      "prompt": "Unless you book, you won’t get a seat. Pilih makna yang setara.",
+      "options": [
+        "You always get a seat.",
+        "If you don’t book, you won’t get a seat.",
+        "If you book, you won’t get a seat."
+      ],
+      "key": "If you don’t book, you won’t get a seat.",
+      "why": "Unless you book berarti if you don’t book."
+    }
+  },
+  {
+    "title": "Menghubungkan sebab dan dampak",
+    "goal": "Menjelaskan masalah, solusi, dan hasil dengan bukti.",
+    "rule": "Because, because of dan therefore",
+    "note": "Because diikuti klausa lengkap. Because of diikuti kata benda atau frasa benda. Untuk menyampaikan hasil di kalimat baru, gunakan Therefore atau As a result. Gunakan to + kata kerja dasar untuk menyebut tujuan tindakan.",
+    "example": "We changed the route because of traffic. As a result, we arrived early.",
+    "exampleMeaning": "Kami mengubah rute karena macet. Akibatnya kami tiba lebih awal.",
+    "wrong": "We stayed inside because of it was cold.",
+    "fixed": "We stayed inside because it was cold.",
+    "tip": "It was cold sudah memiliki subjek dan kata kerja. Dengan because of gunakan the cold weather.",
+    "task": "Tulis laporan singkat masalah sampah dan solusinya. Tambahkan angka yang menggambarkan hasil dalam contoh rekaanmu.",
+    "model": "Our park was dirty because there were too few bins. We added six bins to reduce litter. As a result, volunteers collected only three bags of rubbish instead of eight.",
+    "text": "The new bus route has reduced traffic near the school. As a result, more parents feel comfortable letting their children cycle there.",
+    "meaning": "Rute bus baru mengurangi lalu lintas dekat sekolah. Akibatnya, lebih banyak orang tua merasa tenang mengizinkan anak bersepeda ke sana.",
+    "dictation": "The event was delayed because of the weather.",
+    "reading": "Our office used to throw away hundreds of paper cups each week. To reduce waste, we gave every employee a reusable cup. At first, people often forgot to bring theirs. We therefore placed clean spare cups beside the coffee machine. Within a month, the number of paper cups we used fell by half.",
+    "translation": "Kantor kami dulu membuang ratusan gelas kertas tiap minggu. Untuk mengurangi sampah, kami memberi tiap pegawai gelas pakai ulang. Awalnya orang sering lupa membawanya. Karena itu, kami meletakkan gelas cadangan bersih di samping mesin kopi. Dalam sebulan pemakaian gelas kertas turun separuh.",
+    "id": "en-b1-18",
+    "vocab": [
+      [
+        "as a result",
+        "akibatnya"
+      ],
+      [
+        "reduce",
+        "mengurangi"
+      ],
+      [
+        "route",
+        "rute"
+      ],
+      [
+        "comfortable",
+        "nyaman"
+      ],
+      [
+        "throw away",
+        "membuang"
+      ],
+      [
+        "waste",
+        "sampah"
+      ],
+      [
+        "employee",
+        "pegawai"
+      ],
+      [
+        "reusable",
+        "bisa dipakai ulang"
+      ],
+      [
+        "therefore",
+        "oleh karena itu"
+      ],
+      [
+        "beside",
+        "di samping"
+      ],
+      [
+        "within",
+        "dalam jangka waktu"
+      ],
+      [
+        "fall by half",
+        "turun separuh"
+      ],
+      [
+        "cause",
+        "penyebab"
+      ],
+      [
+        "effect",
+        "dampak"
+      ],
+      [
+        "purpose",
+        "tujuan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa dampak berkurangnya lalu lintas bagi orang tua?",
+        "options": [
+          "Lebih tenang mengizinkan anak bersepeda",
+          "Mereka menolak rute baru",
+          "Semua membeli mobil"
+        ],
+        "key": "Lebih tenang mengizinkan anak bersepeda",
+        "why": "As a result memperkenalkan perubahan sikap orang tua."
+      },
+      {
+        "prompt": "The meeting ended early ___ a power cut.",
+        "options": [
+          "because",
+          "therefore",
+          "because of"
+        ],
+        "key": "because of",
+        "why": "A power cut merupakan frasa benda."
+      },
+      {
+        "prompt": "Apa arti “as a result” dalam topik ini?",
+        "options": [
+          "akibatnya",
+          "pegawai",
+          "tujuan"
+        ],
+        "key": "akibatnya",
+        "why": "Dalam konteks menghubungkan sebab dan dampak, “as a result” berarti akibatnya."
+      },
+      {
+        "prompt": "Mengapa kantor menyediakan gelas cadangan?",
+        "options": [
+          "Tidak ada air",
+          "Mesin kopi rusak",
+          "Pegawai sering lupa membawa gelas"
+        ],
+        "key": "Pegawai sering lupa membawa gelas",
+        "why": "Therefore menghubungkan kebiasaan lupa dengan solusi cadangan."
+      },
+      {
+        "prompt": "Jika sebelumnya dipakai 400 gelas per minggu, berapa setelah turun separuh?",
+        "options": [
+          "350 gelas",
+          "100 gelas",
+          "200 gelas"
+        ],
+        "key": "200 gelas",
+        "why": "Fell by half menyisakan setengah dari 400."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih bentuk yang benar untuk alasan berupa klausa.",
+      "options": [
+        "We left because it was noisy.",
+        "We left despite of it was noisy.",
+        "We left because of it was noisy."
+      ],
+      "key": "We left because it was noisy.",
+      "why": "It was noisy berupa klausa lengkap sehingga dipakai setelah because."
+    },
+    "finalCheck": {
+      "prompt": "We needed more chairs. ___, we borrowed ten from the café.",
+      "options": [
+        "Despite",
+        "Because of",
+        "Therefore"
+      ],
+      "key": "Therefore",
+      "why": "Kalimat kedua adalah tindakan yang diambil sebagai akibat kebutuhan kursi."
+    }
+  },
+  {
+    "title": "Menulis keluhan resmi",
+    "goal": "Menjelaskan masalah secara faktual dan meminta penyelesaian yang wajar.",
+    "rule": "Permintaan formal dan look forward to",
+    "note": "Buka surat dengan I am writing about dan jelaskan selisih antara janji dan kenyataan. Would it be possible to diikuti kata kerja dasar. Pada look forward to, kata to adalah kata depan sehingga gunakan benda atau bentuk -ing.",
+    "example": "I would appreciate it if you could check my booking.",
+    "exampleMeaning": "Saya akan berterima kasih jika Anda dapat memeriksa pemesanan saya.",
+    "wrong": "I look forward to hear from you.",
+    "fixed": "I look forward to hearing from you.",
+    "tip": "Gunakan hearing setelah look forward to. Bedakan dengan hope to hear yang memakai infinitif.",
+    "task": "Tulis surel 60–80 kata tentang kelas yang dipersingkat. Cantumkan tanggal, layanan yang dijanjikan, kejadian sebenarnya, dan solusi.",
+    "model": "Dear Course Manager, I am writing about the cooking class on 12 May. The website promised a three-hour lesson, but our class ended after just ninety minutes. We did not have time to prepare the final dish. Would it be possible to arrange a shorter follow-up class at no extra cost? I look forward to hearing from you. Kind regards, Nina",
+    "text": "The advert promised a quiet room with a garden view. Instead, our window faced a busy car park. We'd appreciate a partial refund.",
+    "meaning": "Iklan menjanjikan kamar tenang dengan pemandangan taman. Ternyata jendela kami menghadap tempat parkir ramai. Kami mengharapkan pengembalian sebagian biaya.",
+    "dictation": "I would appreciate a written reply.",
+    "reading": "Dear course manager, I am writing about the photography course I attended last Saturday. The tutor was excellent, but the course description promised two hours of outdoor practice. Because no cameras were available, we spent the entire afternoon indoors. Would it be possible to arrange an extra practical session at no additional cost? I look forward to hearing from you.",
+    "translation": "Manajer kursus yang terhormat, saya menulis tentang kursus fotografi yang saya ikuti Sabtu lalu. Tutornya sangat baik, tetapi deskripsi kursus menjanjikan dua jam latihan di luar. Karena kamera tidak tersedia, kami menghabiskan seluruh sore di dalam ruangan. Bisakah diadakan sesi praktik tambahan tanpa biaya? Saya menantikan jawaban Anda.",
+    "id": "en-b1-19",
+    "vocab": [
+      [
+        "partial refund",
+        "pengembalian sebagian biaya"
+      ],
+      [
+        "advert",
+        "iklan"
+      ],
+      [
+        "promise",
+        "menjanjikan"
+      ],
+      [
+        "garden view",
+        "pemandangan taman"
+      ],
+      [
+        "appreciate",
+        "menghargai"
+      ],
+      [
+        "description",
+        "deskripsi"
+      ],
+      [
+        "entire",
+        "seluruh"
+      ],
+      [
+        "indoors",
+        "di dalam ruangan"
+      ],
+      [
+        "arrange",
+        "mengatur"
+      ],
+      [
+        "additional",
+        "tambahan"
+      ],
+      [
+        "look forward to",
+        "menantikan"
+      ],
+      [
+        "reply",
+        "balasan"
+      ],
+      [
+        "complaint",
+        "keluhan"
+      ],
+      [
+        "practical",
+        "praktik"
+      ],
+      [
+        "request",
+        "permintaan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Apa solusi yang diminta tamu hotel?",
+        "options": [
+          "Seluruh biaya perjalanan",
+          "Pengembalian sebagian biaya",
+          "Kamar selama setahun"
+        ],
+        "key": "Pengembalian sebagian biaya",
+        "why": "Partial menunjukkan hanya sebagian biaya."
+      },
+      {
+        "prompt": "I look forward to ___ your response.",
+        "options": [
+          "received",
+          "receiving",
+          "receive"
+        ],
+        "key": "receiving",
+        "why": "To pada look forward to adalah kata depan sehingga diikuti receiving."
+      },
+      {
+        "prompt": "Apa arti “partial refund” dalam topik ini?",
+        "options": [
+          "praktik",
+          "pengembalian sebagian biaya",
+          "pemandangan taman"
+        ],
+        "key": "pengembalian sebagian biaya",
+        "why": "Dalam konteks menulis keluhan resmi, “partial refund” berarti pengembalian sebagian biaya."
+      },
+      {
+        "prompt": "Bagian kursus mana yang tidak sesuai dengan deskripsi?",
+        "options": [
+          "Praktik luar ruang dua jam",
+          "Kualitas tutor",
+          "Tanggal pelatihan"
+        ],
+        "key": "Praktik luar ruang dua jam",
+        "why": "Janji latihan luar ruang tidak dipenuhi karena kamera tidak tersedia."
+      },
+      {
+        "prompt": "Apa solusi yang diminta peserta kursus?",
+        "options": [
+          "Pembelian kamera baru",
+          "Penggantian tutor",
+          "Sesi praktik tambahan gratis"
+        ],
+        "key": "Sesi praktik tambahan gratis",
+        "why": "At no additional cost berarti tanpa biaya tambahan."
+      }
+    ],
+    "review": {
+      "prompt": "I would appreciate it if you ___ send a replacement.",
+      "options": [
+        "could",
+        "are",
+        "to"
+      ],
+      "key": "could",
+      "why": "Could menyatakan permintaan formal setelah I would appreciate it if."
+    },
+    "finalCheck": {
+      "prompt": "Pilih permintaan formal yang sesuai untuk surel keluhan.",
+      "options": [
+        "Would it be possible to replace the item?",
+        "Give me another one now!",
+        "Where is my stuff?"
+      ],
+      "key": "Would it be possible to replace the item?",
+      "why": "Would it be possible to menyampaikan permintaan dengan sopan dan spesifik."
+    }
+  },
+  {
+    "title": "Proyek akhir • Usulan untuk komunitas",
+    "goal": "Membandingkan solusi, mempertimbangkan keberatan, dan memberikan rekomendasi tertulis.",
+    "rule": "Recommend dan alasan pendukung",
+    "note": "Gunakan recommend + bentuk -ing atau recommend that + subjek + kata kerja dasar. Kenalkan manfaat dengan The main advantage is that. Akui kelemahan dengan although atau however. Hubungkan rekomendasi dengan bukti dan langkah konkret.",
+    "example": "I recommend testing the idea before we spend the full budget.",
+    "exampleMeaning": "Saya menyarankan agar gagasan diuji sebelum kita menggunakan seluruh anggaran.",
+    "wrong": "I recommend to build a shelter.",
+    "fixed": "I recommend building a shelter.",
+    "tip": "Setelah recommend langsung gunakan building atau klausa seperti I recommend that we build a shelter.",
+    "task": "Tulis usulan 100–130 kata untuk sekolah. Bandingkan dua cara menggunakan satu ruangan kosong, berikan bukti, akui satu kelemahan, lalu usulkan langkah awal. Presentasikan dalam satu menit.",
+    "model": "Our school has an empty room near the library. We could use it as a music room or a quiet study area. A music room would give the school band a place to practise. However, the noise might disturb readers next door. In our class survey, twenty of thirty students said they had no quiet place to work at home. I therefore recommend creating a study area. Although we would need more desks, we could borrow some from the hall. We should try the arrangement for a month and ask students how often they use the room before buying any new furniture.",
+    "text": "I'd recommend opening the library later on Fridays rather than earlier on Saturdays. Most students work during the day, and the building is usually empty on Saturday mornings.",
+    "meaning": "Saya menyarankan memperpanjang jam buka perpustakaan pada Jumat daripada membuka lebih pagi pada Sabtu. Kebanyakan mahasiswa bekerja siang hari dan gedung biasanya kosong pada Sabtu pagi.",
+    "dictation": "The main advantage is that everyone can take part.",
+    "reading": "Our town has enough money for either a new car park or a covered bicycle area near the station. A car park would help people who travel from distant villages. However, a survey found that most passengers live within two kilometres of the station. I recommend the bicycle area because it costs less and serves more people. We could use the remaining money to improve lighting along the road.",
+    "translation": "Kota kami memiliki dana untuk tempat parkir mobil baru atau area sepeda beratap dekat stasiun. Parkir mobil akan membantu orang dari desa yang jauh. Namun, survei menunjukkan sebagian besar penumpang tinggal dalam radius dua kilometer dari stasiun. Saya menyarankan area sepeda karena lebih murah dan melayani lebih banyak orang. Sisa dana bisa dipakai memperbaiki penerangan jalan.",
+    "id": "en-b1-20",
+    "vocab": [
+      [
+        "recommend",
+        "menyarankan"
+      ],
+      [
+        "rather than",
+        "alih-alih"
+      ],
+      [
+        "advantage",
+        "keunggulan"
+      ],
+      [
+        "take part",
+        "berpartisipasi"
+      ],
+      [
+        "either",
+        "salah satu dari dua"
+      ],
+      [
+        "covered",
+        "beratap"
+      ],
+      [
+        "distant",
+        "jauh"
+      ],
+      [
+        "village",
+        "desa"
+      ],
+      [
+        "passenger",
+        "penumpang"
+      ],
+      [
+        "remaining",
+        "tersisa"
+      ],
+      [
+        "improve",
+        "memperbaiki"
+      ],
+      [
+        "lighting",
+        "penerangan"
+      ],
+      [
+        "serve",
+        "melayani"
+      ],
+      [
+        "proposal",
+        "usulan"
+      ],
+      [
+        "budget",
+        "anggaran"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Jam tambahan mana yang direkomendasikan untuk perpustakaan?",
+        "options": [
+          "Sabtu lebih pagi",
+          "Jumat hingga lebih malam",
+          "Minggu sepanjang hari"
+        ],
+        "key": "Jumat hingga lebih malam",
+        "why": "Rather than memperkenalkan pilihan yang tidak diutamakan."
+      },
+      {
+        "prompt": "I recommend ___ the new timetable for a month.",
+        "options": [
+          "testing",
+          "tested",
+          "to test"
+        ],
+        "key": "testing",
+        "why": "Recommend langsung diikuti bentuk -ing untuk menyarankan kegiatan."
+      },
+      {
+        "prompt": "Apa arti “recommend” dalam topik ini?",
+        "options": [
+          "menyarankan",
+          "memperbaiki",
+          "usulan"
+        ],
+        "key": "menyarankan",
+        "why": "Dalam konteks proyek akhir • usulan untuk komunitas, “recommend” berarti menyarankan."
+      },
+      {
+        "prompt": "Bukti apa yang paling mendukung pembangunan area sepeda?",
+        "options": [
+          "Semua tinggal di desa terpencil",
+          "Stasiun tutup pada malam hari",
+          "Mayoritas penumpang tinggal dalam radius dua kilometer"
+        ],
+        "key": "Mayoritas penumpang tinggal dalam radius dua kilometer",
+        "why": "Jarak pendek membuat opsi bersepeda relevan bagi banyak penumpang."
+      },
+      {
+        "prompt": "Apa usul penggunaan dana yang tersisa?",
+        "options": [
+          "Membeli mobil untuk warga",
+          "Menaikkan harga tiket",
+          "Memperbaiki penerangan jalan"
+        ],
+        "key": "Memperbaiki penerangan jalan",
+        "why": "Remaining money adalah sisa anggaran setelah pembangunan."
+      }
+    ],
+    "review": {
+      "prompt": "Pilih kalimat yang mendukung usulan dengan bukti.",
+      "options": [
+        "A longer break is nice.",
+        "I suggest a longer break because 70% of staff requested it.",
+        "Everyone must agree with me."
+      ],
+      "key": "I suggest a longer break because 70% of staff requested it.",
+      "why": "Persentase permintaan staf merupakan bukti yang dapat diperiksa."
+    },
+    "finalCheck": {
+      "prompt": "The main advantage is ___ the plan costs less.",
+      "options": [
+        "that",
+        "despite",
+        "because of"
+      ],
+      "key": "that",
+      "why": "That memperkenalkan klausa lengkap yang menjelaskan keunggulan."
+    }
+  }
+]

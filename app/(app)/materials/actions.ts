@@ -11,7 +11,7 @@ import { MATERIALS } from "@/lib/catalog";
  */
 export async function markMaterial(
   materialId: string,
-  action: "open" | "download"
+  action: "open" | "download",
 ): Promise<void> {
   const me = await getCurrentUser();
   if (!me || me.status !== "active") return;
@@ -26,5 +26,20 @@ export async function markMaterial(
     revalidatePath("/");
   } catch (e) {
     console.error("Gagal mencatat jejak materi:", e);
+  }
+}
+
+export async function finishLesson(id: string) {
+  const me = await getCurrentUser();
+  if (!me || me.status !== "active") return false;
+  if (!MATERIALS.some((m) => m.kind === "lesson" && m.id === id)) return false;
+  try {
+    await recordMaterialView(me.id, id, "open");
+    revalidatePath("/materials");
+    revalidatePath("/ringkasan");
+    revalidatePath("/");
+    return true;
+  } catch {
+    return false;
   }
 }

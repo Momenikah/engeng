@@ -15,8 +15,8 @@ function load(file, deps = {}, env = {}, extra = {}) {
 }
 const input = load('lib/speech-input.ts');
 const valid = {title:'Lesson',text:'Hello!',language:'en',voice:'default',speed:1,shared:false,context:''};
-test('five languages accepted; invalid and oversized input rejected', () => {
- for (const language of ['en','zh','ja','ar','ko']) assert.equal(input.parseSavedSpeech({...valid,language}).language,language);
+test('seven languages accepted; invalid and oversized input rejected', () => {
+ for (const language of ['en','zh','ja','ar','ko','de','nl','tr']) assert.equal(input.parseSavedSpeech({...valid,language}).language,language);
  for (const changes of [{language:'xx'},{text:'x'.repeat(1001)},{text:' '},{speed:NaN},{speed:4},{shared:'true'},{voice:''}]) assert.equal(input.parseSavedSpeech({...valid,...changes}),null);
 });
 test('adapter forwards language and server auth; hides upstream errors', async () => {
